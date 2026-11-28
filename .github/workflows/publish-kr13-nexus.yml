@@ -1,10 +1,10 @@
-name: Publish Bloodmoon KR13.2.2 and PFP kr1.4 to Nexus
+name: Publish Windows KR13.2.3 item fix to Nexus
 
 on:
   workflow_dispatch:
     inputs:
       dry_run:
-        description: Verify both release assets and Nexus file groups without uploading
+        description: Verify the release asset and Nexus file group without uploading
         type: boolean
         default: true
 
@@ -22,24 +22,15 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - asset: Morrowind-Korean-OpenMW-0.51.0-KR13.2.2-Full.zip
-            sha256: 7ed63bac9031f48f3c8bef9d01d7a5659294dc420115efc7f69f44e29fd1c895
-            bytes: 14542354
-            version: 0.51.0-KR13.2.2
+          - asset: Morrowind-Korean-OpenMW-0.51.0-KR13.2.3-Full.zip
+            sha256: a19d19fb7dd85ef490b33034441caeba6f0d9b1c79c204717354ba5b5f49e853
+            bytes: 14542847
+            version: 0.51.0-KR13.2.3
             mod: 60496
             uid: '429496790096'
             group: '8110335'
-            display: OpenMW Windows KR13.2.2
-            description: '블러드문 우디르프릭테 후속 대화와 저장 불러오기 후 세쿤다 색상을 수정했습니다. PFP 사용 시 한국어판 5.0.7-kr1.4를 함께 사용하세요.'
-          - asset: PFP_5.0.7-kr1.4_OpenMW-KR13.2.2.zip
-            sha256: ddd15063dd24937fa8edb285b2c5420ca84a9bea8d121c88c3cfc11314655567
-            bytes: 1777398
-            version: 5.0.7-kr1.4
-            mod: 60826
-            uid: '429496790426'
-            group: '8280147'
-            display: PFP 5.0.7-kr1.4
-            description: '스벤야의 우디르프릭테 대화와 세쿤다 색상을 수정했습니다. Windows 본편 KR13.2.2와 함께 사용하세요.'
+            display: OpenMW Windows KR13.2.3
+            description: '키틴 소검과 평범한 신발의 한국어 이름을 복구했습니다. PFP 사용 시 한국어판 5.0.7-kr1.4를 함께 사용하세요.'
     env:
       RELEASE_ASSET: ${{ matrix.asset }}
       RELEASE_SHA: ${{ matrix.sha256 }}
@@ -56,7 +47,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release download openmw-0.51.0-kr13.2.2 --repo "$GITHUB_REPOSITORY" --pattern "$RELEASE_ASSET"
+          gh release download openmw-0.51.0-kr13.2.3 --repo "$GITHUB_REPOSITORY" --pattern "$RELEASE_ASSET"
           echo "$RELEASE_SHA  $RELEASE_ASSET" | sha256sum --check
           test "$(stat -c %s "$RELEASE_ASSET")" = "$RELEASE_BYTES"
           python3 -m zipfile --test "$RELEASE_ASSET"
@@ -121,5 +112,5 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: ${{ !inputs.dry_run }}
         with:
-          name: Nexus-Bloodmoon-${{ matrix.mod }}
+          name: Nexus-KR1323-${{ matrix.mod }}
           path: nexus-receipt.json

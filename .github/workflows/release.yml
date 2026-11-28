@@ -8,6 +8,7 @@ on:
         # Do not run the upstream generic Windows/Mac release on this tag.
         - '!openmw-0.51.0-kr13'
         - '!openmw-0.51.0-kr13.2.2'
+        - '!openmw-0.51.0-kr13.2.3'
 
 jobs:
   Windows:

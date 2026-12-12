@@ -1,0 +1,124 @@
+{
+  "project": "Patch for Purists",
+  "source_version": "5.0.7-kr1.4",
+  "target_version": "5.0.7-kr1.5",
+  "windows_core": "KR13.2.3",
+  "issue": 74,
+  "reference_archive": "PFP_5.0.7-kr1.4_OpenMW-KR13.2.2.zip",
+  "source_zip_sha256": "ddd15063dd24937fa8edb285b2c5420ca84a9bea8d121c88c3cfc11314655567",
+  "source_esm_sha256": "ab7b8b155c3ac76cfaad5e4be580b0883c859b22d96f8269293ee74e441333de",
+  "expected_esm_sha256": "924434c25c3fb1c6fc0f033c727ae19f8f65b7eb9422d7e1be852cb48dd80ccf",
+  "note": "Surviving PFP greeting INFOs whose kr1.4 wording dropped a core topic link. Each edit restores the core KR13.2.3 term or its explicit markup so the topic is learned again. Native KeywordSearch verified; in-game unverified.",
+  "cases": [
+    {
+      "record_index": 6516,
+      "subrecord_index": 5,
+      "info_id": "1475766503070330006",
+      "dialogue": "Greeting 1",
+      "original": "감염된 지",
+      "replacement": "@감염된# 지",
+      "restored_topic": "감염되었다",
+      "field_sha256": "9d5d46a8b0f9428f997b5f3cfdf2ccdd2c8b5079ba9d6a1e08c10b4dfee3b6f7",
+      "expected_field_sha256": "ae3748d7f3e4e399240af705895ce275a431ce4789e888b47a0b3f96a122c93b"
+    },
+    {
+      "record_index": 6654,
+      "subrecord_index": 5,
+      "info_id": "719213862036229886",
+      "dialogue": "Greeting 1",
+      "original": "전부 제 잘못이에요.",
+      "replacement": "@전부 제 잘못이에요.#",
+      "restored_topic": "전부 내 잘못",
+      "field_sha256": "087fe1a3f29d63fc282480dd96115bb8101d987a9b135ff223a6833ace345efc",
+      "expected_field_sha256": "b2f084751a12b18c5ca827cf14ecf7ee1e58c3c8318c308a890a0b2af08aed23"
+    },
+    {
+      "record_index": 6668,
+      "subrecord_index": 5,
+      "info_id": "2841823885169347183",
+      "dialogue": "Greeting 1",
+      "original": "제 사정은 중요하지",
+      "replacement": "제 @이력은# 중요하지",
+      "restored_topic": "배경",
+      "field_sha256": "a16219e008ee1fcbec82f433699e53f9b809538cf3d19f21c0627c87ec66ea0a",
+      "expected_field_sha256": "7ac2f56dd51ea9295e24813c985078c013e8a13ef1c5c43aadb6a2c30be80acd"
+    },
+    {
+      "record_index": 6767,
+      "subrecord_index": 5,
+      "info_id": "3159687041617427450",
+      "dialogue": "Greeting 2",
+      "original": "흡혈귀여? 이라락 경이",
+      "replacement": "뱀파이어여? 이라라크 경이",
+      "restored_topic": "이라라크 경",
+      "field_sha256": "75c75c079bb784c273a1183bb4f073fcd928198f4a422c0acaef4db2f87b7ebd",
+      "expected_field_sha256": "10c51e9f2774db27e8e1195adfb9d9f3dbef5a4b6476f862b8fe352e423552ad"
+    },
+    {
+      "record_index": 6775,
+      "subrecord_index": 5,
+      "info_id": "2008568602009526389",
+      "dialogue": "Greeting 2",
+      "original": "당신 같은 흡혈귀를",
+      "replacement": "당신 같은 뱀파이어를",
+      "restored_topic": "뱀파이어",
+      "field_sha256": "8b257c310cbaa93d780ee010713c46a3f71cbc1bf097b2d5fedc622636d98af5",
+      "expected_field_sha256": "bbdc1c73c17c9cc4b874eeb28ddf036c5fbb3b1e06897b1e9c8094e32a571dd3"
+    },
+    {
+      "record_index": 6879,
+      "subrecord_index": 5,
+      "info_id": "2930717461225830735",
+      "dialogue": "Greeting 5",
+      "original": "의논한 민감한 일들은",
+      "replacement": "의논한 @민감한# 일들은",
+      "restored_topic": "민감한 사안",
+      "field_sha256": "43e6f15301b4e6fc6c4fbdaa4db1f45bb9916615ecb796f385bb2f692153aa64",
+      "expected_field_sha256": "2a7e99d0609dc8ae3f227939acef492f44c0192e5f3265f9dc895a5e0f46ea5f"
+    },
+    {
+      "record_index": 6880,
+      "subrecord_index": 5,
+      "info_id": "30596207802665423297",
+      "dialogue": "Greeting 5",
+      "original": "조심스럽게 처리해야 할 일이 있습니다.",
+      "replacement": "처리해야 할 @민감한# 일이 있습니다.",
+      "restored_topic": "민감한 사안",
+      "field_sha256": "3ba07eb84f6cdee1140518d336305dee79b94720dbee7d6105dc98e7afc8b3d0",
+      "expected_field_sha256": "302519d29b3e71105d42ff60bbce1cb780a73fe313c0c5ee0b01fc172aa3df02"
+    },
+    {
+      "record_index": 6896,
+      "subrecord_index": 6,
+      "info_id": "112031566131150043856",
+      "dialogue": "Greeting 5",
+      "original": "드웨머 애니먼큘리의 비밀",
+      "replacement": "드웨머 애니먼큘라이의 비밀",
+      "restored_topic": "드웨머 애니먼큘라이",
+      "field_sha256": "fdbd5e67d966921f71b06fc5500de66b434cde65a6e7a631f97a09d50eba3b61",
+      "expected_field_sha256": "8ae66266622e057b3aec9e21a36bf0f0e1a41d850ee330f66eeb0c253c9e2814"
+    },
+    {
+      "record_index": 8617,
+      "subrecord_index": 6,
+      "info_id": "3172196521357826842",
+      "dialogue": "Hello",
+      "original": "잠든 자들이여!",
+      "replacement": "@잠든 자들#이여!",
+      "restored_topic": "잠든 자들",
+      "field_sha256": "c940da443bfd6e2bc413cc0c5e1822d8cd663b33c0f898ccaaeaafc8e3036984",
+      "expected_field_sha256": "f4319c0d25a93080c935ffd303b8cc34dc6f10cee07a305beaeb9a07969ca596"
+    },
+    {
+      "record_index": 8618,
+      "subrecord_index": 6,
+      "info_id": "16888146352304711255",
+      "dialogue": "Hello",
+      "original": "여섯 번째 가문이",
+      "replacement": "제6가문이",
+      "restored_topic": "제6가문",
+      "field_sha256": "e9872d07d834d6c7c45b4c3287e7d93f525bff81151b5d4d4269d9f3289fee3d",
+      "expected_field_sha256": "15a091568097562d60e66e6f2aaeaccf79c8af60dcdbd6ee5822de5f84c3d77f"
+    }
+  ]
+}

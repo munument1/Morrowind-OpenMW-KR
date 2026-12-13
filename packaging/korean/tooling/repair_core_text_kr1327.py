@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""KR13.2.7: main quest review, parts 1 and 2 (Blades orders up to the Nerevarine trials).
+"""KR13.2.7: main quest review, parts 1-3 (Blades orders through Red Mountain).
 
-Every Korean line of the first two main-quest stages was read against the
+Every Korean main-quest dialogue and journal line was read against the
 original text. This build applies the fixes on top of KR13.2.6:
 
 1. INFO text: mistranslations and dropped meaning, bogus topic links (generic
@@ -33,9 +33,11 @@ OUTNAME = f"Morrowind-Korean-OpenMW-0.51.0-{NEW}-Full.zip"
 CHANGES = f"{NEW}-CHANGES-KO.txt"
 STAMP = (2026, 12, 13, 0, 0, 0)
 NOTES = (
-    f"{NEW}: 메인 퀘스트 1·2부를 원문과 한 줄씩 대조해 고쳤습니다.\r\n"
+    f"{NEW}: 메인 퀘스트 대사·일지 전체(1~3부)를 원문과 한 줄씩 대조해 고쳤습니다.\r\n"
     "- 뜻이 틀리거나 빠진 번역, 엉뚱한 토픽으로 이어지던 링크, 블레이드 계급명을 고쳤습니다.\r\n"
     "- 카이우스는 반말, 훌레·메라 밀로·핫사우르·하스팟·샤른·니바니 메사·길바스 바렐로는 존댓말, 술-마툴은 해라체로 말투를 맞췄습니다.\r\n"
+    "- 3부: 비벡은 해라체(그대), 카우사드·한-암무·드라타·단소 인둘레스는 하오체, 아틴 사레티·아리온·고스렌·오르바스 드렌·야그룸 바가른은 하게체, 크라시우스 쿠리오는 반말로 맞췄습니다.\r\n"
+    "- 호타토르·네레바린 '선포'를 '지명'으로, 텔바니 평의원 호칭(마스터 아리온, 드라타 여주인, 테라나 여사, 대마법사)과 노란 책·반체제 사제들 표기를 통일했습니다.\r\n"
     "- 엉뚱한 낱말에 걸려 있던 링크를 제자리로 옮기고, 퀘스트 토픽에 링크가 없던 대사에 링크를 달았습니다.\r\n"
     "- 메인 퀘스트 전체에서 첩보대장, 애쉬칸, 아헤무사, 홀라메이안, 일곱 환시 등 용어를 통일했습니다.\r\n"
     "- 셀 이름 2개(사우스 월 코너클럽, 지혜의 전당)를 대사 표기와 맞췄습니다.\r\n"
@@ -43,7 +45,7 @@ NOTES = (
 )
 README_TITLE_OLD = f"OpenMW 0.51.0 한국어판 {OLD} — Windows x64".encode("utf-8")
 SECTION = (f"\r\n{NEW} 변경 사항\r\n"
-           "- 메인 퀘스트 1·2부를 원문과 대조해 오역·끊긴 링크·말투를 고쳤습니다.\r\n"
+           "- 메인 퀘스트 대사·일지 전체(1~3부)를 원문과 대조해 오역·끊긴 링크·말투를 고쳤습니다.\r\n"
            "- 메인 퀘스트 용어(첩보대장, 애쉬칸, 아헤무사 등)를 통일했습니다.\r\n").encode("utf-8")
 
 

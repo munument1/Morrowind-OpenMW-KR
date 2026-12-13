@@ -1,0 +1,2818 @@
+{
+ "description": "KR13.2.4 core text repair from the line-by-line review against the original masters. Korean text only; English source text is kept out of this repository.",
+ "source_zip_sha256": "a19d19fb7dd85ef490b33034441caeba6f0d9b1c79c204717354ba5b5f49e853",
+ "source_esp_sha256": "f535065c4373db828b11342983d4b6894e83ee22e246c6de7687f90f7f090f62",
+ "expected_esp_sha256": "a5954e1a5c24e35978e2df792800736471a9fcc3dd1eaa6702456fd5fe0ef3b7",
+ "expected_top_sha256": "a35c31c28009dc1f24566cf04c24f983e077e08fd0cea84c5dbf9e7d844542eb",
+ "top_additions": [
+  [
+   "나를 죽인다",
+   "나를 죽이다"
+  ],
+  [
+   "코프러스 짐승에",
+   "코프루스"
+  ],
+  [
+   "물약을 전달",
+   "물약 전달"
+  ],
+  [
+   "전쟁망치",
+   "전투망치"
+  ],
+  [
+   "여인들과",
+   "여자들"
+  ],
+  [
+   "원료를",
+   "원재료"
+  ],
+  [
+   "우리 일이",
+   "우리의 일"
+  ],
+  [
+   "질주자의 깃털은",
+   "질주자 깃털"
+  ],
+  [
+   "우리 적의",
+   "우리의 적"
+  ],
+  [
+   "에라베님순의 네레바린",
+   "에라베님순 네레바린"
+  ],
+  [
+   "자이나브의 네레바린",
+   "자이나브 네레바린"
+  ],
+  [
+   "여인들의",
+   "여자들"
+  ],
+  [
+   "개인 숙소에",
+   "개인 처소"
+  ],
+  [
+   "여성들을",
+   "여자들"
+  ],
+  [
+   "칼데라 광업 회사는",
+   "칼데라 광산 회사"
+  ],
+  [
+   "개인 숙소를",
+   "개인 처소"
+  ],
+  [
+   "사격술 무기는",
+   "사격 무기"
+  ],
+  [
+   "추가 수당을",
+   "추가 보수"
+  ],
+  [
+   "비벡의 궁전에",
+   "비벡 궁전"
+  ],
+  [
+   "글래스 원석이",
+   "원석 글래스"
+  ],
+  [
+   "칼데라 광업 회사가",
+   "칼데라 광산 회사"
+  ],
+  [
+   "글래스 원석과",
+   "원석 글래스"
+  ],
+  [
+   "우리 일은",
+   "우리의 일"
+  ],
+  [
+   "전투를 준비",
+   "전투 준비"
+  ],
+  [
+   "여기서 꺼내줘",
+   "여기서 꺼내 줘"
+  ],
+  [
+   "한 가지를 더",
+   "한 가지 더"
+  ],
+  [
+   "그 세이버와",
+   "그의 세이버"
+  ],
+  [
+   "그자의 세이버를",
+   "그의 세이버"
+  ],
+  [
+   "그 세이버를",
+   "그의 세이버"
+  ]
+ ],
+ "cases": [
+  {
+   "record_index": 432,
+   "subrecord_index": 2,
+   "record_type": "BOOK",
+   "record_id": "sc_fphyggisgemfeeder",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "6376d7107c9de6fe543078f04723dcb7f960ef3ec8b98810ea7aecdeea684e8e",
+   "expected_field_sha256": "5072071a1a91f13713d536a30dbd261f792cba0c4437a3a47ae32f64584c5984",
+   "replacement": "프피기의 보석 공급기 두루마리"
+  },
+  {
+   "record_index": 491,
+   "subrecord_index": 5,
+   "record_type": "BOOK",
+   "record_id": "bk_ocato_recommendation",
+   "field": "TEXT",
+   "reasons": [
+    "leftover_latin"
+   ],
+   "field_sha256": "4eaebfae47eb75d7b7c1c388e003fa60a1a957571b42ce4b95d163ffb236f8d9",
+   "expected_field_sha256": "00323079dd5312c6382ef61260c430d59b4d830adde15aa6ed7912f493d98dc2",
+   "replacement": "<DIV ALIGN=\"LEFT\"><FONT COLOR=\"000000\" SIZE=\"3\" FACE=\"Magic Cards\"><BR>\n\n바덴펠의 길드마스터이자 존경받는 대마법사 트레보니우스 아르토리우스에게,<BR>\n\n<BR>\n\n이 편지를 받으시면 당신은 직책에서 물러나고, 대마법사 칭호는 다음 사람에게 수여하십시오: %PCName. 오늘부터 %PCName은 브바르덴펠의 모든 길드 업무를 담당하게 됩니다. 당신은 대마법사 칭호는 유지할 수 있지만, 길드 업무에서 완전히 손을 떼게 됩니다.<BR>\n\n<BR>\n\n황제의 이름으로,<BR>\n\n<BR>\n\n오카토<BR>\n\n"
+  },
+  {
+   "record_index": 8712,
+   "subrecord_index": 1,
+   "record_type": "REGN",
+   "record_id": "hirstaang forest region",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "44363e25e2f798acd7f46e769d8d0cc4ec71242a0d1bbaed1d9b2263ead728e1",
+   "expected_field_sha256": "03c541b58bdb783646e19e0d64d2c6ea47193d893a5af5d1b104a3a052d77846",
+   "replacement": "솔스타임, 히르스탕 숲"
+  },
+  {
+   "record_index": 8713,
+   "subrecord_index": 1,
+   "record_type": "REGN",
+   "record_id": "isinfier plains region",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "ac562b4dc2731eb4c61ce0f11ace66811c05bb20698d523003ff57372bdee854",
+   "expected_field_sha256": "b7552fa30517b1a0075160d512b34e186b0332902fbd7af63cad281f2aa1d686",
+   "replacement": "솔스타임, 이신피어 평원"
+  },
+  {
+   "record_index": 9056,
+   "subrecord_index": 8,
+   "record_type": "MGEF",
+   "record_id": "61",
+   "field": "DESC",
+   "reasons": [
+    "leftover_latin"
+   ],
+   "field_sha256": "3d579801ddc98f0bf48e9d51c8c8727edb7ec4806eea0d87d6895ff0e0bdbee0",
+   "expected_field_sha256": "a7855c83f3f7ca8fb49f8d941c56e9cc218701ad6227d12825bc42af446477c4",
+   "replacement": "이 주문의 대상은 표식 주문 효과에 의해 설정된 회상 마커로 즉시 이동됩니다."
+  },
+  {
+   "record_index": 9178,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "active_sign_c_clothing_01",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "0c289b0244f6cdf04f293c7df79dccd7fa3e320327e242bf2e42c0f9911e502c",
+   "expected_field_sha256": "6aed48b7a62a29f6d744d69da293aa98d1280f97bd48731509eae0b5c32d8449",
+   "replacement": "팔라나모: 옷가게"
+  },
+  {
+   "record_index": 9179,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "active_sign_c_goods_01",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "9d5151dd7024b71b05e5b1961a0a56e41aeb0090a9befd351d37400f5f99f975",
+   "expected_field_sha256": "ff453793f4af3fd7fc2f4dd4d40fd1c992951472d4aa93fe468a3ddf784be933",
+   "replacement": "베릭 저메인: 상인"
+  },
+  {
+   "record_index": 9287,
+   "subrecord_index": 2,
+   "record_type": "INGR",
+   "record_id": "ingred_hackle-lo_leaf_01",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "b6c19ba4012e762f05e8bdd4171cee07fc2d3946cb91f0c93be3482f618f7725",
+   "expected_field_sha256": "4299889cb7f939825e521719cf3bcb3bf32749f2ed4207dec0d77c03a733818b",
+   "replacement": "해클로 잎"
+  },
+  {
+   "record_index": 9343,
+   "subrecord_index": 2,
+   "record_type": "CONT",
+   "record_id": "flora_rm_scathecraw_01",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "70ef031fc5a32d82c293c226955198d29539ff2b141dfb495b2612c7471fbf0a",
+   "expected_field_sha256": "02c1e2a755f81919a0990eb4a685c3ad83be166ced75eb024478d6693721459e",
+   "replacement": "스캐테크로 식물"
+  },
+  {
+   "record_index": 9344,
+   "subrecord_index": 2,
+   "record_type": "CONT",
+   "record_id": "flora_rm_scathecraw_02",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "70ef031fc5a32d82c293c226955198d29539ff2b141dfb495b2612c7471fbf0a",
+   "expected_field_sha256": "02c1e2a755f81919a0990eb4a685c3ad83be166ced75eb024478d6693721459e",
+   "replacement": "스캐테크로 식물"
+  },
+  {
+   "record_index": 9757,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "furn_bannerd_goods_a4_01",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "0bb5dec63004843afd60b9288d54da7597ca8780bc00e73d3d1c21b26b19617e",
+   "expected_field_sha256": "8e43dc4a4c5feaf23fbb475c864fab10e4743e3739703197c55eb691838869b4",
+   "replacement": "파다세 셀베인: 상인"
+  },
+  {
+   "record_index": 9950,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "active_sign_c_clothing_falanaam",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "0c289b0244f6cdf04f293c7df79dccd7fa3e320327e242bf2e42c0f9911e502c",
+   "expected_field_sha256": "6aed48b7a62a29f6d744d69da293aa98d1280f97bd48731509eae0b5c32d8449",
+   "replacement": "팔라나모: 옷가게"
+  },
+  {
+   "record_index": 9951,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "active_sign_c_goods_caldera",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "9d5151dd7024b71b05e5b1961a0a56e41aeb0090a9befd351d37400f5f99f975",
+   "expected_field_sha256": "ff453793f4af3fd7fc2f4dd4d40fd1c992951472d4aa93fe468a3ddf784be933",
+   "replacement": "베릭 저메인: 상인"
+  },
+  {
+   "record_index": 9956,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "active_sign_c_pawn_irgola",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "edb09e9040611db0d5acd2e73fe45b3783b88b3489ff147a4c2de6bfd7372e6b",
+   "expected_field_sha256": "350d48fbcec9ee6668ef3dc4dd93c0edba877768da66b849a6ffd67a3f67dae5",
+   "replacement": "이르골라: 전당포"
+  },
+  {
+   "record_index": 9961,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "furn_bannerd_goods_suran_01",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "80c3d68a18d8f061d853de6b7032deba1282516fead6c30b3878c687170851af",
+   "expected_field_sha256": "1edf4d3b386fa68af0a94b324d292de1b339631ab93a8943049a343480c53200",
+   "replacement": "라르드스 오릴: 상인"
+  },
+  {
+   "record_index": 9964,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "furn_de_banner_pawn_suran",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "9552bcbe2fe53e0f5b270594e810ba053871e0ba83c19a38cb1f2de34e77a10c",
+   "expected_field_sha256": "d6812f812f3b8abf8c0bed865a5c896aad454bdd36bf2691ac325822bccc5729",
+   "replacement": "골딘 벨라람: 전당포"
+  },
+  {
+   "record_index": 9967,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "furn_bannerd_wa_shop_suran_01",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "f62162a2865010374de17a9ab7b48d09eb473876ce42814278d69bb22acf7450",
+   "expected_field_sha256": "61b6665e57403403c7c91f15cc7c1fa688ad720ac0e4b22b4eeda0a4a3b9b8bd",
+   "replacement": "가로스무크 그로-뭇구브: 대장장이"
+  },
+  {
+   "record_index": 10193,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "active_sign_maar_ganb_02",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "0a1f9592990f98cbfbd7305ae1e3ba0f3a956e536c613c1db33fba1a826fdf3c",
+   "expected_field_sha256": "b7f7fa11df85130791142c4eca3c98c351cca0a368c86ac6ecb9d4edc4f6f031",
+   "replacement": "마르 간 (뒷길)"
+  },
+  {
+   "record_index": 10196,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "active_sign_maar_ganm_02",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "840276adfebc6cdd205aa08ac7e078d013ba3c824e988b46d44d69faeb847fcc",
+   "expected_field_sha256": "23e0fae5e0c9a1d20d341f81e186a04c7d3b9788b06eb5a3b75114f033d59559",
+   "replacement": "마르 간 (큰길)"
+  },
+  {
+   "record_index": 10230,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "furn_bannerd_goods_balmoraoutf",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "1fd5b2ac7a01d30c2735a1b76d0dc1e3b78a4741bc2e96f17d4906b586e8d4df",
+   "expected_field_sha256": "c66eb4ef0a9b3dd31d1c6bae98568afb6d5b9a2b29800ab096e7d20bb298c9c9",
+   "replacement": "클라기우스 클란레르: 장비상"
+  },
+  {
+   "record_index": 10238,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "furn_bannerd_goods_aldruhnbook",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "48ba9e4ce0907386c4e2cb008161dbe7f3573ae5ad1ca5c8af6b3234bc371417",
+   "expected_field_sha256": "583e1c40a7a45481b1e179cc403a2d84e1d51669b0beb7338987f3eae79ac647",
+   "replacement": "코두스 칼로누스: 서점"
+  },
+  {
+   "record_index": 10239,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "furn_bannerd_goods_aldruhnpawn",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "1631dadf4ba872f16649c19fc67c7e9ddb74e59096275fd8910c02ec9e98740f",
+   "expected_field_sha256": "73b5d15ed987f15054baae40df5d7898bb3030b7b58f5063532e2687fc13e4a7",
+   "replacement": "데이네스 레도스릴: 전당포"
+  },
+  {
+   "record_index": 10255,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "furn_bannerd_clothing_01_ald_in",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "a622a0341919a3122023eed126542c00b5fc24b2056a77cbdef8dffc39c9f12d",
+   "expected_field_sha256": "079b8b7cd2046f5b552c122932211b69acc1d84369454f5b3bd02af1d35828fb",
+   "replacement": "비발레 테네란: 옷가게"
+  },
+  {
+   "record_index": 10296,
+   "subrecord_index": 2,
+   "record_type": "CONT",
+   "record_id": "urn_ash_brinne00_unique",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "a803defd905935b9c8f0c0f09eee4148f99f706f78d83a04fca6fbaef234ac4c",
+   "expected_field_sha256": "ab6a71b65e2342ff2c0fd5cb2481240d483c55eb56147369de8628d5871c7769",
+   "replacement": "\"브린 경\"이라는 라벨이 붙은 항아리"
+  },
+  {
+   "record_index": 10312,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "furn_bannerd_clothing_01_hastie",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "4bf639728e767c4563e095fda4e7799c9698f35093cb0e6623e67a07ce338ebf",
+   "expected_field_sha256": "b7dc73739963782a8af8e10e22d57c41c68456a4e16668258aa1c81d4befdf89",
+   "replacement": "밀리에 하스티엔: 고급 옷가게"
+  },
+  {
+   "record_index": 10341,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "furn_banner_tavern_elven",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "070081e860997966ca98fd786177ec93754ef78ed536b790808c51381175ea5c",
+   "expected_field_sha256": "92967dd2cc14f15289a2864dbe240fd18b63131dffca96e0710f06c915cf26eb",
+   "replacement": "엘프 연합 코너클럽"
+  },
+  {
+   "record_index": 10346,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "furn_bannerd_goods_braven",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "d04ec6a179cc1112944dd3741fdc9d01f4ffea761c5b605d4d652970f225cf45",
+   "expected_field_sha256": "e71febce0a9becea709b0ff32bc3fac7aa5d14526fa8a2a0712f80c2efab92b0",
+   "replacement": "테르부르 브라벤: 상인"
+  },
+  {
+   "record_index": 10358,
+   "subrecord_index": 2,
+   "record_type": "CONT",
+   "record_id": "urn_ash_nan00_unique",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "9a471ef365ae75f5a787bec9d31406f4e11d262fe8cd4beb9d09facfc6605709",
+   "expected_field_sha256": "8b158e7c49f2efcdb477090bc07d164c01809dc9147b215ec0763140b825d6ed",
+   "replacement": "\"D. 브라이언트\"라는 라벨이 붙은 항아리"
+  },
+  {
+   "record_index": 10372,
+   "subrecord_index": 2,
+   "record_type": "CONT",
+   "record_id": "urn_ash_lyngas00_unique",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "46bfc3769e91ee1ba2240c41e516331087fb535c9e823bfb25a6010c235acba4",
+   "expected_field_sha256": "3645138bca3025c07dd4fb685513d25cf41620061ec42981ab301004389f9ff6",
+   "replacement": "\"G. 링가스\"라는 라벨이 붙은 항아리"
+  },
+  {
+   "record_index": 10383,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "furn_bannerd_clothing_v_ah",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "51cce3cf6b5dd99d48e29ef422cc4b5990bfbf808404d693bf87760540e8627a",
+   "expected_field_sha256": "e0089b0b263067d10108e08ca2040eddf6a3a2b0a6207a83c713d0ff9fce9042",
+   "replacement": "아그리피나 헤렌니아: 옷가게"
+  },
+  {
+   "record_index": 10441,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "furn_bannerd_alchemy_v_j",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "445acb3c6990f9b63e8a63924b85709b7c83642b929865436ff618967d3c1ebb",
+   "expected_field_sha256": "a7d5bafc93861137af1ad71368367c0c9f06255a77ec080248532f5411a3891a",
+   "replacement": "자라샤: 치유사"
+  },
+  {
+   "record_index": 10456,
+   "subrecord_index": 2,
+   "record_type": "CONT",
+   "record_id": "de_drawers_divayth00",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "da7aad507eaeee6d684b1c5ca91e8f810254e4324a4b8b305f80090a5fed121a",
+   "expected_field_sha256": "9855a999ce9f49da112c1d0277745a29b1973cd71548fa0b441a72c0f89cf598",
+   "replacement": "디바이스의 서랍장"
+  },
+  {
+   "record_index": 10457,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "furn_banner_tavern_gnisis",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "f0c30fbd3ede16275acba5fc2baf4c3acb662f004a9d56294aad4809760605fd",
+   "expected_field_sha256": "e70577e2d086921bc69dea6ab71cf889d4c24bb42f0efb759928f62783cbdeab",
+   "replacement": "마다흐 교역소"
+  },
+  {
+   "record_index": 10463,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "furn_bannerd_wa_shop_telaruhn",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "2cee8da43b011414fd39f45830873983a46fbcacd5edc138669b44c96ea04405",
+   "expected_field_sha256": "c15b1029c20f70fdc177beae0d691754702502d7e76d9caf5d291eea74adade4",
+   "replacement": "아리네 텔님: 대장장이"
+  },
+  {
+   "record_index": 10465,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "furn_bannerd_goods_telaruhn",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "670139a0dd0c502d69705c0df2e1a4644b14b4ef8a221a42ac8333451c563ae2",
+   "expected_field_sha256": "ef8bf6d1379cdd7b109096e8d4f9833ca0b6df4d69e9faaa5110478ad10615ce",
+   "replacement": "페렐레 아트람: 상인"
+  },
+  {
+   "record_index": 10468,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "furn_bannerd_wa_shop_suran",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "f62162a2865010374de17a9ab7b48d09eb473876ce42814278d69bb22acf7450",
+   "expected_field_sha256": "61b6665e57403403c7c91f15cc7c1fa688ad720ac0e4b22b4eeda0a4a3b9b8bd",
+   "replacement": "가로스무크 그로-뭇구브: 대장장이"
+  },
+  {
+   "record_index": 10491,
+   "subrecord_index": 2,
+   "record_type": "ACTI",
+   "record_id": "furn_bannerd_books_aldruhnbook",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "48ba9e4ce0907386c4e2cb008161dbe7f3573ae5ad1ca5c8af6b3234bc371417",
+   "expected_field_sha256": "583e1c40a7a45481b1e179cc403a2d84e1d51669b0beb7338987f3eae79ac647",
+   "replacement": "코두스 칼로누스: 서점"
+  },
+  {
+   "record_index": 10581,
+   "subrecord_index": 2,
+   "record_type": "DOOR",
+   "record_id": "ex_dae_door_static",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "1c2debdb5d370b2ba80b9e7848ddc5a4dfe18acafb15f2ab9aa0c15de09aa0ba",
+   "expected_field_sha256": "f164c261a6232256046edf1b0a1f65c2bce803474363b683056c5b44c512a05f",
+   "replacement": "아누드나비아로 향하는 막힌 문"
+  },
+  {
+   "record_index": 10879,
+   "subrecord_index": 2,
+   "record_type": "CONT",
+   "record_id": "crate_andren_uni",
+   "field": "FNAM",
+   "reasons": [
+    "name"
+   ],
+   "field_sha256": "a504ad85658d133928f4adc5292ba5749d0325b554178d52a7860cba8c6d3b58",
+   "expected_field_sha256": "906d5f5b0b021186b4ccc35bb8de1548c5c757d17d6a64bb2cecf1cdc87a5010",
+   "replacement": "안드렌 소유 - 손대지 마시오!"
+  },
+  {
+   "record_index": 14196,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "24991678436253794",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "df91cdc369ad5cf31b01324ad598ebe3db1fe1ba61b8d35b1f55b5f4e3b1a4a6",
+   "expected_field_sha256": "480b8fd21ea36d50ba5c32452de31dbf7caf6be3a9ef35e21e853f7c164bd90a",
+   "replacement": "너는 결코 하찮은 상대가 아니군. 네 말에서 명예를, 가슴에서 용기를 느낀다. 너를 죽인다면 후회하겠지. 하지만 네가 @나를 죽인다#면 더 크게 후회할 것 같군. 좋다. 술-마툴이 내게 화를 낼지도 모르지만, 그 정도는 감당할 수 있겠지. 아쉬칸의 유르트로 가서 술-마툴과 이야기해. 질문을 하고, 내가 보냈다고 전해."
+  },
+  {
+   "record_index": 14512,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "2363974602738031516",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "d4ab0997a5aab461020adf82b3cd37d897ac859cbb40281d14968a41f8e210cc",
+   "expected_field_sha256": "5d3662d2364b6b4e5d21c75299a3586de929354aceb0030885af9262a39102c4",
+   "replacement": "바덴펠 원주민들이 이름으로 아는 다고스 우르의 괴물 종복들입니다. @코프러스 짐승에#는 코프러스 추적자와 절름발이 코프러스가 있습니다. 다고스의 하급 추종자에는 재의 노예와 재의 좀비가 있습니다. 다고스 우르의 종복 가운데 가장 강력하고 두려운 존재는 재의 구울, 승천한 잠든 자, 애쉬 뱀파이어입니다."
+  },
+  {
+   "record_index": 14513,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "101215112437624640",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "4741b536129798deb66c20e5101788e49102e3e4316220b405a1cf447b97ec07",
+   "expected_field_sha256": "3e79cee4e0fe4e94038f9e15a6aa7b8f08f7bab4cafde8fa657b5bd25b09c985",
+   "replacement": "바덴펠 원주민들이 이름으로 아는 다고스 우르의 괴물 종복들입니다. @코프러스 짐승에#는 코프러스 추적자와 절름발이 코프러스가 있습니다. 다고스의 하급 추종자에는 재의 노예와 재의 좀비가 있습니다. 다고스 우르의 종복 가운데 가장 강력하고 두려운 존재는 재의 구울, 승천한 잠든 자, @애쉬 뱀파이어입니다.#"
+  },
+  {
+   "record_index": 14688,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "13197204303127218833",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "d5075ea8328b89b77f3c8f6bdb78a32e9685fe0752ca2f2ef4fbb1ab280bede6",
+   "expected_field_sha256": "1dddc0c5644c8e68dc803bbf63f40dbb8641fbce39ab0dd5b2546e3cd4cf4da6",
+   "replacement": "그렇소? @물약을 전달#하러 왔다고? 그런데 물약은 어디 있소?"
+  },
+  {
+   "record_index": 14910,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "297827496882022317",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "f98a001e2ede7ec11af6092c203b5cb1aef9dafa628dc2cd14f0955a1f9c8e49",
+   "expected_field_sha256": "81e796ac6193caf719897d649aac450dc4df32e2d3dab9ec9bb28e70dba9b10f",
+   "replacement": "동제국 회사는 황제가 인가하고 황제가 @임명한 이사회가 경영하는# 독점 무역 기업입니다. 회사는 플린, 에보니 원석, @글래스 원석#, 드웨머 유물 같은 특정 상품을 독점적으로 거래할 권한을 지니며, 크와마 알, 마시메로 펄프, 솔트라이스, 텔바니 벌레 사향 같은 일반 및 이국 상품의 수출입에서도 유리한 관세와 규정을 적용받습니다."
+  },
+  {
+   "record_index": 15029,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "421414877711310587",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "003a5bf7a9198e989dfc52f89244f4b8f2f8f0dc4c10913f0dea1e4e18af58ee",
+   "expected_field_sha256": "2be3c70ea9dee9e679b9e1ebc76d19de0b835115c965adeea1642c4000397d0e",
+   "replacement": "위조된 토지 증서는 이미 내게 주었습니다. 오디네이터들이 이 일을 조사하도록 하겠습니다."
+  },
+  {
+   "record_index": 15032,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "20629633195515562",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "0ad5adce02a5e4df6231b6844dfd95031607ccc55f14824b62d4e574799d22c1",
+   "expected_field_sha256": "fb0d72645d557e229deb361f73f70623c0cf4431e1a707d208dacf4aef31a534",
+   "replacement": "오드랄이 아직도 내 일에 간섭하다니 믿을 수 없군요. 그에게 불리한 증거로 쓸 수 있도록 당신이 가진 위조된 토지 증서를 내게 주겠습니까?"
+  },
+  {
+   "record_index": 15062,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "9095164821621212302",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "e8467933ccdd021a25266e6f604ea29e39d6297575a3c403097ba5d34af721d1",
+   "expected_field_sha256": "ce7b96cd997fc066186d0b9718816707842eb03ed657625b774421fe76c4f4e2",
+   "replacement": "알 광산에서 일하라고요? 몇 달 만에 들은 말 중 최고군요. 슈르단-라플라이가 어디 있는지 압니다. 그곳에서 만나죠. 돈을 헛쓰지 않았다는 걸 증명하겠습니다."
+  },
+  {
+   "record_index": 15067,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "31481326321608422602",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "50c519c276727871418387e557b46c156c3aa812c98d0968c3f5d42003f98004",
+   "expected_field_sha256": "6f03c440ee105e52fb83e9c5c66c9379b493ff9da95ef668990aefd4f1c3af2b",
+   "replacement": "도적과 @황폐병에도# 불구하고 슈르단-라플라이 광산이 다시 문을 연다고 들었습니다. 당신과 당신의 가문을 충실히 섬기겠습니다. 며칠 안에 작업반을 이끌고 광산으로 가겠습니다."
+  },
+  {
+   "record_index": 15139,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "1231318026306519354",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "f499dd97e9f1510d1f99820bc3534a7ba953e6c337dd048cfa7d8f91567e62b8",
+   "expected_field_sha256": "99d02f2cb654b008974fb73612bef7d574ae46df7a037724d07500f4036bbc86",
+   "replacement": "내 환영에 따르면 @전쟁망치# 스컬 크러셔는 통로가 무너져 하층 구역으로 가는 길이 봉인된 데이드릭 유적에서 발견될 것입니다."
+  },
+  {
+   "record_index": 15482,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "247051467517838384",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "bcd099e99cb86528208643374ca9bc639b6577e1275525217931835ec7d39be2",
+   "expected_field_sha256": "6a8e454986e9285ffc5dde50254419d94a6dc1b6cd04850639815eae46f34e59",
+   "replacement": "그래, @글래스 원석# 한 짐 전체야. 내 물건을 되찾고 훔쳐 간 그 개자식들을 죽여 준다면, 앞으로 돈을 꽤 아낄 수 있는 상인의 비결 몇 가지를 가르쳐 주지. 내 '경비병' 알부르 흘레란과 돈디르는 멀리 가지 못했을 거야. 그 멍청한 쓰레기들은 아마 이 근처 어딘가에 틀어박혀 내 전리품을 세고 있겠지! 남동쪽을 찾아봐. 그쪽으로 갔어."
+  },
+  {
+   "record_index": 15896,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "2901513671322467390",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "17845f3c54f0951abc6aad9f93410cc18eb22ed9290ed2b60cc556a774690917",
+   "expected_field_sha256": "b2bb7bc74af3a5316ed70d027d8f36168d40b8edeb3a7512075527c7f06747ca",
+   "replacement": "애쉬랜더 부족들의 현명한 @여인들과# 이야기하십시오. 들은 바에 따르면 에라베님순이나 우르실라쿠는 동의하지 않을 것 같습니다. 자이나브는 동의할 수도 있지만, 먼저 아헤무사와 이야기해 보겠습니다."
+  },
+  {
+   "record_index": 16250,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "259837412284349153",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "e276d8fd82fac3cfe55dad3a79977038262d0084aa4dce8ddf43498004252b46",
+   "expected_field_sha256": "ded44ddf44c9cda0ef1b98ec6360759049fee6d838010c5303589eac607905fc",
+   "replacement": "절구와 공이는 연금술 조제에 쓰이는 @원료를# 기계적으로 갈아 가루나 반죽으로 만드는 그릇과 분쇄 도구입니다."
+  },
+  {
+   "record_index": 16251,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "77722043289418006",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "e276d8fd82fac3cfe55dad3a79977038262d0084aa4dce8ddf43498004252b46",
+   "expected_field_sha256": "ded44ddf44c9cda0ef1b98ec6360759049fee6d838010c5303589eac607905fc",
+   "replacement": "절구와 공이는 연금술 조제에 쓰이는 @원료를# 기계적으로 갈아 가루나 반죽으로 만드는 그릇과 분쇄 도구입니다."
+  },
+  {
+   "record_index": 16826,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "17130149481805813704",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "0005020eeaae5ede892a9f8ebabf5ee9fd07969212deb0d7d37225a1e3830a5f",
+   "expected_field_sha256": "f9cef9db82040390503b618da39e446d1c244cc003c6eb1fc9971fd93c386a36",
+   "replacement": "첫 번째 저주, 불의 저주\r\n두 번째 저주, 재의 저주\r\n세 번째 저주, 살의 저주\r\n네 번째 저주, 유령의 저주\r\n다섯 번째 저주, 씨앗의 저주\r\n여섯 번째 저주, 절망의 저주\r\n일곱 번째 저주, 꿈의 저주"
+  },
+  {
+   "record_index": 16827,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "32192118222595624495",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "019ce52b7293792fe79fa80e22a16ac9126b897ca32fdd5221588578048a6744",
+   "expected_field_sha256": "286d60de322613378c73140295f84f2c1bdac2140561119c7509681d588c5c07",
+   "replacement": "\"일곱 저주\"에는 다음과 같이 적혀 있네.\r\n\r\n애도받지 못한 가문의 문을 지나\r\n비웃는 자는 비웃고 꾀하는 자는 꾀하는 곳\r\n맹세를 깬 가문의 전당에서\r\n모독당한 신들의 일곱 저주가 울려 퍼진다"
+  },
+  {
+   "record_index": 18831,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "22287356978105102",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "ffd07177baf51dbf02b2a5565afec2e156c710b1ffbd3dc32fd35f39c939527f",
+   "expected_field_sha256": "27f2df0687bc467e0e9bf6e1e0039953283eef886963adc154e7005b4c216cec",
+   "replacement": "우르실라쿠 야영지는 바덴펠 북부 해안을 따라 내륙에 있으며, 쿨 마을에서 수많은 걸음 동쪽에, 알드 레다이니아에서 레이서가 곧장 날아가듯 남쪽에 있다."
+  },
+  {
+   "record_index": 20082,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "8621243691392818650",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "bf9b4de257ebe9f490a6e47ca23e040696e0e695f0c2b135a78adcc2a4d57244",
+   "expected_field_sha256": "a974dad14fd0cafa717473e0d430fb35b050bd0c3952593fb176f1ff072fbf26",
+   "replacement": "레도란 가문은 바덴펠의 세 대가문 중 하나요. 레도란은 의무와 진중함, 경건함을 귀하게 여기지. 가볍고 무책임한 삶은 살 가치가 없다고 믿소. 더 알고 싶다면 그들의 권력 @중심지인 알드룬으로# 가시오."
+  },
+  {
+   "record_index": 21210,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "1297126814324225932",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "cae92c70dc4f27238ab4be309f68c52e34cc0f69fc986a892b1c328d9fceb43d",
+   "expected_field_sha256": "05d275eb27b34a6e83635468762e6513ab1dc7eeedfd16ee1d02b137ed8dc119",
+   "replacement": "수많은 시련이 모습을 드러내고\r\n이방인의 운명, 저주의 재앙을.\r\n수많은 시금석이 이방인을 시험하니\r\n많은 이가 쓰러지되 하나만이 남으리라."
+  },
+  {
+   "record_index": 21377,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "19490137733140524327",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "272e4a138ad439aee6e7a34675b3d126cfac3c4a8fc087073644ab59872b8034",
+   "expected_field_sha256": "ef517c340448492535b7963b840f85ac898956b248cdc3549c68a1026a9e7132",
+   "replacement": "그래요. 알드 데이드로스는 정말 아헤무사에게 안전한 피난처입니다. 고맙습니다, %PCName."
+  },
+  {
+   "record_index": 21378,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "877220269297527221",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "3be3fe8f273677d5bc812b20f7d5c28fb98c3624f3e3e9ca697c57b9bd0256c0",
+   "expected_field_sha256": "958475049291c7eb897910e7f191c809168b25d1b11dfce2e6b6cc60ab07c185",
+   "replacement": "알드 데이드로스를 아헤무사에게 안전한 곳으로 만들었습니까? 사제 흘리레니 인다벨은 처리했습니까? 우리를 위협할 셰오고라스의 광신도나 생물이 있습니까? 우리에게 해를 끼칠 다른 위험은 없습니까? 기억하십시오... 그곳이 안전한지 확인하려면 내가 알드 데이드로스까지 @동행해# 직접 보아야 합니다. 내가 여정 중에 죽는다면 그곳은 안전하지 않은 것입니다... 그리고 당신은 아헤무사 네레바린으로 지명되지 못할 것입니다."
+  },
+  {
+   "record_index": 21379,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "361921234262745713",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "60524b822d4c8a44fee1fd393481cbd2b03d5b29dc95541a517c85200571c897",
+   "expected_field_sha256": "7493cfef5d18386442a01f3a4340769fb9e9065480a33df9f673adf6ad4da81e",
+   "replacement": "먼저 알드 데이드로스로 가십시오. 그곳을 아헤무사에게 안전한 곳으로 만드십시오. 영웅은 당신입니다. 무엇을 해야 하는지는 당신이 결정하십시오. 우리는 '안전하다'는 말의 의미를 흥정하는 상인이 아닙니다. 우리는 호전적인 부족도 아닙니다. 우리에게는 강한 전사나 마녀 마법사가 많지 않습니다. 알드 데이드로스를 우리에게 안전한 곳으로 만드십시오. 그다음 내가 당신과 동행하겠습니다. 그곳에 가면 안전한지 함께 판단할 것입니다."
+  },
+  {
+   "record_index": 22196,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "714828109185914298",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "ff95aa845bafdbb2b5e63a4beb3b1924e2ac675ed5b7305bf4b7c62c68579554",
+   "expected_field_sha256": "b21a90c1478c7ee9310d0558ff1c8b420903131c5461dd2b803955bf159dabb4",
+   "replacement": "@우리 일이# 끝나면 자네의 승진을 고려하겠네."
+  },
+  {
+   "record_index": 22198,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "26003290602717310479",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "ff95aa845bafdbb2b5e63a4beb3b1924e2ac675ed5b7305bf4b7c62c68579554",
+   "expected_field_sha256": "b21a90c1478c7ee9310d0558ff1c8b420903131c5461dd2b803955bf159dabb4",
+   "replacement": "@우리 일이# 끝나면 자네의 승진을 고려하겠네."
+  },
+  {
+   "record_index": 22435,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "145954890561910778",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "0ea2380b2fc5f48aac405e9f24bdac074c6911168b248b745e144e47613d7908",
+   "expected_field_sha256": "8bd2d5ecd25a3c5632e8ad738a4eb6e040924dd31dbef8efc6a8f0dc216a3ea1",
+   "replacement": "바늘귀는 바람의 이빨 사이에 있고\r\n동굴의 입은 진주의 껍질 안에 있으며\r\n꿈은 문이고 @별은 열쇠다#"
+  },
+  {
+   "record_index": 22637,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "237827642143226341",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "7028be9d03bcf0bf6dbcb152af8a54769728df3c263a4918f339aec6fff80ffd",
+   "expected_field_sha256": "52940e59ff6d7aa60f7020b6b349f289f0b0e199897db5021f49ce927533324c",
+   "replacement": "긴 꼬리의 절벽질주자는 척추를 따라 커다란 수직 돛이 솟아 있는 공격적이고 위험한 비행 생물이다. 토착 조류를 닮은 절벽@질주자의 깃털은# 이 지역과 제국 전역에서 의복과 생활용품의 장식으로 쓰인다."
+  },
+  {
+   "record_index": 22638,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "1236139141137818777",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "7028be9d03bcf0bf6dbcb152af8a54769728df3c263a4918f339aec6fff80ffd",
+   "expected_field_sha256": "52940e59ff6d7aa60f7020b6b349f289f0b0e199897db5021f49ce927533324c",
+   "replacement": "긴 꼬리의 절벽질주자는 척추를 따라 커다란 수직 돛이 솟아 있는 공격적이고 위험한 비행 생물이다. 토착 조류를 닮은 절벽@질주자의 깃털은# 이 지역과 제국 전역에서 의복과 생활용품의 장식으로 쓰인다."
+  },
+  {
+   "record_index": 22687,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "23499284311320161",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "54ba6edb5e42123921ed9c61381266bbdc3331efb78ab9702917ccb63e367c81",
+   "expected_field_sha256": "400e6ce7574ad11e2fab6eb7fb9b856771399ca45e2c36faafd131b9d85ddc1e",
+   "replacement": "오디네이터들이 우리에게 사냥 대결을 걸어왔다. 그들은 코프루스 짐승의 가죽을 가져오겠다고 장담했지. 우리는 @드웨머# 센추리온의 고철을 가져와 그보다 한 수 위임을 보여 줄 거다. 이 근처에서 내가 아는 드웨머 유적은 북쪽의 아르크응탄드뿐이다. 하지만 도적들이 점거했다는 소문이 있다."
+  },
+  {
+   "record_index": 22759,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "1563613919209563316",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "460bfc1aa3e4b8d37b4678ec66dcc320b42819e4d1ecb24de8a048e60f88f284",
+   "expected_field_sha256": "2c3500a9d2d08ee4cfb16eb33790fb3029905c15dd240685bdd24c00ec9c471e",
+   "replacement": "바덴펠은 모로윈드의 @여섯 제국# 행정 구역 중 하나다. @바덴펠 구역은# 거대한 화산 붉은 산이 지배하고 주변의 내해로 모로윈드 본토와 단절된 거대한 육지인 바덴펠 섬을 포함한다. 바덴펠 북쪽의 파도메익 대양 일부는 유령의 바다로 알려져 있다."
+  },
+  {
+   "record_index": 23524,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "2854831002501010661",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "ec3747c3bd8a0035af543136bcb4857a7aee7ed08b80a8f6bfd4ef5a8bc0a2bc",
+   "expected_field_sha256": "d7a2f927cbf00341689e8db583700e387a0318b6317e200a75416b1ab3fc9eac",
+   "replacement": "이에니스 형제를 제거했나? 강한 적들이라는 건 알지만, 그들은 @우리 적의# 큰 힘이야."
+  },
+  {
+   "record_index": 24351,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "12344873267534806",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "e97e5013a4c5c2186fcae886c7de115e0c62948008d9f94ed3cb8c795392dab7",
+   "expected_field_sha256": "0e6024c97299d1260fd38943e0e0050ca71704aad8ce435f955d0c5be4c4d387",
+   "replacement": "그니시스와 @알드룬을# 잇는 길의 카구티 소굴을 처리했나?"
+  },
+  {
+   "record_index": 24734,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "32172227631223427895",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "3a4b6a39d466e27eaa57987161e04b87107b1ffde5e012f617a728f8f27a1d88",
+   "expected_field_sha256": "de5cfc83417d58e81d39fb5e85fb59932b65fb4e872c0d8a388cc973b43f9438",
+   "replacement": "규칙을 어겼군. 규칙은 간단하다. 블레이드에게서 훔치지 말 것. 블레이드를 공격하지 말 것. 규칙을 어기면 블레이드에서 쫓겨난다. 영원히. 여기서 나가라. 그리고 다시는 돌아오지 마라.\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 24735,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "17668159261022415124",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "371fb6e8c3c140492f921701f8600f8912a4318bae50ae3d305ae3c198fc4266",
+   "expected_field_sha256": "49150b8a3c236bbcb2ed7fbbe91e79cc2e47e6bcfa28427d585883bd4accb3a6",
+   "replacement": "뭐라고?! 디바이스 피르가 죽었다고? 그것도 네 책임이라고? 그는 코프루스 치료법을 찾을 유일한 희망이었다. 당장 꺼져! 다시는 돌아오지 마라! 황제가 뭘 원하는지는 상관없다! 네 변명도 상관없다! 당장 꺼져!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 24736,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "1886430086277522541",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "851ba1071224b09bede10985f17e3b06f0c6769c18e37defee6ac04f37c6795e",
+   "expected_field_sha256": "379c48640e6e86a9e7e8f00bc27993a4bb52b4d790c15a1034b2723a15e8fd9d",
+   "replacement": "뭐라고?! 벅모스 요새의 용사 레사 풀리아가 죽었다고? 그것도 네 책임이라고? 당장 꺼져! 다시는 돌아오지 마라! 황제가 뭘 원하는지는 상관없다! 네 변명도 상관없다! 당장 꺼져!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 24737,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "2629414065284123305",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "f6b88f1d6fac96104331ddc5e7029fdb7ee125e95a280207014f9d9468542478",
+   "expected_field_sha256": "020d5fddead68d1837877858cd4fb2b5734546f97676e9bd30d48c86b698999b",
+   "replacement": "뭐라고?! 우르실라쿠의 아쉬칸 술-마툴이 죽었다고? 그것도 네 책임이라고? 이제 니바니 메사는 절대 너와 이야기하지 않을 것이다. 당장 꺼져! 다시는 돌아오지 마라! 황제가 뭘 원하는지는 상관없다! 네 변명도 상관없다! 당장 꺼져!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 24738,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "29544190312840224598",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "3d691809d61caa6eaad19e1433ef6915cb5bdea0e78a8091381196df5c7c9233",
+   "expected_field_sha256": "00f54ec85ea2c98f93a619161cc8a5db1a787723da96fbd7b8770aa63a100d9a",
+   "replacement": "뭐라고?! 우르실라쿠의 현녀 니바니 메사가 죽었다고? 그것도 네 책임이라고? 이제 술-마툴은 절대 너와 이야기하지 않을 것이다. 당장 꺼져! 다시는 돌아오지 마라! 황제가 뭘 원하는지는 상관없다! 네 변명도 상관없다! 당장 꺼져!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 24739,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "70081136865824902",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "2b42b4a00386a8fb26e2b2d5c7486c86a4e87a0c4970771e6ef94d05e035d3df",
+   "expected_field_sha256": "ae8cd2751318dac0598e59d27ec648ae6c722bccbe7406c3f2194edb970b92ed",
+   "replacement": "뭐라고?! 우르실라쿠의 굴라칸 자바문드가 죽었다고? 그것도 네 책임이라고? 이제 술-마툴과 니바니 메사는 절대 너와 이야기하지 않을 것이다. 당장 꺼져! 다시는 돌아오지 마라! 황제가 뭘 원하는지는 상관없다! 네 변명도 상관없다! 당장 꺼져!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 24740,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "18332260648157957",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "1b4b3524f626e35dd5a0cdef3e1900bc62dac55c4944e76b99fe35fe97f2fffb",
+   "expected_field_sha256": "6f57b9737f406f8920f371d629df165ba37090f06bf6af69ba28d61415b94ae5",
+   "replacement": "뭐라고?! 핫사우르 잔이수바니가 죽었다고? 그것도 네 책임이라고? 당장 꺼져! 다시는 돌아오지 마라! 황제가 뭘 원하는지는 상관없다! 네 변명도 상관없다! 당장 꺼져!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 24741,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "22259153216233958",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "6ffd99d2ff302613a2cbe82851714143942903ff82364c536bf577089ce661fa",
+   "expected_field_sha256": "4e5988b6ddfd3efa601e7e4a0b0cd8d230554b506b3192087132afa4306eb502",
+   "replacement": "뭐라고?! 메라 밀로가 죽었다고? 그것도 네 책임이라고? 당장 꺼져! 다시는 돌아오지 마라! 황제가 뭘 원하는지는 상관없다! 네 변명도 상관없다! 당장 꺼져!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 24742,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "618396582369323587",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "7643cf45b8e127ac8ba4a280c3645645fbf79723525736d5051b86ad24e8fff6",
+   "expected_field_sha256": "9cf72ecb6dc77e96e2b4a87e4879fa04b754390de258057ffba6ffa8c5b77aae",
+   "replacement": "뭐라고?! 훌레가 죽었다고? 그것도 네 책임이라고? 당장 꺼져! 다시는 돌아오지 마라! 황제가 뭘 원하는지는 상관없다! 네 변명도 상관없다! 당장 꺼져!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 24743,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "17065200694327780",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "90d4d61b11f16ebe9ef3612fcc0ffbe1c102682b306efc138af9dc16ebe79dec",
+   "expected_field_sha256": "8e7af92d2ff7a7c7735d78173263e0bb68f5326e6efe8f708767581b3500548c",
+   "replacement": "뭐라고?! 아디라니르가 죽었다고? 그것도 네 책임이라고? 당장 꺼져! 다시는 돌아오지 마라! 황제가 뭘 원하는지는 상관없다! 네 변명도 상관없다! 당장 꺼져!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 24744,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "281053024103312452",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "4bee047fe6d14bc37cf4fe339b00ba78c8bdd5c5965673be24965e4de5a88c35",
+   "expected_field_sha256": "13d879497911c0fe4e602d0985983d7ece2e14de3240b37060b28eccec089c75",
+   "replacement": "뭐라고?! 사른 그라-뭇고브가 죽었다고? 그것도 네 책임이라고? 당장 꺼져! 다시는 돌아오지 마라! 황제가 뭘 원하는지는 상관없다! 네 변명도 상관없다! 당장 꺼져!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 24745,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "566093261903016244",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "45c652669c4118b3239e83f5ced3d9cbfbb5465e8ea83978551a5dcc8fcb7d93",
+   "expected_field_sha256": "62927c919b90332992c5436bb5ac41e07a4285778b79333e9244af0897d79cd1",
+   "replacement": "뭐라고?! 하스팟 안타볼리스가 죽었다고? 그것도 네 책임이라고? 당장 꺼져! 다시는 돌아오지 마라! 황제가 뭘 원하는지는 상관없다! 네 변명도 상관없다! 당장 꺼져!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 25935,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "12310605815888204",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "1382faa0ca5ed57e039bc895a10afd37147465dca5d2be8216eadf0f430a0bdc",
+   "expected_field_sha256": "b4e17bb6096dde896330cda6ef198f001df32b0de0fe19bdd448453ecf48ad96",
+   "replacement": "좋습니다. 이제 당신은 @에라베님순의 네레바린#입니다. 그것이 무엇을 뜻하는지 이제 알게 되겠지요."
+  },
+  {
+   "record_index": 25958,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "25335164533246431867",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "c73147d9fa2434cda3d71d64f3ba2d882a75ebc18361118c5b7c5ca5d8e6514d",
+   "expected_field_sha256": "2481e136d51942abb675e665d1b2c2e9d69e81b1709584e5997baf03a155c8a7",
+   "replacement": "그렇습니다. 나는 당신을 @자이나브의 네레바린#으로 선포했습니다. 우리는 당신의 활약에 관한 이야기를 관심 있게 들을 것입니다, %PCName."
+  },
+  {
+   "record_index": 25961,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "22466138011353127518",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "21aeba1d23db008d35c8c7e988dcaa24f82a65448d94878f88403f33a40b129d",
+   "expected_field_sha256": "4cf2b5dc428d457cca726f06736eafc8040d1a33f86a8c4646460b15915bfc2c",
+   "replacement": "흠. 그래서 뱀파이어 칼바리오를 죽였다고요? 에헴. 좋습니다. 당신을 @자이나브의 네레바린#으로 기꺼이 인정하겠습니다. 하지만... 아쉬칸에게 영예를 청하는 자는 존경의 표시로 아쉬칸에게 후한 선물을 바치는 것이 관례입니다. 당신은 외지인이라 우리 관습을 모르니, 내가 받고 싶은 선물을 직접 말해 주는 큰 호의를 베풀죠. 고귀한 텔바니 신부입니다. 예쁘고, 통통하며, 내게 많은 아들을 낳아 줄 만큼 엉덩이가 큰 여자요."
+  },
+  {
+   "record_index": 25969,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "167812978418042573",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "65ad416173181ceb1d1d285f8172d981a3cd5f5e91d6ba286e26d892ae452242",
+   "expected_field_sha256": "f0b3a71eced2efc5327cbd9df7739f558f78ce682fb7b4fa3d33f8cb6bf1b37e",
+   "replacement": "당신은 @아헤무사의 네레바린#입니다. 내가 당신을 선포하고 매드스톤을 주었으니, 황무지의 모든 부족민이 당신을 알아볼 것입니다."
+  },
+  {
+   "record_index": 25971,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "183689411791916645",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "85ccfbc0d933862aa1935cc4ecd2eef55cb797e3944313dc82104f7eedefd6e7",
+   "expected_field_sha256": "e14876a06f84d1adb92e24ce928f54403373f95933eaded03451d142bb82e2d4",
+   "replacement": "당신의 증거를 살펴보고 이야기를 듣겠습니다. 내가 만족한다면 관습과 예언에 따라 당신을 @아헤무사의 네레바린#으로 선포하겠습니다. 하지만 대가가 있습니다. 아헤무사에게는 안전한 곳이 필요하며, 당신이 그곳을 마련해야 합니다."
+  },
+  {
+   "record_index": 26047,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "3136811167184502515",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "8003853edd5069c0956fa4df1d0520be7fc2ee31d9b374706da652e84b7485e3",
+   "expected_field_sha256": "34241b76140da5b62bdeaa707f844c75de65fc50b52a8e14c15749189efb92b5",
+   "replacement": "애쉬랜더는 모로윈드 황무지를 떠도는 유목민 던머 야만인들입니다. 작고 이동 가능한 오두막으로 이루어진 야영지에서 살며, 구아를 기르고 야생동물을 사냥해 고기와 가죽을 얻습니다. 전통적으로 애쉬랜더는 전리품과 노예를 얻기 위해 정착지와 다른 부족을 습격할 권리가 있다고 주장합니다. 애쉬랜더는 @선조를# 숭배하며, 지혜로운 @여인들의# 신비한 지혜와 예언을 조언으로 삼는 아쉬칸 전쟁 족장들이 이끕니다. 그들을 방문할 생각이라면 애쉬랜더의 관습을 조금 알아 두는 것이 좋습니다."
+  },
+  {
+   "record_index": 26181,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "31320243831332514159",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "96e8f5b347f966888c7aab19a9f078e9afe378421b76005873bdb6e22456ca12",
+   "expected_field_sha256": "235467cb2f2e75e3659bd40807b1c22e910a2504e8b85e3b03243c66c819fa77",
+   "replacement": "고스트펜스는 붉은 산을 완전히 둘러싼 마법 장벽입니다. 이 장벽은 황폐 폭풍과 @황폐병에 걸린 괴물들이# 바덴펠 전역으로 퍼지는 것을 막습니다."
+  },
+  {
+   "record_index": 26182,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "5739161111883011145",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "96e8f5b347f966888c7aab19a9f078e9afe378421b76005873bdb6e22456ca12",
+   "expected_field_sha256": "235467cb2f2e75e3659bd40807b1c22e910a2504e8b85e3b03243c66c819fa77",
+   "replacement": "고스트펜스는 붉은 산을 완전히 둘러싼 마법 장벽입니다. 이 장벽은 황폐 폭풍과 @황폐병에 걸린 괴물들이# 바덴펠 전역으로 퍼지는 것을 막습니다."
+  },
+  {
+   "record_index": 26183,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "479716640537731739",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "b08fc633844e1e8288538e4dfd861271f5afbc1dc6da686b7028f40acd231f93",
+   "expected_field_sha256": "8f290e70cdbac88e282732d3ce01b1431ed3856397c4643f96bf91fa1588becf",
+   "replacement": "고스트펜스는 붉은 산을 완전히 둘러싼 마법 장벽입니다. 이 장벽은 황폐 폭풍과 황폐병에 걸린 괴물들이 바덴펠 전역으로 퍼지는 것을 막습니다."
+  },
+  {
+   "record_index": 26184,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "12791140281371114270",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "b08fc633844e1e8288538e4dfd861271f5afbc1dc6da686b7028f40acd231f93",
+   "expected_field_sha256": "8f290e70cdbac88e282732d3ce01b1431ed3856397c4643f96bf91fa1588becf",
+   "replacement": "고스트펜스는 붉은 산을 완전히 둘러싼 마법 장벽입니다. 이 장벽은 황폐 폭풍과 황폐병에 걸린 괴물들이 바덴펠 전역으로 퍼지는 것을 막습니다."
+  },
+  {
+   "record_index": 26194,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "24160277251405830782",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "e786bfbcea4cbb2fb6ec0ca62b78f2739be1471728d4ea6e90a489c08786e188",
+   "expected_field_sha256": "8662ba2b169a2886c1330c4d68f0328e71613a346f2decf3a046f23145db6cdf",
+   "replacement": "그녀는 도서관에서 일합니다. 거기에 없다면 @개인 숙소에# 있을지도 모릅니다. 그녀의 방은 지혜의 전당에 있는 교법관 사무실 맞은편입니다."
+  },
+  {
+   "record_index": 26195,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "276206742246892744",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "cf7bfc5e9cc09ee85c20bac66265c75008fc1212851666f62a119b8bc18498e0",
+   "expected_field_sha256": "27b874383b46eb779c11a4dd1f8931fdc24b7e02dae81d93602381b46cbd3e21",
+   "replacement": "그녀는 이곳 도서관에서 일합니다. 지금 여기 없다면 @개인 숙소에# 있을지도 모릅니다. 그녀의 방은 지혜의 전당에 있는 교법관 사무실 맞은편입니다."
+  },
+  {
+   "record_index": 26196,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "24140191421326322909",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "e786bfbcea4cbb2fb6ec0ca62b78f2739be1471728d4ea6e90a489c08786e188",
+   "expected_field_sha256": "8662ba2b169a2886c1330c4d68f0328e71613a346f2decf3a046f23145db6cdf",
+   "replacement": "그녀는 도서관에서 일합니다. 거기에 없다면 @개인 숙소에# 있을지도 모릅니다. 그녀의 방은 지혜의 전당에 있는 교법관 사무실 맞은편입니다."
+  },
+  {
+   "record_index": 26197,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "105934475517410296",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "e786bfbcea4cbb2fb6ec0ca62b78f2739be1471728d4ea6e90a489c08786e188",
+   "expected_field_sha256": "8662ba2b169a2886c1330c4d68f0328e71613a346f2decf3a046f23145db6cdf",
+   "replacement": "그녀는 도서관에서 일합니다. 거기에 없다면 @개인 숙소에# 있을지도 모릅니다. 그녀의 방은 지혜의 전당에 있는 교법관 사무실 맞은편입니다."
+  },
+  {
+   "record_index": 26198,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "8408222923041724099",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "e786bfbcea4cbb2fb6ec0ca62b78f2739be1471728d4ea6e90a489c08786e188",
+   "expected_field_sha256": "8662ba2b169a2886c1330c4d68f0328e71613a346f2decf3a046f23145db6cdf",
+   "replacement": "그녀는 도서관에서 일합니다. 거기에 없다면 @개인 숙소에# 있을지도 모릅니다. 그녀의 방은 지혜의 전당에 있는 교법관 사무실 맞은편입니다."
+  },
+  {
+   "record_index": 26199,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "16329197821447232699",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "cf7bfc5e9cc09ee85c20bac66265c75008fc1212851666f62a119b8bc18498e0",
+   "expected_field_sha256": "27b874383b46eb779c11a4dd1f8931fdc24b7e02dae81d93602381b46cbd3e21",
+   "replacement": "그녀는 이곳 도서관에서 일합니다. 지금 여기 없다면 @개인 숙소에# 있을지도 모릅니다. 그녀의 방은 지혜의 전당에 있는 교법관 사무실 맞은편입니다."
+  },
+  {
+   "record_index": 26233,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "32759239242722917952",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "8f383ccc2f3307e4d671ecd9ef90e88cddd91ac73cceae6beac7bcddd438f21d",
+   "expected_field_sha256": "ddc403ff798bf72257fd97310b074ab3c33b20d2f32da4b1db9d750e04b1c2f3",
+   "replacement": "모베인 부인에게 제가 재의 조각상을 파괴하겠다고 전하세요. 조각상이 사라지면 모르베인 저택을 괴롭히던 기이한 생물들도 떠날지 모릅니다."
+  },
+  {
+   "record_index": 26542,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "411894133082222078",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "3343f8ee64a5fac2f679ae9a18560d52fe9a3f146eaca1f2b3bf6244f84597e2",
+   "expected_field_sha256": "acb17525fdb4af6fafec756bd3ddd077307b8cd30c4bdcd3e14a792b96d8f7c8",
+   "replacement": "너는 트리뷰널의 거짓말과, 그들이 @다고스 우르#로부터 지켜 주겠다고 내세우는 헛된 희망을 알게 되었다. 우리는 아포그라파에 관한 사제 자신의 말을 들었고, 그것이 참임을 안다. 반체제 사제들의 말을 들었고, 그것이 참임을 안다. 거짓 신들은 약속을 저버리고 적의 도구를 집어 들었다. 이는 크나큰 악이며 크나큰 위험이다."
+  },
+  {
+   "record_index": 26743,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "81581064827739327",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "fed0400df66ce245886891957842637c7f56423667357cf6b5c5ddfba48f3b2d",
+   "expected_field_sha256": "5ac4f2bc8cb47fea9649b554ad66829b8da360ed126f8b3d4b57171f7f0d8935",
+   "replacement": "그래서 에이디스가 비터컵을 가져갔군. 좋아. 그 여자도 우리를 배신할 가능성이 크지만, 우리가 배신하지 않으리라 생각한다고 그 여자가 믿을 때만 그러겠지. 어쨌든 얼마 전에 괜찮은 자물쇠 따개를 좀 구했다. 네가 쓸 데가 있을 것 같군."
+  },
+  {
+   "record_index": 27032,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "147431309264213729",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "4b81815e6904982b9e69a4a2bfae8ba2e568e4d42bf26781f602e8940a2b641e",
+   "expected_field_sha256": "87c40ac2dd7b70deb4455eef51998648180fdc9bd05136c530af8c3ce433251a",
+   "replacement": "이곳 인다리스 저택으로 이주할 @여성들을# 찾았군요. 다른 사람들에게 알리겠습니다."
+  },
+  {
+   "record_index": 27033,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "2111252811831131090",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "4b81815e6904982b9e69a4a2bfae8ba2e568e4d42bf26781f602e8940a2b641e",
+   "expected_field_sha256": "87c40ac2dd7b70deb4455eef51998648180fdc9bd05136c530af8c3ce433251a",
+   "replacement": "이곳 인다리스 저택으로 이주할 @여성들을# 찾았군요. 다른 사람들에게 알리겠습니다."
+  },
+  {
+   "record_index": 27160,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "1506421160313037567",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "a49a0e866917f90a4d4e1aebac760046a4947a362387675910fb18ffe2b4ca46",
+   "expected_field_sha256": "f700766cb19976c84edc419a2525fcb99590906e9724268acd388f304c487eb7",
+   "replacement": "다고스 우르는 트리뷰널 신전 신앙의 사악한 불멸의 적입니다. @성전#은 던머와 모로윈드를 덮친 모든 재앙에 대해 다고스 우르와 그의 군세에 책임을 묻습니다. 다고스 우르는 붉은 산 아래 불타는 동굴에 살며, 재의 뱀파이어라 불리는 혈족과 기형적인 괴물 군단의 섬김을 받습니다."
+  },
+  {
+   "record_index": 27162,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "9044241541225127057",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "a49a0e866917f90a4d4e1aebac760046a4947a362387675910fb18ffe2b4ca46",
+   "expected_field_sha256": "f700766cb19976c84edc419a2525fcb99590906e9724268acd388f304c487eb7",
+   "replacement": "다고스 우르는 트리뷰널 신전 신앙의 사악한 불멸의 적입니다. @성전#은 던머와 모로윈드를 덮친 모든 재앙에 대해 다고스 우르와 그의 군세에 책임을 묻습니다. 다고스 우르는 붉은 산 아래 불타는 동굴에 살며, 재의 뱀파이어라 불리는 혈족과 기형적인 괴물 군단의 섬김을 받습니다."
+  },
+  {
+   "record_index": 27567,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "2688322821775616653",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "fe0f15cd5979eb51174c46874497bb0eed1fd5917eda3668f5a6a73d9d674fb4",
+   "expected_field_sha256": "58a2b13bd980472601e44ba5e60ab35af95fa2a7bf89978d26bf7f68299c8185",
+   "replacement": "텔 아룬은 텔바니 대마법사 고스렌의 마법사 탑과 마을이다. 지도에 표시해 주겠다. 물가에 닿을 때까지 남동쪽으로 들판을 가로질러 가라. 텔 아룬은 자피르벨 만의 섬에 있어 해안에서 한참 헤엄쳐야 한다. 던머 요새 인도라니온에서는 남쪽으로 가라. 사드리스 모라에서는 텔 아룬이 정서쪽에 있다. 텔 피르에서는 북쪽이다. 지표를 하나 더 알려주지. 티랄라스 선조 무덤이 만 근처 본토에 있다. 텔 아룬은 그 무덤에서 남동쪽으로 두 번째 섬이다."
+  },
+  {
+   "record_index": 28124,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "34421011823324501",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "4c5772dc1fbfee6c6d60a307caba05caf8ff651d56d4feba6b192a24704f3f3d",
+   "expected_field_sha256": "123882d750fd53679d862225c359d8c778754c9a4bd12d4173b657ee296fd478",
+   "replacement": "나는 아쉬칸이었다. 시로딜의 개들이 카구티처럼 도망칠 때 내 백성을 이끌고 아카비르인들과 싸웠다. 요새와 @레드 마운틴 깊숙한# 곳까지 들어가 불결한 것들을 그들 자신의 피로 씻어 냈다. @여인들의# 조언을 듣지 않았고, 부끄럽게도 영광을 갈망한 나머지 진짜 적을 보지 못했다. 내 축복과 함께 도끼와 장화를 네게 주마."
+  },
+  {
+   "record_index": 28224,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "1286514468136024045",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "2c56e7a03909175dbdf469529c9977d81f3b79fc2331d1b4296935ada3e396f3",
+   "expected_field_sha256": "204b596f28c66d447d48f5681d4554ce73d71834f7e5ca8f7894b7cdd2c75316",
+   "replacement": "나는 @유리 원석# 광부야. 바덴펠의 유리 원석 매장량은 세계에서 가장 풍부하지. 모암은 아주 단단해서 거기서 유리 원석을 분리해 내는 건 고된 일이야. 힘들지만 정직하고 보수도 좋은 일이지."
+  },
+  {
+   "record_index": 28225,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "2964826611797616811",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "2c56e7a03909175dbdf469529c9977d81f3b79fc2331d1b4296935ada3e396f3",
+   "expected_field_sha256": "204b596f28c66d447d48f5681d4554ce73d71834f7e5ca8f7894b7cdd2c75316",
+   "replacement": "나는 @유리 원석# 광부야. 바덴펠의 유리 원석 매장량은 세계에서 가장 풍부하지. 모암은 아주 단단해서 거기서 유리 원석을 분리해 내는 건 고된 일이야. 힘들지만 정직하고 보수도 좋은 일이지."
+  },
+  {
+   "record_index": 28226,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "1355828498253169950",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "2c56e7a03909175dbdf469529c9977d81f3b79fc2331d1b4296935ada3e396f3",
+   "expected_field_sha256": "204b596f28c66d447d48f5681d4554ce73d71834f7e5ca8f7894b7cdd2c75316",
+   "replacement": "나는 @유리 원석# 광부야. 바덴펠의 유리 원석 매장량은 세계에서 가장 풍부하지. 모암은 아주 단단해서 거기서 유리 원석을 분리해 내는 건 고된 일이야. 힘들지만 정직하고 보수도 좋은 일이지."
+  },
+  {
+   "record_index": 28227,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "62574413954430380",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "2c56e7a03909175dbdf469529c9977d81f3b79fc2331d1b4296935ada3e396f3",
+   "expected_field_sha256": "204b596f28c66d447d48f5681d4554ce73d71834f7e5ca8f7894b7cdd2c75316",
+   "replacement": "나는 @유리 원석# 광부야. 바덴펠의 유리 원석 매장량은 세계에서 가장 풍부하지. 모암은 아주 단단해서 거기서 유리 원석을 분리해 내는 건 고된 일이야. 힘들지만 정직하고 보수도 좋은 일이지."
+  },
+  {
+   "record_index": 28229,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "3007129147148118394",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "bfa3052bdc5223b83a31ae39eb1eb9026b8f10a02c546642be5f185a29e67aa7",
+   "expected_field_sha256": "a61e8eb22df55d05a053170ec408d31ed9025403d94729d143296b0e06103abb",
+   "replacement": "나는 에보니 광부야. 바덴펠의 @에보니 원석# 매장량은 세계에서 가장 풍부하지. 모암은 아주 단단해서 거기서 에보니를 분리해 내는 건 고된 일이야. 힘들지만 정직하고 보수도 좋은 일이지."
+  },
+  {
+   "record_index": 28230,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "7904141651723131517",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "bfa3052bdc5223b83a31ae39eb1eb9026b8f10a02c546642be5f185a29e67aa7",
+   "expected_field_sha256": "a61e8eb22df55d05a053170ec408d31ed9025403d94729d143296b0e06103abb",
+   "replacement": "나는 에보니 광부야. 바덴펠의 @에보니 원석# 매장량은 세계에서 가장 풍부하지. 모암은 아주 단단해서 거기서 에보니를 분리해 내는 건 고된 일이야. 힘들지만 정직하고 보수도 좋은 일이지."
+  },
+  {
+   "record_index": 28231,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "3733319221431918956",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "bfa3052bdc5223b83a31ae39eb1eb9026b8f10a02c546642be5f185a29e67aa7",
+   "expected_field_sha256": "a61e8eb22df55d05a053170ec408d31ed9025403d94729d143296b0e06103abb",
+   "replacement": "나는 에보니 광부야. 바덴펠의 @에보니 원석# 매장량은 세계에서 가장 풍부하지. 모암은 아주 단단해서 거기서 에보니를 분리해 내는 건 고된 일이야. 힘들지만 정직하고 보수도 좋은 일이지."
+  },
+  {
+   "record_index": 28232,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "2406622006460811801",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "3fb64ee947a2bcdf7d17e28c8a54880171cbd4f088a5320ec233f35cde44bd04",
+   "expected_field_sha256": "94992453344d03d0c43a6ae8a343d325c3930a0dfc3378f5acbe6c83cd472528",
+   "replacement": "나는 광부다. 보통 바덴펠에서 광부라 하면 @알 광부를 뜻하지.# 스크립 육포와 스크립 젤리, 크와마 알과 크와마 큐틀은 바덴펠 경제의 기반이다. 물론 광산에서 캐내는 자원 중에는 @에보니 원석#, @유리 원석#, @드루그# 왁스, 데이드라 가죽, 데이드라 심장, 다이아몬드, 재 소금 같은 더 값진 것들도 있고, 그것도 좋은 일이다. 하지만 모로윈드 사람들을 먹여 살리고 제국 전역에서 돈을 벌어 오는 건 알 광부들이다."
+  },
+  {
+   "record_index": 28234,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "11638305851015431769",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "6802133441cfe225646f404caee326a94ac1d43e10020bfe2be444ef474b5d2f",
+   "expected_field_sha256": "45d367173ad5d917f3697a85fefa79546ba6c9d370e007fb70cafc473841da7a",
+   "replacement": "나는 사냥꾼이다. 애쉬랜드와 황무지를 누비며 고기와 가죽을 얻으려고 사냥하지. 바덴펠 토착 생물들을 잘 알고, 병든 생물과 황폐병에 걸린 생물은 더럽고 쓸모없으며 부주의한 사냥꾼에게 치명적이니 피해야 한다는 것도 안다. 애쉬랜드와 그래즐랜드, 아주라의 해안과 몰라그 아머를 잘 아니, 그곳들에 관해 알려 줄 수 있다."
+  },
+  {
+   "record_index": 28272,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "5719137812724826564",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "3b4888b811c3209277a1dfc0ad18cadf3ed7a3217ee641fb70f161b8befadfb5",
+   "expected_field_sha256": "16c139bc0337d2370ee6f68a59ab48c2fb37e928389e65460eeac94d05d3761b",
+   "replacement": "나는 순례자다. 깨달음을 찾으며, 신과 성인과 영웅이 겪은 시험과 시련을 재현하는 순례의 도전을 마주하고 극복함으로써 영혼을 @정화하고자# 한다. 여행하는 곳마다 성소를 찾아 예배한다. 마을의 @사원# 성소와 비벡의 @대성전#, 또는 바덴펠 곳곳에 흩어진 외딴 성소를 방문하지."
+  },
+  {
+   "record_index": 28609,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "1605629794349424573",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "7d0e6a49d853459b892c1160281f69167f0cb9fd6cdad79b017e313b2bbc2336",
+   "expected_field_sha256": "2d9d15afa6092ed236bc4337c3c1436d1251d93727ad5700567c70d37b4814db",
+   "replacement": "흐음... 나를 섬기고 싶은가? 좋다. 넌 소모품이니까. 콰라 뱀파이어는 드루카시티에 은신처를 둔 강력한 씨족이다. 볼리나 콰라가 그들의 지도자이며, 실로 강력한 뱀파이어지. 그녀는 콰라 장로들의 피를 마셔 힘의 상당 부분을 얻는다. 그 콰라의 피 @물약을# 가져오면 이곳 갈롬 데우스의 서비스를 이용하게 해 주겠다."
+  },
+  {
+   "record_index": 29006,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "7858223741307220806",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "8a8ad23afe9415ccf0495f769731b30abf79fd1e0a856894e4a6e9bbb9cf2df7",
+   "expected_field_sha256": "c040990411a6bb3ad186c66b9ee252d7598d704cef5a8e1c824a3548b11acd53",
+   "replacement": "칼데라는 최근 @제국의# 인가를 받아 세워진 도시이자 광업 회사다. @칼데라 광업 회사는# 이곳의 풍부한 매장지에서 원석 에보니를 채굴할 제국 독점권을 받았다. 칼데라는 서부 제국 도시의 외관과 분위기를 지니고 있다."
+  },
+  {
+   "record_index": 29007,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "2231020393999327651",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "8a8ad23afe9415ccf0495f769731b30abf79fd1e0a856894e4a6e9bbb9cf2df7",
+   "expected_field_sha256": "c040990411a6bb3ad186c66b9ee252d7598d704cef5a8e1c824a3548b11acd53",
+   "replacement": "칼데라는 최근 @제국의# 인가를 받아 세워진 도시이자 광업 회사다. @칼데라 광업 회사는# 이곳의 풍부한 매장지에서 원석 에보니를 채굴할 제국 독점권을 받았다. 칼데라는 서부 제국 도시의 외관과 분위기를 지니고 있다."
+  },
+  {
+   "record_index": 29008,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "20558176611908725600",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "8a8ad23afe9415ccf0495f769731b30abf79fd1e0a856894e4a6e9bbb9cf2df7",
+   "expected_field_sha256": "c040990411a6bb3ad186c66b9ee252d7598d704cef5a8e1c824a3548b11acd53",
+   "replacement": "칼데라는 최근 @제국의# 인가를 받아 세워진 도시이자 광업 회사다. @칼데라 광업 회사는# 이곳의 풍부한 매장지에서 원석 에보니를 채굴할 제국 독점권을 받았다. 칼데라는 서부 제국 도시의 외관과 분위기를 지니고 있다."
+  },
+  {
+   "record_index": 29861,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "8476195742479519095",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "3003d4974751cbfd31c5507fa0b0ed5ed32a74a1839f80acc98e064a9544d0ba",
+   "expected_field_sha256": "a8d2daaad315ffdfaaf70e3c9e34f472cb706c1e22b904e039f976f1d16aa301",
+   "replacement": "비벡의 메라 밀로와 이야기하라고 보낼 생각이었다. 하지만 메라 밀로는 죽었어! 게다가 네 책임이지! 당장 나가! 다시는 돌아오지 마! 황제의 뜻 따위 알 게 뭐야! 네 변명도 듣고 싶지 않아! 썩 나가!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 29863,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "256041812384511341",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "c139f99d0ddbc2a3c9bf0dd5772e2c5303dad61f103d59cb8df0f9508208b911",
+   "expected_field_sha256": "0e5ddf5f5c984da0f664a946e4b18ed47af6f9e0e7a64cde528c6bff59928644",
+   "replacement": "황제의 명령대로 네레바린 예언을 계속 추적해. 먼저 @지혜와 정의의 전당으로# 가서 메라 밀로의 도움을 받아 잃어버린 예언을 찾아. 그녀는 감시받고 있어. 무슨 일이 생겼다면 @개인 숙소를# 찾아가. '아마야'라는 암호로 메시지를 남겨 뒀을 거야. 그런 다음 잃어버린 예언을 니바니 메사에게 가져가. 그 뒤로는 그녀의 지시와 예언을 따라야 해. 행운을 빈다."
+  },
+  {
+   "record_index": 29865,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "134044660806428478",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "2d08cf5f1ac4c4d0c8399382e756ad9fcf19dd8ca6a48cdfe3f3ab3c63811bc0",
+   "expected_field_sha256": "87c1c50f96ebd0a8583595e0dfa1d76bcf1acbdc0b9de81e5bfcf95311c43055",
+   "replacement": "텔 피르의 디바이스 피르와 이야기하라고 보낼 생각이었다. 하지만 디바이스 피르는 죽었어! 게다가 네 책임이지! 당장 나가! 다시는 돌아오지 마! 황제의 뜻 따위 알 게 뭐야! 네 변명도 듣고 싶지 않아! 썩 나가!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 29870,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "317466845234924361",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "d035df1dc0fb51b5cb87faeca52848ecacb1db13834c1e998e766033ae12f33c",
+   "expected_field_sha256": "b779b3a91fd4ff24ecf99185c8bbd35966662f61115105a3597ee4a3e971f48a",
+   "replacement": "벅모스 요새의 레사 풀리아와 이야기하라고 보낼 생각이었다. 하지만 레사 풀리아는 죽었어! 게다가 네 책임이지! 당장 나가! 다시는 돌아오지 마! 황제의 뜻 따위 알 게 뭐야! 네 변명도 듣고 싶지 않아! 썩 나가!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 29881,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "23637233682388825458",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "bbad4204cedb4daafbbfdefdc54585941bbf769a46a15f19cfed248d896e8c3c",
+   "expected_field_sha256": "9a66c30d6837c361925e650f3b77845a650ff2bd1d452d6b655ffde66a6df71a",
+   "replacement": "우르실라쿠 야영지의 니바니 메사와 이야기하라고 보낼 생각이었다. 하지만 니바니 메사는 죽었어! 게다가 네 책임이지! 당장 나가! 다시는 돌아오지 마! 황제의 뜻 따위 알 게 뭐야! 네 변명도 듣고 싶지 않아! 썩 나가!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 29882,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "3040061042687429190",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "8464fa2d6402fc7e08a8de5c804e8d9b91e6bb8c4c59d423728d1a3904323a2d",
+   "expected_field_sha256": "74bf7e20af6ae36fc6e5b54405233fae053a45db459b41d6a5fe5157c06560b5",
+   "replacement": "우르실라쿠 야영지의 술-마툴과 이야기하라고 보낼 생각이었다. 하지만 술-마툴은 죽었어! 게다가 네 책임이지! 당장 나가! 다시는 돌아오지 마! 황제의 뜻 따위 알 게 뭐야! 네 변명도 듣고 싶지 않아! 썩 나가!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 29889,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "1417518546209156116",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "2eaf266b103050324ad85c0ab459449997363ae1aca75fd3d0d2987d425afc33",
+   "expected_field_sha256": "145ece2b0a234d7a034e9114f1d81d715fb5b27881f3ffe55d5852b87238b13a",
+   "replacement": "@알드룬의# 핫사우르 잔이수바니와 이야기하라고 보낼 생각이었다. 하지만 핫사우르 잔이수바니는 죽었어! 게다가 네 책임이지! 당장 나가! 다시는 돌아오지 마! 황제의 뜻 따위 알 게 뭐야! 네 변명도 듣고 싶지 않아! 썩 나가!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 29897,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "6007273451569331766",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "3003d4974751cbfd31c5507fa0b0ed5ed32a74a1839f80acc98e064a9544d0ba",
+   "expected_field_sha256": "a8d2daaad315ffdfaaf70e3c9e34f472cb706c1e22b904e039f976f1d16aa301",
+   "replacement": "비벡의 메라 밀로와 이야기하라고 보낼 생각이었다. 하지만 메라 밀로는 죽었어! 게다가 네 책임이지! 당장 나가! 다시는 돌아오지 마! 황제의 뜻 따위 알 게 뭐야! 네 변명도 듣고 싶지 않아! 썩 나가!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 29898,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "1089811670451623715",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "4924ecbb39744d59b2c0b1e3a97f571a05d32c79e0a3692ce27d3ad2d6ce33ff",
+   "expected_field_sha256": "b6e570a85532ecc48aae1a02db3c141b483fdf3c16b927e43ffed707ef9c4c48",
+   "replacement": "비벡의 훌레와 이야기하라고 보낼 생각이었다. 하지만 훌레는 죽었어! 게다가 네 책임이지! 당장 나가! 다시는 돌아오지 마! 황제의 뜻 따위 알 게 뭐야! 네 변명도 듣고 싶지 않아! 썩 나가!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 29899,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "24470218281440529355",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "a712d25defb2c1e3b29529f5558422c124f703aa97dad05135107c206e90e241",
+   "expected_field_sha256": "c23ab5fa2893dffb94d68d248d68a8c185b80aad10527b65b72e3062577552be",
+   "replacement": "비벡의 아디라니르와 이야기하라고 보낼 생각이었다. 하지만 아디라니르는 죽었어! 게다가 네 책임이지! 당장 나가! 다시는 돌아오지 마! 황제의 뜻 따위 알 게 뭐야! 네 변명도 듣고 싶지 않아! 썩 나가!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 29902,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "32044174201413710180",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "adb90263cec00caee943f71e584b35e49cb532b56411ec18b5bd2b3ac06ba4ba",
+   "expected_field_sha256": "9e60b101d7f3f4987ec9afac29b3a1fc85ffbf7013d590488211131031ac80cb",
+   "replacement": "뭐라고?! 사른 그라-뭇고브를 죽였다고? 당장 나가! 다시는 돌아오지 마! 황제의 뜻 따위 알 게 뭐야! 네 변명도 듣고 싶지 않아! 썩 나가!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 29908,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "28516243641708915967",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "c0b0ec82ff99a963e77d431598f4e568c013acf5acc46450149b0385bc7f90c0",
+   "expected_field_sha256": "dd4e38eb9e3074692a7027d40e17121d5a4424ad0879eb4ddddeed3ccb72b07a",
+   "replacement": "뭐라고?! 하스팟 안타볼리스를 죽였다고? 당장 나가! 다시는 돌아오지 마! 황제의 뜻 따위 알 게 뭐야! 네 변명도 듣고 싶지 않아! 썩 나가!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 29912,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "1211138301695024876",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "41acd85914fc4a00d6dcda24eae02a7b7f7d5573a5e6f6855d47f099ee7f1b37",
+   "expected_field_sha256": "b1f127778cbb642a928ec6c925bb2587bb17f9fe779ce566550002963fd8c0f8",
+   "replacement": "명령을 받을 준비가 됐나? 좋아. 발모라 전사 길드의 하스팟 안타볼리스와 @이야기해.#.. 뭐라고?! 하스팟 안타볼리스를 죽였다고? 당장 나가! 다시는 돌아오지 마! 황제의 뜻 따위 알 게 뭐야! 네 변명도 듣고 싶지 않아! 썩 나가!\r\n\r\n[운명으로 향하는 이 길은 막혔다.]"
+  },
+  {
+   "record_index": 30371,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "129027474885622520",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "3e6a1285cc24d66a31c9f1349a56ff1b3d3d2675214a4ccfb4df876416b6f873",
+   "expected_field_sha256": "95ec7e5e636a6ffa7079108c8491fe256e42ed3532d5b25ad75e4ff08f0181fd",
+   "replacement": "[데이드라는 분명 외운 듯한 말을 천천히 내뱉는다.]\r\n검지도 붉지도 않은 금속이요\r\n인간의 황금 욕심만큼 무겁노라\r\n앞서 나가려고 너희가 하는 일이니\r\n벗과 함께든 화살과 함께든 말과 함께든"
+  },
+  {
+   "record_index": 30377,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "166582510415131520",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "395b4c16894843e8f9e48df1de8e00e5ca764ea7d637ff6137dc9cd28c4b3b1a",
+   "expected_field_sha256": "24539cb66bbdd59d964c94c50f8d88ee9ef88b79ebf40af6abc4cd6a25237c6a",
+   "replacement": "내 예상보다 잘하고 있군. 하지만 다음 수수께끼는 훨씬 더 어렵다.\r\n내가 너에게 양말을 주었지, 상자와 다르지 않은\r\n망치와 못이 사방에 둘러 있고\r\n두드리면 뚜껑 두 개가 열린다네..."
+  },
+  {
+   "record_index": 30378,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "132463012281332331",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "395b4c16894843e8f9e48df1de8e00e5ca764ea7d637ff6137dc9cd28c4b3b1a",
+   "expected_field_sha256": "24539cb66bbdd59d964c94c50f8d88ee9ef88b79ebf40af6abc4cd6a25237c6a",
+   "replacement": "내 예상보다 잘하고 있군. 하지만 다음 수수께끼는 훨씬 더 어렵다.\r\n내가 너에게 양말을 주었지, 상자와 다르지 않은\r\n망치와 못이 사방에 둘러 있고\r\n두드리면 뚜껑 두 개가 열린다네..."
+  },
+  {
+   "record_index": 30379,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "108282206184077261",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "395b4c16894843e8f9e48df1de8e00e5ca764ea7d637ff6137dc9cd28c4b3b1a",
+   "expected_field_sha256": "24539cb66bbdd59d964c94c50f8d88ee9ef88b79ebf40af6abc4cd6a25237c6a",
+   "replacement": "내 예상보다 잘하고 있군. 하지만 다음 수수께끼는 훨씬 더 어렵다.\r\n내가 너에게 양말을 주었지, 상자와 다르지 않은\r\n망치와 못이 사방에 둘러 있고\r\n두드리면 뚜껑 두 개가 열린다네..."
+  },
+  {
+   "record_index": 30383,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "31460327602816615939",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "2686bbe3bb607fa7755bc43e0290842292259d5bc77630f1d6383485645f678a",
+   "expected_field_sha256": "15d27ea7cf3398b25af767393677e63e09bb85f4b3d47b3eeda0a34e4a036d8a",
+   "replacement": "꼬리와 옆면과 머리가 있다.\r\n뱀을 부르는 이름으로 나는 이것을 부른다\r\n몸통은 없고, 죽어 있다..."
+  },
+  {
+   "record_index": 30384,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "1019814796960127929",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "2686bbe3bb607fa7755bc43e0290842292259d5bc77630f1d6383485645f678a",
+   "expected_field_sha256": "15d27ea7cf3398b25af767393677e63e09bb85f4b3d47b3eeda0a34e4a036d8a",
+   "replacement": "꼬리와 옆면과 머리가 있다.\r\n뱀을 부르는 이름으로 나는 이것을 부른다\r\n몸통은 없고, 죽어 있다..."
+  },
+  {
+   "record_index": 30385,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "510734803467401",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "2686bbe3bb607fa7755bc43e0290842292259d5bc77630f1d6383485645f678a",
+   "expected_field_sha256": "15d27ea7cf3398b25af767393677e63e09bb85f4b3d47b3eeda0a34e4a036d8a",
+   "replacement": "꼬리와 옆면과 머리가 있다.\r\n뱀을 부르는 이름으로 나는 이것을 부른다\r\n몸통은 없고, 죽어 있다..."
+  },
+  {
+   "record_index": 30408,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "389027046233616174",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "55d40e1cbc10fabf4abc2fcbb1325811be0a7b0f0bb023b3f352261067347361",
+   "expected_field_sha256": "5ed07c31c54757f008d605fa792d585cc83c6fb4c9e373e3fbd54c4a0e2c3214",
+   "replacement": "이곳에서는 두 종류의 창이 널리 쓰이며, 둘 다 양손으로 잡고 찌르는 공격에 사용한다. 하나는 창이고 다른 하나는 할버드인데, 할버드가 더 효과적이다. 창 계열 무기는 모든 무기 중 사거리가 가장 길다. 물론 @사격술 무기는# 제외하고 말이다."
+  },
+  {
+   "record_index": 30409,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "2897710851686117332",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "55d40e1cbc10fabf4abc2fcbb1325811be0a7b0f0bb023b3f352261067347361",
+   "expected_field_sha256": "5ed07c31c54757f008d605fa792d585cc83c6fb4c9e373e3fbd54c4a0e2c3214",
+   "replacement": "이곳에서는 두 종류의 창이 널리 쓰이며, 둘 다 양손으로 잡고 찌르는 공격에 사용한다. 하나는 창이고 다른 하나는 할버드인데, 할버드가 더 효과적이다. 창 계열 무기는 모든 무기 중 사거리가 가장 길다. 물론 @사격술 무기는# 제외하고 말이다."
+  },
+  {
+   "record_index": 30410,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "2888710956216141334",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "55d40e1cbc10fabf4abc2fcbb1325811be0a7b0f0bb023b3f352261067347361",
+   "expected_field_sha256": "5ed07c31c54757f008d605fa792d585cc83c6fb4c9e373e3fbd54c4a0e2c3214",
+   "replacement": "이곳에서는 두 종류의 창이 널리 쓰이며, 둘 다 양손으로 잡고 찌르는 공격에 사용한다. 하나는 창이고 다른 하나는 할버드인데, 할버드가 더 효과적이다. 창 계열 무기는 모든 무기 중 사거리가 가장 길다. 물론 @사격술 무기는# 제외하고 말이다."
+  },
+  {
+   "record_index": 30839,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "2754115146692514069",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "09e10b43e53493b650e23f83c8a82913d00258bfabb04bff6cce7e80ea952181",
+   "expected_field_sha256": "ac3fe2bf00644560eb3cdbad9484548cf747e700d64b2162eb93c8afb7f590ca",
+   "replacement": "죽음이 코앞이다. @치유사를# 찾아야 한다."
+  },
+  {
+   "record_index": 30864,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "12322248481198320905",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "09e10b43e53493b650e23f83c8a82913d00258bfabb04bff6cce7e80ea952181",
+   "expected_field_sha256": "ac3fe2bf00644560eb3cdbad9484548cf747e700d64b2162eb93c8afb7f590ca",
+   "replacement": "죽음이 코앞이다. @치유사를# 찾아야 한다."
+  },
+  {
+   "record_index": 30983,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "240391172854328160",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "5ae922f900e7385555bbaf4aeef9c9f8187f94cac2e437e23f73c1516b9b7173",
+   "expected_field_sha256": "2a6dd1a723bc22347406c03f383546ec13bdbf4fa73564a730707ae5e7389526",
+   "replacement": "괜찮은가? @치유사를# 찾아보는 게 어떻겠나?"
+  },
+  {
+   "record_index": 30984,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "580147567547660",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "d807a4a6249f8dbcf00880f0e2c534584ee85edc5b9bd32261e97351140a5160",
+   "expected_field_sha256": "471461da206c629184bbe9f7698680c2bf5cf093bea457a71db2fb049f19daba",
+   "replacement": "좀 긁히고 다쳤군. @치유사#라면 분명 도와줄 수 있을 거야."
+  },
+  {
+   "record_index": 31035,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "123281658106465699",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "d7c13bd588f119ca447dde53e2f532afe79a7fcaffb89d5d15644aa6f1ba2ae6",
+   "expected_field_sha256": "917014198a257c1ec1440f6c40cbac0b498c0349d61b855bd0591562b82e614e",
+   "replacement": "몹시 힘든 일을 겪은 모양이군. 쓰러져 죽기 전에 @치유사를# 찾아가."
+  },
+  {
+   "record_index": 31588,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "21173303561552713983",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "5ae922f900e7385555bbaf4aeef9c9f8187f94cac2e437e23f73c1516b9b7173",
+   "expected_field_sha256": "2a6dd1a723bc22347406c03f383546ec13bdbf4fa73564a730707ae5e7389526",
+   "replacement": "괜찮은가? @치유사를# 찾아보는 게 어떻겠나?"
+  },
+  {
+   "record_index": 31589,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "981412013215926605",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "d807a4a6249f8dbcf00880f0e2c534584ee85edc5b9bd32261e97351140a5160",
+   "expected_field_sha256": "471461da206c629184bbe9f7698680c2bf5cf093bea457a71db2fb049f19daba",
+   "replacement": "좀 긁히고 다쳤군. @치유사#라면 분명 도와줄 수 있을 거야."
+  },
+  {
+   "record_index": 31641,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "4188229391993411464",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "d7c13bd588f119ca447dde53e2f532afe79a7fcaffb89d5d15644aa6f1ba2ae6",
+   "expected_field_sha256": "917014198a257c1ec1440f6c40cbac0b498c0349d61b855bd0591562b82e614e",
+   "replacement": "몹시 힘든 일을 겪은 모양이군. 쓰러져 죽기 전에 @치유사를# 찾아가."
+  },
+  {
+   "record_index": 33873,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "23307264042179419270",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "09e10b43e53493b650e23f83c8a82913d00258bfabb04bff6cce7e80ea952181",
+   "expected_field_sha256": "ac3fe2bf00644560eb3cdbad9484548cf747e700d64b2162eb93c8afb7f590ca",
+   "replacement": "죽음이 코앞이다. @치유사를# 찾아야 한다."
+  },
+  {
+   "record_index": 33898,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "3214176133006219366",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "09e10b43e53493b650e23f83c8a82913d00258bfabb04bff6cce7e80ea952181",
+   "expected_field_sha256": "ac3fe2bf00644560eb3cdbad9484548cf747e700d64b2162eb93c8afb7f590ca",
+   "replacement": "죽음이 코앞이다. @치유사를# 찾아야 한다."
+  },
+  {
+   "record_index": 34095,
+   "subrecord_index": 7,
+   "record_type": "INFO",
+   "record_id": "3182413840233463386",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "a8fd73699b9bb9424284bebc908a0f27c4fff0fb696b0b4739b6e5e80d28569a",
+   "expected_field_sha256": "d30f7bab18a7b2fcd5df3b4d5853933d354da974c9f3a576f81e227e9622d278",
+   "replacement": "로봇 경기장에 오신 것을 환영합니다!"
+  },
+  {
+   "record_index": 34102,
+   "subrecord_index": 7,
+   "record_type": "INFO",
+   "record_id": "325571179129012535",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "fdf39403ddb8e4ce9f792ecd37aae575d7d2dbdbd30158fa58184438f6bace8e",
+   "expected_field_sha256": "2e1035ee4f8a7e5f1acab42538e8944ba54aeacc50ca10ce76920f2c647b1b25",
+   "replacement": "나는 로봇 경기장의 열렬한 팬이야. 자네도 그렇지 않아?"
+  },
+  {
+   "record_index": 34253,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "26398194863049722468",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "c95835758be2401fd19519c045b87f56258d17b03607a155aafb41b02601d6be",
+   "expected_field_sha256": "0e14154430909e6b17d5a2e29fbac76a5598f680bd358bf4e50f0853b813f803",
+   "replacement": "흘라알루 가문의 대종사님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34254,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "14339132072887622988",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "c95835758be2401fd19519c045b87f56258d17b03607a155aafb41b02601d6be",
+   "expected_field_sha256": "0e14154430909e6b17d5a2e29fbac76a5598f680bd358bf4e50f0853b813f803",
+   "replacement": "흘라알루 가문의 대종사님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34255,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "29237631111241",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "c95835758be2401fd19519c045b87f56258d17b03607a155aafb41b02601d6be",
+   "expected_field_sha256": "0e14154430909e6b17d5a2e29fbac76a5598f680bd358bf4e50f0853b813f803",
+   "replacement": "흘라알루 가문의 대종사님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34256,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "27075186931349215439",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "c95835758be2401fd19519c045b87f56258d17b03607a155aafb41b02601d6be",
+   "expected_field_sha256": "0e14154430909e6b17d5a2e29fbac76a5598f680bd358bf4e50f0853b813f803",
+   "replacement": "흘라알루 가문의 대종사님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34269,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "10244160542490812808",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "344b41aa09ea504d2324f141ff99ad737aedb698bf2283f7c2bb56db8c9bdb97",
+   "expected_field_sha256": "7337270255c7058fac8df8a2be6f5216a24639ae0111d4600fba6655d661c4d5",
+   "replacement": "흘라알루 가문의 평의원님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34270,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "5358741140119746",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "344b41aa09ea504d2324f141ff99ad737aedb698bf2283f7c2bb56db8c9bdb97",
+   "expected_field_sha256": "7337270255c7058fac8df8a2be6f5216a24639ae0111d4600fba6655d661c4d5",
+   "replacement": "흘라알루 가문의 평의원님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34271,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "205529941260464917",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "344b41aa09ea504d2324f141ff99ad737aedb698bf2283f7c2bb56db8c9bdb97",
+   "expected_field_sha256": "7337270255c7058fac8df8a2be6f5216a24639ae0111d4600fba6655d661c4d5",
+   "replacement": "흘라알루 가문의 평의원님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34272,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "8714151382097420745",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "344b41aa09ea504d2324f141ff99ad737aedb698bf2283f7c2bb56db8c9bdb97",
+   "expected_field_sha256": "7337270255c7058fac8df8a2be6f5216a24639ae0111d4600fba6655d661c4d5",
+   "replacement": "흘라알루 가문의 평의원님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34285,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "1190023342420015601",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "7ea372c9f4431ff2db777f82edaf772a6456220caf88cfa5c7078fbd868fe4be",
+   "expected_field_sha256": "05170a46b7a80ada14d0e2b49f35ae4deb4dbf9421d43e9a084a6f169b254677",
+   "replacement": "흘라알루 가문의 가문 아버지님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34286,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "31222170511601814521",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "7ea372c9f4431ff2db777f82edaf772a6456220caf88cfa5c7078fbd868fe4be",
+   "expected_field_sha256": "05170a46b7a80ada14d0e2b49f35ae4deb4dbf9421d43e9a084a6f169b254677",
+   "replacement": "흘라알루 가문의 가문 아버지님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34287,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "1506725374325385534",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "7ea372c9f4431ff2db777f82edaf772a6456220caf88cfa5c7078fbd868fe4be",
+   "expected_field_sha256": "05170a46b7a80ada14d0e2b49f35ae4deb4dbf9421d43e9a084a6f169b254677",
+   "replacement": "흘라알루 가문의 가문 아버지님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34288,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "13384282272572415100",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "7ea372c9f4431ff2db777f82edaf772a6456220caf88cfa5c7078fbd868fe4be",
+   "expected_field_sha256": "05170a46b7a80ada14d0e2b49f35ae4deb4dbf9421d43e9a084a6f169b254677",
+   "replacement": "흘라알루 가문의 가문 아버지님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34301,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "326105172856430783",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "2fcaf483e2d8c1f2aaa42fad2645ce7de17366d8a66db5bcd806cf2e77baf320",
+   "expected_field_sha256": "9de16f5b7021c4392e29e011edbcf453b873d3e5fd413fd4e77a67cf9b07ee66",
+   "replacement": "흘라알루 가문의 가문 형제님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34302,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "457357091140728754",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "2fcaf483e2d8c1f2aaa42fad2645ce7de17366d8a66db5bcd806cf2e77baf320",
+   "expected_field_sha256": "9de16f5b7021c4392e29e011edbcf453b873d3e5fd413fd4e77a67cf9b07ee66",
+   "replacement": "흘라알루 가문의 가문 형제님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34303,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "100731972653416885",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "2fcaf483e2d8c1f2aaa42fad2645ce7de17366d8a66db5bcd806cf2e77baf320",
+   "expected_field_sha256": "9de16f5b7021c4392e29e011edbcf453b873d3e5fd413fd4e77a67cf9b07ee66",
+   "replacement": "흘라알루 가문의 가문 형제님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34304,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "21308317821462313800",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "2fcaf483e2d8c1f2aaa42fad2645ce7de17366d8a66db5bcd806cf2e77baf320",
+   "expected_field_sha256": "9de16f5b7021c4392e29e011edbcf453b873d3e5fd413fd4e77a67cf9b07ee66",
+   "replacement": "흘라알루 가문의 가문 형제님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34317,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "2640323643218089139",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "b683d0b8206ca91de783cc08bc9531a38b34d2ba805b4b9f58a07832010addcf",
+   "expected_field_sha256": "d9f8fb76d9a9f8e1292e6367a99fb90afca4fab96890d6cc059124456a0c782a",
+   "replacement": "흘라알루 가문의 가문 사촌님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34318,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "182741889141691963",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "b683d0b8206ca91de783cc08bc9531a38b34d2ba805b4b9f58a07832010addcf",
+   "expected_field_sha256": "d9f8fb76d9a9f8e1292e6367a99fb90afca4fab96890d6cc059124456a0c782a",
+   "replacement": "흘라알루 가문의 가문 사촌님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34319,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "723362781223319144",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "b683d0b8206ca91de783cc08bc9531a38b34d2ba805b4b9f58a07832010addcf",
+   "expected_field_sha256": "d9f8fb76d9a9f8e1292e6367a99fb90afca4fab96890d6cc059124456a0c782a",
+   "replacement": "흘라알루 가문의 가문 사촌님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34320,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "29095160132370115757",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "b683d0b8206ca91de783cc08bc9531a38b34d2ba805b4b9f58a07832010addcf",
+   "expected_field_sha256": "d9f8fb76d9a9f8e1292e6367a99fb90afca4fab96890d6cc059124456a0c782a",
+   "replacement": "흘라알루 가문의 가문 사촌님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34333,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "263228368412516140",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "a1cfd5c83b17e231b5036743ccf7fcfa26569324f7afd6e4348d9b8c4d147e98",
+   "expected_field_sha256": "5185f70cd408188436b5bdceb8ff38a306ed34e0dd10565619d2de9bdc02511a",
+   "replacement": "흘라알루 가문의 혈족님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34334,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "17734201812828721126",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "a1cfd5c83b17e231b5036743ccf7fcfa26569324f7afd6e4348d9b8c4d147e98",
+   "expected_field_sha256": "5185f70cd408188436b5bdceb8ff38a306ed34e0dd10565619d2de9bdc02511a",
+   "replacement": "흘라알루 가문의 혈족님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34335,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "103242746163013337",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "a1cfd5c83b17e231b5036743ccf7fcfa26569324f7afd6e4348d9b8c4d147e98",
+   "expected_field_sha256": "5185f70cd408188436b5bdceb8ff38a306ed34e0dd10565619d2de9bdc02511a",
+   "replacement": "흘라알루 가문의 혈족님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34336,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "169672027970723500",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "a1cfd5c83b17e231b5036743ccf7fcfa26569324f7afd6e4348d9b8c4d147e98",
+   "expected_field_sha256": "5185f70cd408188436b5bdceb8ff38a306ed34e0dd10565619d2de9bdc02511a",
+   "replacement": "흘라알루 가문의 혈족님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34349,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "1819513269248582570",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "fada3ad6ecd7c1245cb8f508a5de6f8fb4a021835a99c2e24e4496b3901e6138",
+   "expected_field_sha256": "763c685365671c988d5c62ff2e7a2e909b4396ea9b5a99114721a17237c5f3cb",
+   "replacement": "흘라알루 가문의 법관님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34350,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "3027922313305725763",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "fada3ad6ecd7c1245cb8f508a5de6f8fb4a021835a99c2e24e4496b3901e6138",
+   "expected_field_sha256": "763c685365671c988d5c62ff2e7a2e909b4396ea9b5a99114721a17237c5f3cb",
+   "replacement": "흘라알루 가문의 법관님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34351,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "673711019225542407",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "fada3ad6ecd7c1245cb8f508a5de6f8fb4a021835a99c2e24e4496b3901e6138",
+   "expected_field_sha256": "763c685365671c988d5c62ff2e7a2e909b4396ea9b5a99114721a17237c5f3cb",
+   "replacement": "흘라알루 가문의 법관님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34352,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "1430220217688708",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "fada3ad6ecd7c1245cb8f508a5de6f8fb4a021835a99c2e24e4496b3901e6138",
+   "expected_field_sha256": "763c685365671c988d5c62ff2e7a2e909b4396ea9b5a99114721a17237c5f3cb",
+   "replacement": "흘라알루 가문의 법관님, 무엇을 도와드릴까요?"
+  },
+  {
+   "record_index": 34756,
+   "subrecord_index": 8,
+   "record_type": "INFO",
+   "record_id": "291333141130719427",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "4d56127d3244d89ab4158ee5414682f2e78f5c786b148c129c0a6353929372de",
+   "expected_field_sha256": "98636422228c9be3e6ea54ffee13b71ef4d48cfcf2cb35329732f788ac810d8a",
+   "replacement": "이런. 내가 요청한 @추가 수당을# 마침내 지급하러 누군가를 보낸 건가?"
+  },
+  {
+   "record_index": 35051,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "6686174191740214530",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "3b564952280f4b0637b6136500dfc7187691e752a91ade74ce39abf17f693eb0",
+   "expected_field_sha256": "5c57da2da19277d7912aee0a51db02b5045c41fdfec4337ac1ed245fbfa8162a",
+   "replacement": "대신전과 @비벡의 궁전에#는 매일 수백 명의 관광객과 순례자가 찾아온다."
+  },
+  {
+   "record_index": 35113,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "233406283899512682",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "6604033cb8cde0c7de4e3b9978969585a499d5b86eecdb28c784f5489ce02125",
+   "expected_field_sha256": "ff726931a94096d8d81b822e675ab8a0cd472cc0e459da0ecb1b5f2acd7d494a",
+   "replacement": "티버 셉팀은 아트모라 대륙에서 '탈로스'라는 이름으로 태어났다. 그가 탐리엘의 황제가 되었을 때, 그는 시로딜식 이름을 얻었다. 바로 북방의 용, 티버 셉팀이다."
+  },
+  {
+   "record_index": 35114,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "1609278022941839",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "6604033cb8cde0c7de4e3b9978969585a499d5b86eecdb28c784f5489ce02125",
+   "expected_field_sha256": "ff726931a94096d8d81b822e675ab8a0cd472cc0e459da0ecb1b5f2acd7d494a",
+   "replacement": "티버 셉팀은 아트모라 대륙에서 '탈로스'라는 이름으로 태어났다. 그가 탐리엘의 황제가 되었을 때, 그는 시로딜식 이름을 얻었다. 바로 북방의 용, 티버 셉팀이다."
+  },
+  {
+   "record_index": 35115,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "4372278618013225",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "6604033cb8cde0c7de4e3b9978969585a499d5b86eecdb28c784f5489ce02125",
+   "expected_field_sha256": "ff726931a94096d8d81b822e675ab8a0cd472cc0e459da0ecb1b5f2acd7d494a",
+   "replacement": "티버 셉팀은 아트모라 대륙에서 '탈로스'라는 이름으로 태어났다. 그가 탐리엘의 황제가 되었을 때, 그는 시로딜식 이름을 얻었다. 바로 북방의 용, 티버 셉팀이다."
+  },
+  {
+   "record_index": 35116,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "234572650753411095",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "6604033cb8cde0c7de4e3b9978969585a499d5b86eecdb28c784f5489ce02125",
+   "expected_field_sha256": "ff726931a94096d8d81b822e675ab8a0cd472cc0e459da0ecb1b5f2acd7d494a",
+   "replacement": "티버 셉팀은 아트모라 대륙에서 '탈로스'라는 이름으로 태어났다. 그가 탐리엘의 황제가 되었을 때, 그는 시로딜식 이름을 얻었다. 바로 북방의 용, 티버 셉팀이다."
+  },
+  {
+   "record_index": 35532,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "16765227591265824402",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "dbfb7363e4d37d02cb2d9127974cf0ffdfa8278d60209d765daf955acc698250",
+   "expected_field_sha256": "ad02c19a861ed267944b36525aae49691d64dcaec434d1ba301eddcccdcc93d8",
+   "replacement": "이에나스 사란다스라는 자를 찾고 있어. 잘 어울리는 고급 반지 두 개를 팔았는데, 하나에는 가공하지 않은 에보니 원석이, 다른 하나에는 가공하지 않은 @글래스 원석이# 박혀 있지. 그런데 아직 남은 대금 150드레이크를 치르지 않았어. 사란다스를 찾아 에보니 반지와 글래스 반지를 되찾아 오거나, 연체된 150드레이크를 받아 오면 50금화를 주겠어."
+  },
+  {
+   "record_index": 36614,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "2855117706791517043",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "d1c7f15062e175880fd10bed082311a9cc8c30aebd854689b6d5d79c2e25e00f",
+   "expected_field_sha256": "c590a2a36643395b38912a90bc35c65222cc7256ff06160dce4cbaac601d8593",
+   "replacement": "당신은 렐레탄 왕의 @죽음#에 관한 불미스러운 소문의 출처가 \"공용어\"라는 사실을 밝혀내는 데 도움을 준 분이군요. 이 전단지의 모호한 거짓말은 헬세스 왕이 독살자이며 아틴 레탄을 독살했다는 생각을 백성들에게 심어 줍니다. 우리는 이 전단지를 쓴 익명의 작가를 찾고 있습니다."
+  },
+  {
+   "record_index": 36838,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "29753310958743784",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "2915c329a9d9c3bfd7bb9bac2b50a43930e6583f900783df2549577b6df5291a",
+   "expected_field_sha256": "6b285a8c2a0d516b7188a951d89ae7f08dcc787c4c70bedc93572ccd881d1e83",
+   "replacement": "아틴 레탄이 자연사 이외의 방식으로 죽었다고 볼 증거는 전혀 없네. 내가 장담하지. 증거는 전혀 없어."
+  },
+  {
+   "record_index": 36843,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "12376100441375027711",
+   "field": "NAME",
+   "reasons": [
+    "spelling"
+   ],
+   "field_sha256": "6af8653c77bacbc5255d45ce2792dee61027e50fa9b1377bcdc0993c17808976",
+   "expected_field_sha256": "463e0d674526765f350e27ecaef8c44fc44421d030fd0c108cd591573e02ac3c",
+   "replacement": "백성들 사이에 렐레탄 왕의 @죽음#을 둘러싼 소문이 돌고 있네. 아틴 레탄이 자연사하지 않았다는 소문이지. 물론 사실무근이야. 백성들에게 렐레탄 왕의 죽음에 관해 물어보게. 자네가 내 대리인이라는 사실은 알려지지 않았으니, 자네에게는 더 솔직하게 말할지도 모르지. 이 소문의 근원을 찾으면 알려 주게."
+  },
+  {
+   "record_index": 36951,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "135513988223406533",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "7194898d33acad8251454508f4f39a461699b2e1bcd69a2acf7205124e6e709e",
+   "expected_field_sha256": "4321e981d257beb7e2b5ac914640a98cf1afad66a6df5811411bf2d8135adf3b",
+   "replacement": "아무리 감사해도 모자랍니다. 이 도시는 당신이 얼마나 큰 공을 세웠는지 결코 제대로 알지 못할 겁니다. 당신은 결국 우리 모두에게 퍼졌을 끔찍한 역병을 막아 냈습니다."
+  },
+  {
+   "record_index": 37806,
+   "subrecord_index": 6,
+   "record_type": "INFO",
+   "record_id": "31523315014305168",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "bc4558ac2df288d8668f2671e2a82a7f416ef165c9289a9ab73c599d8ca344c4",
+   "expected_field_sha256": "489f7cbee3168669c6d0c69f6b3d2daf3b119087b21e8991648b7df42c277f6b",
+   "replacement": "흘라알루 가문은 물론 칼데라 개발권을 받아 에보니 광산을 직접 운영하고 싶었지. 하지만 결과가 아주 나쁘지는 @않았어. 제국# @칼데라 광업 회사가# 자금을 대고 일을 하며, 우리는 비리와 @뇌물로 알짜를 떼어# 먹고 있으니까. 레도란이 화난 것도 무리는 아니야. 그리고 그들이 화나면 위험하지."
+  },
+  {
+   "record_index": 38299,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "263468789105227174",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "f1f49d20d2c627fc7b7c2d3cd07586f58e0cfe9c19588c49f4a396932d455703",
+   "expected_field_sha256": "64a59b08dad6a2e48918fce79490107b01bce792cb53bfa587cab635e0920d66",
+   "replacement": "네가 @글래스 원석과# 작업비를 내면 내가 맞춤 글래스 갑옷을 만들어 주지. 갑옷 재료와 @가격 목록은# 이미 받았잖아. 어떤 부위에 관심이 있지?"
+  },
+  {
+   "record_index": 38300,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "1753110833182108840",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "9edf93bf59ef18cf039a7a9188fb0d2db54fad9076fbf73f57b69c82b638ccad",
+   "expected_field_sha256": "9c234bd9d962e13d50666dd0b33c991ce7f1298d337ed904b1fc2944f8ee130b",
+   "replacement": "네가 @글래스 원석과# 작업비를 내면 내가 맞춤 글래스 갑옷을 만들어 주지. 자, 갑옷 @재료와 가격 목록#을 인쇄해 뒀어. 살펴보고 관심이 있으면서 글래스 원석과 금화도 갖췄다면 다시 말해. 주문서를 작성하고 하루 뒤에 새 갑옷을 받을 수 있을 거야."
+  },
+  {
+   "record_index": 38791,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "28322600298415826",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "8a9f4b9bc6e7b3311b5a9d04da1812d324fa3e884c09c300f6c14f1076bb8579",
+   "expected_field_sha256": "a7c0795067c8597d28fbc057b722a0d2734d1114e2909112022aed7a01271b38",
+   "replacement": "봐, %PCName. @우리 일은# 끝났어. 계속 @이야기할# 이유도 별로 없잖아. 할 말이 있으면 도보르에게 해."
+  },
+  {
+   "record_index": 38845,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "161327371335131073",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "0a65af7a69e2cb991322b9e9b2374eacefea0558ecb80731186fdde840c7ace7",
+   "expected_field_sha256": "54f20a05a00b01c6c10aa624581e2bea1814900b641d07892a7196197418549d",
+   "replacement": "그 결정을 내려 주다니 영광이군! 우리의 영광스러운 전투를 노래한 노래가 만들어질 것이네! 내심 패배하여 소븐가르드에 들어가고 싶은 것이 사실이네. 하지만 이것만은 알아 두게, %PCName. 나는 평생 그래 왔듯 용감히 싸울 것이네. 아마 자네는 내 손에 죽겠지. 나는 항복도 자비도 베풀지 않을 것이며, 자네도 똑같이 하기를 바라네. 이제 가서 @전투를 준비#하게. 준비가 되면 다시 말을 걸게. 그러면 무기를 들고 싸우는 것이야!"
+  },
+  {
+   "record_index": 38998,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "7922285691167828021",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "e98309ff2cf691bde94008d31ae49f99960ef2b50feafdcedc549e585ce8333c",
+   "expected_field_sha256": "74d39f732845aded3b8271f1f523385683b582eda04cb3e5fd80353e37974074",
+   "replacement": "제발...제발 그냥 보내줘요. 난... 당신은...에리크가 아니잖아요.... 제발, 낯선 분, 도와주세요! 전 붙잡혀 있어요! 풀어주세요! @여기서 꺼내줘#요!"
+  },
+  {
+   "record_index": 39126,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "21669170401701418130",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "c72e0a1cf91dc1da0672b90d6a339c01bb830aecf4705326d43ab2200e4b4884",
+   "expected_field_sha256": "d3591ddce46189440fbb6aafbbea0bcfa8b079cc4505dcfbe2d809053be0c3a5",
+   "replacement": "잘 해냈네, %PCName. 충성심과 지혜를 보여주었지만, 자네에게 @한 가지를 더# 요구하겠네. 이제 @전사로서 힘을 증명해야# 해."
+  },
+  {
+   "record_index": 41706,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "198422033013887203",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "cff65e56a1b9d515ae475c507ece94cc9e9072297961b8c8c4a68574ac843c07",
+   "expected_field_sha256": "41f47ebf8175230597d22425a064e0b8950079b7216a58f025395bde5e6ad81d",
+   "replacement": "%PCClass, 흰 입술 오드프리드의 두개골이 내게 말을 걸어 자네의 미래를 알려 주고 있어. 그녀가 말하기를... 자네는 솔스타임에서 많은 일을 이루었고, 미래는 불분명하대. 하지만 잠깐! 다른 것도 보여. 아주 흐릿한 무언가, 우리 모두에게 영향을 줄 수 있는 무언가야. 용이 죽으면 제국도 죽는다. 잃어버린 용의 피는 어디에, 그제국의 아버지는? 그리고 공허의 자궁에서 나와 피의 물결을 막을 자는 누구인가? 나는... 나도 이게 무슨 뜻인지 모르겠어. 아주 흐릿해...."
+  },
+  {
+   "record_index": 42768,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "29201145402589323155",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "e94ae7584195729565252aeb5d364a977cb4628580fd1738b886407c1602280b",
+   "expected_field_sha256": "8dd7bb3fd51410969d89be379107172bcc51df37e560032d8eab0b13e027bf9b",
+   "replacement": "아프로니아가 @그자의 세이버를# 줬다고? 그건 쓸모가 있겠군. 바로가 @그 세이버와# 엘베로스가 얼마나 훌륭한 전사였는지를 언급했다고 하지 않았나? 흠. 거짓말을 하라는 건 아니지만, 그가 엘베로스의 죽음을 모른다면 다른 사람이 그 검을 들고 있는 걸 보고 아주 놀랄 수도 있겠지. 내 뜻을 알겠나, %PCName?"
+  },
+  {
+   "record_index": 42770,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "20441198903816337",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "36c3923eeb2b0e95fda56a31474c542ac07e7891331a7031e28fdfe6be08f242",
+   "expected_field_sha256": "e6ade6979650325ed8cd4f2109a567b5c28fbff70572111c4efa701c39f94aeb",
+   "replacement": "@그자의 세이버를# 가지고 있나? 바로가 말한 바로 그 검? 흠. 거짓말을 하라는 건 아니지만, 그가 엘베로스의 죽음을 모른다면 다른 사람이 그 검을 들고 있는 걸 보고 아주 놀랄 수도 있겠지. 내 뜻을 알겠나, %PCName?"
+  },
+  {
+   "record_index": 42771,
+   "subrecord_index": 5,
+   "record_type": "INFO",
+   "record_id": "2411199222583431617",
+   "field": "NAME",
+   "reasons": [
+    "tag"
+   ],
+   "field_sha256": "226714a7277444933b43def6f5657f960f741fb73626e41d9bc30f02cd6df476",
+   "expected_field_sha256": "e7f458e175873cc262f66c8641c5cae94dfd118c78aba9ad087cfa2c4d579a70",
+   "replacement": "바로가 그자를 알았다고 했지? 나는 이름 외에는 아무것도 몰라. 하지만 그가 @그 세이버를# 특별히 언급했다면... 찾아보는 게 좋겠군."
+  },
+  {
+   "record_index": 46939,
+   "subrecord_index": 4,
+   "record_type": "INFO",
+   "record_id": "2740423590741913193",
+   "field": "NAME",
+   "reasons": [
+    "truncation"
+   ],
+   "field_sha256": "14b0664127086c742969ac2c24301d74a10c1076b9a2ed35f48740e3458b8602",
+   "expected_field_sha256": "19fa7db6efba204ed411497a2560aec740f30cd3ad40c2525d1af5f0d6d1e8bc",
+   "replacement": "버려진 무덤을 탐험하다 블러드스칼이라는 검을 발견했다.\r\n\r\n나는 혼자가 아니다."
+  }
+ ]
+}

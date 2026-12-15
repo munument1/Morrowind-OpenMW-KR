@@ -230,6 +230,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "63211591514271",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "3686587629d96df4175c37819110f37ee98d7c9da5d865eb004f21f15f4bf426",
+   "replacement": "어떻게 도와드릴까요, 신성술사님?",
+   "expected_field_sha256": "4692b7d3fa55b900b5a98ee0cf9896b81b0a06d004d9bc1ed283ac388edd42b9"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "65414780932151",
    "matches": 1,
    "field": "NAME",
@@ -819,8 +828,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "eea4f14f8d7742aee6ce4c2459c96a9a5ba7d766d7a8539081c594371eec5ed4",
-   "replacement": "@전사 길드#의 수호자님, 힘과 @이익#이 함께하기를.",
-   "expected_field_sha256": "8937c330638f5ad98f8f11f6023a9e908fa5bbea3485064d9b0150ba7539a55d"
+   "replacement": "@전사 길드#의 수호자님, 힘과 이익이 함께하기를.",
+   "expected_field_sha256": "d08a806ce897035f62c3b08e043e2c95f44663dfec9715116e00c366d562b6da"
   },
   {
    "record_type": "INFO",
@@ -918,8 +927,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "ca4fed5e2487c3606ce119996ad101b163a4d8c696c8f7f351b87e3e386ca761",
-   "replacement": "@황폐#병은 가차 없소. 피신하시오.",
-   "expected_field_sha256": "670f483b79167d81eef854c145406d2dacc89430328ca6bca4aafe0eaa379ccb"
+   "replacement": "@황폐병#은 가차 없소. 피신하시오.",
+   "expected_field_sha256": "6a21ce663b728820cf1f628caeba5163a3798668283bc5e02ae6bbd33adcb989"
   },
   {
    "record_type": "INFO",
@@ -1854,8 +1863,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "9db2a8553bb8fa52f257c72924fce6c54961bd16d35f2ed4b17e536f031e04ab",
-   "replacement": "@흘라알루 가문#의 법관님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "fbba0e8d5a724c00a94f5f2929fc67687efa5c812913802164be7618b74d1d21"
+   "replacement": "@흘라알루 가문#의 법률가님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "bf915e692b4872b035fc0120f7f3394e62f7da763c22cc95a27ceb5edbbea340"
   },
   {
    "record_type": "INFO",
@@ -2453,6 +2462,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "1968950436724985",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "70d46b7567a0d211da1c649e1e8680ce6043e918ea5f8161cfc7ffc8b831d9a0",
+   "replacement": "할 말 있으면 어서 하든가, 아니면 갈 길 가.",
+   "expected_field_sha256": "2abbd4f361a25d2a44bd710bc67a4eadc0b432b4c8ae0547fa37fb80ed77911e"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "1989140084050672",
    "matches": 1,
    "field": "NAME",
@@ -2477,6 +2495,15 @@
    "field_sha256": "82f64ce7996c5b007a9956f878b5bab83b7241ff400dbde3059c09fe51bfef9b",
    "replacement": "무엇을 도와드릴까요?",
    "expected_field_sha256": "7d11024ad255173a0213ccc4c947727cb2f59348a6e73707de45727e4c913ea9"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "2013050228039220",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "db463102c27b106b425cfd98bd87390d2e35684ecb5e0ff72ed67f2ffd65463c",
+   "replacement": "영광입니다, 기원자님.",
+   "expected_field_sha256": "ba3a8680e95e1cd5a8eb4f0ea018467582199ef7b265f683dbceebdfaebd91cb"
   },
   {
    "record_type": "INFO",
@@ -3362,6 +3389,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "2982396090238727",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "c55337851b65d7f68824cebdc8c88bbcc01e87aa33daaa49262c5224802343b7",
+   "replacement": "레도란의 가문의 아버지님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "aac5966f135a7073789aa252c17f36d572bb43cf67f6bfbb430cbd2a2b9c7db1"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "2993286294159301",
    "matches": 1,
    "field": "NAME",
@@ -3908,6 +3944,15 @@
    "field_sha256": "487f3e0d8857cd67d23ab616d9854f91d287d57054bbc14834df4a70c711dfb6",
    "replacement": "@전사 길드#에서 @경비병#을 고용했군요. 이제 근처의 @도적#을 찾아 두목을 죽여야 합니다.",
    "expected_field_sha256": "4c68a807714242080dcd1c7b3ca4b45fe966f165ca9bd6b5459b0ddeec8e9d2d"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "3847298641417827",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "b94cb2f7357d7bb8de872997c3a86d41ae90278660498ac0e6b1a7245d2759fa",
+   "replacement": "내 눈이 잘못됐나? 이렇게 활기찬 손님은 익숙하지 않아서 말이야.",
+   "expected_field_sha256": "a8957aafc2de9e309e74a7993a09f8a9d7f6209359b0816529566e2450194d9d"
   },
   {
    "record_type": "INFO",
@@ -4460,6 +4505,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "5208995567824501",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "8965b62c5162148223772d28fccf9e7d75e43910f3567b1622850be2da12f52c",
+   "replacement": "오늘은 그리 자비로운 기분이 아니군, 평민.",
+   "expected_field_sha256": "4bb82c782c3d2d25c1c9d8d580902155de28b2a9778eadd916523ee9dd4a2b7e"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "5220782387786382",
    "matches": 1,
    "field": "NAME",
@@ -4955,6 +5009,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "6240335258702671",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "49f90b85fc98e1b809ec054da70fb3e654822b06956c3cce495e6d5e48fbd55b",
+   "replacement": "하급 기사님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "a3fdfe5f0d977b6758ccd371454c51c27373479a3ad73b9dc4be71642b7a0dda"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "6244732793711976",
    "matches": 1,
    "field": "NAME",
@@ -5015,6 +5078,15 @@
    "field_sha256": "319e45b238adb9d1af49daf0942588cb851df49ba7898d767aaa425e8cbb8b09",
    "replacement": "어이, 친구? 늙은 약탈자에게 @마즈테# 한 단지 사 주면 @작은 비밀# 하나 알려 주지.",
    "expected_field_sha256": "9dadcc7577fec89e3fb921e6c364918b3adb22d5edba643fd5f2955a3a0fa026"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "6404371307451418",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "2a138fd1094e091cfb6b5aecaec8c3761cab3cb4a4e27a4a150c1835e4b6931e",
+   "replacement": "참 눈에 띄는군. 무엇을 도와드리겠소?",
+   "expected_field_sha256": "a766448aca1e36e69f1ff539ab738c6f9cb59f680702c7cd3d4d742c0ec2aa1e"
   },
   {
    "record_type": "INFO",
@@ -5861,6 +5933,15 @@
    "field_sha256": "8dd9e6ddef2763350895944123dd164cf0a768f983e8ac7b92ed64c3574a00c9",
    "replacement": "그 젊은이의 집안은 오랫동안 @알드'룬#에서 살아왔소. 부모가 얼마 전에 세상을 떠나 집과 재산을 물려주었지. 하지만 이에나스는 방탕한 무리와 어울리기 시작했소. 값비싼 술에 빠지고 도박 빚도 좀 진 모양이오. 매력적인 청년이라 다들 좋아하지만, 그다지 분별력은 없소. 갑자기 부자가 되자 무책임한 바보가 되어 버린 듯하오.",
    "expected_field_sha256": "7bb3d1894183c450a42f7f52879c6152f426e67529ebfee3482cef35a1aab2c1"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "8475278327424218",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "49f90b85fc98e1b809ec054da70fb3e654822b06956c3cce495e6d5e48fbd55b",
+   "replacement": "하급 기사님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "a3fdfe5f0d977b6758ccd371454c51c27373479a3ad73b9dc4be71642b7a0dda"
   },
   {
    "record_type": "INFO",
@@ -9230,6 +9311,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "17092177858528611",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "da939dd6fc0ebe0fcc1d333f7e27ae1e0f6855f9ae4dd248d620f7412e6eff77",
+   "replacement": "마을에서 가장 알뜰한 값을 드립니다.",
+   "expected_field_sha256": "c218235744c9744bcdabf389cc12b1dfae8cb4dc687ad037f8db2a1ef43896a9"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "17094568397801406",
    "matches": 1,
    "field": "NAME",
@@ -9605,6 +9695,15 @@
    "field_sha256": "755e912504dceee151bbfd4216f691b81d7d1f07b749d3cdee753e6a71c2ef9e",
    "replacement": "옛날 옛적, 범죄자의 형량과 @벌금#을 줄여 주는 대가로 범죄 조직에서 금화를 받는 나쁜 치안판사가 있었어. 모두가 그 사실을 알았지만 아무도 증명할 수 없었지. 설령 증명해도 그 나쁜 치안판사에게는 중요한 친구들이 있었고, @증거#는 중요한 친구들만큼 강하지 않으니까.",
    "expected_field_sha256": "71cbf5690bc376341f20b9c0739b73ac3cb1d4c42fdfa99b153655d453911ee5"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "18242233125962265",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "49f90b85fc98e1b809ec054da70fb3e654822b06956c3cce495e6d5e48fbd55b",
+   "replacement": "하급 기사님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "a3fdfe5f0d977b6758ccd371454c51c27373479a3ad73b9dc4be71642b7a0dda"
   },
   {
    "record_type": "INFO",
@@ -10568,6 +10667,15 @@
    "field_sha256": "398077a83b8fd64de7bb1eae2f353e2c77096d02ca2c59e16b049062bde7504a",
    "replacement": "아지라의 @보고서#를 끝내려면 @발광 루술라#, @보랏빛 코프리누스#, @서투른 자의 파멸#, @히파 파시아# 표본이 필요해요. 이 버섯들은 모두 @쓰라린 해안#에서 찾을 수 있어요. 가장 쉬운 길은 @오다이# 강을 따라 남쪽으로 가다가 강을 가로지르는 나무다리를 찾는 거예요. 거기서 강을 나와 언덕을 넘어 서쪽으로 이어지는 길을 찾으세요.",
    "expected_field_sha256": "fa154b1f44233311cf4ea01ca9b6c577c13d849c930e3b25142f220dfabce6a2"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "20733791225482603",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "2283008752640d3595da990a8023aa8dc6f9a88d32f21851c7fca9a2f66c717d",
+   "replacement": "여긴 무슨 일로 왔소? 우리가 어떻게 도와드리면 되겠소?",
+   "expected_field_sha256": "cecf3ea6e6fe6dc93b967b074790aa71b9543d09cdc501ce8fea74b232a7f0c0"
   },
   {
    "record_type": "INFO",
@@ -13320,8 +13428,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "d1f36fcf2712a2ab16eb68eee28b24470a6a0d00be8b7cfe689eb896cee37562",
-   "replacement": "우리 모두에게 @행운#과 전리품을, 노상강도여.",
-   "expected_field_sha256": "5a2f21c4cf56f2244096c88a98274a14c7bb9d2826f97cc752dda4aa51b40eb7"
+   "replacement": "우리 모두에게 @행운#과 전리품을, 거리 도둑이여.",
+   "expected_field_sha256": "cf1918a053f26988ee1fdfded07a8214a84c61db12e8b87e42c6681d29c60125"
   },
   {
    "record_type": "INFO",
@@ -13772,6 +13880,15 @@
    "field_sha256": "1621adda9ee654cb6ef999be0f6dbcd05af8c939b6362befef9936c6ef348c7c",
    "replacement": "상처를 치료해야 해. @치료사#를 찾아.",
    "expected_field_sha256": "55eca5e77ab9349917f2cfc28a922f681cc82c278ee2c18cba5e9d73ed4658e9"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "29390258369081821",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "ad2200a3e33fc80861e0b0900b65c40fd9b367a56babaec91b9c36168cd99004",
+   "replacement": "이 정도면 춥지, 안 그래?",
+   "expected_field_sha256": "7e171c2d3592893a6d11db73a71cd564d6a616e238cda96767bd102f61b8887b"
   },
   {
    "record_type": "INFO",
@@ -14454,8 +14571,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "42a7df410dcce8314badd17b49da13de6380ce5a357582fb286160b12478aeec",
-   "replacement": "자자, @오크#.",
-   "expected_field_sha256": "89d108542f09bb781fbfbd691671986af684ce9633051929d46d00198cca6b9a"
+   "replacement": "지금은 안 돼, @오크#.",
+   "expected_field_sha256": "201f9443c2b7a25693325ff8bb4c2853f00156ec84e41f32773fc1355a3a674e"
   },
   {
    "record_type": "INFO",
@@ -15561,8 +15678,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "b8dfd61fbd8831559366dfabeaef0464c03a631aaab326ee4fa0d3b277414e2f",
-   "replacement": "@마법사 길드#의 숙련생이시군요. 환영합니다.",
-   "expected_field_sha256": "7e194035282ffef88bae2552921d95f0ca19e758c480ebffd538118991adb726"
+   "replacement": "@마법사 길드#의 숙련자이시군요. 환영합니다.",
+   "expected_field_sha256": "cfe73bd30eb991222349eca7efbb369f60baf39f333db7a007cec704bf6772e8"
   },
   {
    "record_type": "INFO",
@@ -15579,8 +15696,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "f134aee8aac51bf5da7c6db2904693bb52f4432d3959e18d6872026f19fe3df9",
-   "replacement": "@노드#, 그대와는 아무 상관도 맺고 싶지 않소.",
-   "expected_field_sha256": "5fcd185d48f9f4ae08d6828267b1082cee99c31c9f27e6270d442125fe5bb964"
+   "replacement": "@노드#, 그대와는 아무 관계도 맺고 싶지 않소.",
+   "expected_field_sha256": "f7dbe044824d7a07f8d1b341edeb365f84587c52860bfc454a0f86eeee800f64"
   },
   {
    "record_type": "INFO",
@@ -15842,6 +15959,15 @@
    "field_sha256": "eb792124ef299a9a084d67bb3329222a54e7afa5ea79f21f2c1047d6acae22d6",
    "replacement": "그는 광산에서 에보니 원석을 빼돌립니다. 아무에게도 말하지 않고 세금도 내지 않죠. 광산에서 훔쳐 세금을 피한 뒤 밀수꾼들에게 팔아 아주 큰 @이익#을 남깁니다. 비용은 전혀 없고 전부 순이익입니다.",
    "expected_field_sha256": "e87fa8778ac0ed18928d2cdf342120ed0f4cd3ca3dedee6d478d5a667efe2152"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "39527893151815161",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "d2b332094b52827d8c72fa3ce9b61caf7e50079502f797202208730e5c533e79",
+   "replacement": "잠깐, 잠깐, 잠깐! 이제 기억났다! '탈의 무희!' 바로 그거야! 그 여자는 탈의 무희로 일했어.",
+   "expected_field_sha256": "96a6bd846cc262230fc52c0ed8f7749d833c4c08d05ef22158fb2f9ca25625bf"
   },
   {
    "record_type": "INFO",
@@ -17942,6 +18068,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "56913887194530286",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "db871a5764214de97cd31ecc5531713b3a092a5a4e36ab84451e128dd77d3753",
+   "replacement": "군단의 신병이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "2e9111f4b3824d572e1b18c945edc78fbf7f7b70251aace8323d2f8882acff92"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "56952830155214616",
    "matches": 1,
    "field": "NAME",
@@ -18153,8 +18288,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "ea7cd33fd58c74efcd0ac938fa0148d335628a1c2e7789b1be744c31e57d1b0f",
-   "replacement": "옷 입기를 거부한다면 나도 @대화#하기를 거부하겠어.",
-   "expected_field_sha256": "e94289b46bc9c97ec047b12b7660c2e6547ca6c2677a0a528553f955189906a1"
+   "replacement": "옷 입기를 거부한다면 나도 이야기하지 않겠어.",
+   "expected_field_sha256": "68ae6a949bac9496d0525f0f0c0b690e87b93c365a1206d7c856a6a9648ba229"
   },
   {
    "record_type": "INFO",
@@ -19197,8 +19332,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "1448c35d830745b1ac54515b617b964a037d319dc5e59a38695d108a9fc299da",
-   "replacement": "@황폐#병은 가차 없소. 안으로 들어가시오.",
-   "expected_field_sha256": "046f141c5e0f92ab359a6bf58c69b01331f74e7728d0ba1dc9b66d71c00bd8e5"
+   "replacement": "@황폐병#은 가차 없소. 안으로 들어가시오.",
+   "expected_field_sha256": "2c0a564d55753f7afd4e523d3037537f480407817b49050b6aeeacbcb0eadb1f"
   },
   {
    "record_type": "INFO",
@@ -20205,8 +20340,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "44d8247f3e383509cf5c73ebd48880555eb104a8951f8c7974274373a708ef1f",
-   "replacement": "감염병을 지니고 있군, @외지인#. 다른 이들에게 옮기기 전에 떠나야 해.",
-   "expected_field_sha256": "c88aac28dd9f1f41e58b2a25798509047963e65d2af1f38a7059f3b47015dab2"
+   "replacement": "병에 걸렸군, @외지인#. 남에게 옮기기 전에 떠나는 게 좋겠어.",
+   "expected_field_sha256": "70f6fbfbd5624492016930a91ab9648db587cba4fa4c7658490f3122a7d7edc7"
   },
   {
    "record_type": "INFO",
@@ -20621,6 +20756,15 @@
    "field_sha256": "7e8eda67522139cd56770196b79fb74c1ad49012c95dc4f717ae0e85aa1bea2e",
    "replacement": "@트레보니우스#에게 말해.",
    "expected_field_sha256": "27be2f4139fd076c0c279f5b09c0b69182cb1fd0bb76767fe6c1904e332ee4b9"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "78124089164131320",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "322d8e1ae3b6a17dc498e8415ffd4b2e97be7613acdcb5df3f1207b4a2d7480a",
+   "replacement": "귀한 분이 오셨군요. 말씀하십시오.",
+   "expected_field_sha256": "c180c188451cc57eb7c08c768fa907ec0e6fe3ea79ebbb8bb4df4f7a76dc28a4"
   },
   {
    "record_type": "INFO",
@@ -21722,6 +21866,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "88377866232936889",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "74d21004dfbfb41c05df7223291edc52463240343faa4030be86860112d4a75d",
+   "replacement": "보아하니 혼자 옷을 입었군.",
+   "expected_field_sha256": "8dfe4035b424ab7f1d1e139d8f0f77a980c48d9bdb7a2a94cd452dd0b9ddb1a2"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "88377877926619698",
    "matches": 1,
    "field": "NAME",
@@ -22505,6 +22658,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "93702938718429475",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "11f266e49ce38c2c0d7d611a0e58e6a610753327bb51ee4692d86d1ccbf7941a",
+   "replacement": "무슨 일이냐, 촌놈아?",
+   "expected_field_sha256": "f97931bedc219703f0715087009f9e0b414c7f7f9f19f7d032fc519a311906b5"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "93724100175335103",
    "matches": 1,
    "field": "NAME",
@@ -22617,8 +22779,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "9621f39e7844c9db3e6b1cf36ba0642d61ea9de1e98eb307e522e3287e718519",
-   "replacement": "서둘러, 서둘러! @솔스타임#행 마지막 배요! 다음 배가 오기 전까지는 말이지. 하하하.",
-   "expected_field_sha256": "94e2cd62350963572ba49348745262e25bb2b5f7a05609c0702f4acd93705f93"
+   "replacement": "서둘러, 서둘러! @솔스타임#행 마지막 배다! 다음 배가 오기 전까지는 말이지. 하하하.",
+   "expected_field_sha256": "ac93a432756fdad406332f32b8c4eaab8071d06104fde10c76ef3c2f77664b01"
   },
   {
    "record_type": "INFO",
@@ -22709,6 +22871,15 @@
    "field_sha256": "0a63823bffa2ff79adc9bd72e773c1b82d4d511e3df6f90148f373e418f64075",
    "replacement": "이 땅의 주인은 @로보네 아르벨#이에요. 오드랄은 그냥 관리인일 뿐이고요. 로보네 아르벨이라도 농부한테 50드레이크를 내라고 하지는 않을 거예요.",
    "expected_field_sha256": "f3f40475ec3840f6cc96a2aa7ca183c8b6c66eada04c2a86928d1fe46d5e8fa2"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "95451119155704059",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "f18df3c6ebfe39e4f135c8e4b14b021ffcc4aabe60dbae81196912e9c61b4105",
+   "replacement": "아윽!",
+   "expected_field_sha256": "749a67eb0e8ae3dfc0dab289f3e8f8d3b108f4d76b5e638d48d8356e83cd1fa9"
   },
   {
    "record_type": "INFO",
@@ -22874,6 +23045,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "97552056181053854",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "48909e82e5e97c92c22dbb6acec983dd0d591cba728d4683a52e0337249c54c0",
+   "replacement": "편력기사님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "394c01f452e1c93ed32fc9830c214678687d9e21009c63b8c4e140c18f576179"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "97575668678318030",
    "matches": 1,
    "field": "NAME",
@@ -22932,8 +23112,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "42a7df410dcce8314badd17b49da13de6380ce5a357582fb286160b12478aeec",
-   "replacement": "자자, @오크#.",
-   "expected_field_sha256": "89d108542f09bb781fbfbd691671986af684ce9633051929d46d00198cca6b9a"
+   "replacement": "지금은 안 돼, @오크#.",
+   "expected_field_sha256": "201f9443c2b7a25693325ff8bb4c2853f00156ec84e41f32773fc1355a3a674e"
   },
   {
    "record_type": "INFO",
@@ -23126,6 +23306,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "99436759293257860",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "ef824a3ca0dafbed2b4fe225b8ffc2eaaae52f160e6d84db7099272d0901536b",
+   "replacement": "이 로브 입으니까 내가 집채만 해 보이네.",
+   "expected_field_sha256": "4b459b660ac5509d79c342f2e611f65f04132d22f3830283ae0bf9ff7595275e"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "99488697108831809",
    "matches": 1,
    "field": "NAME",
@@ -23265,8 +23454,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "8ba2a4376b43ec899c90cf0fee314318bb8311ed462413312f90403e69f04f38",
-   "replacement": "@흘라알루 가문#의 가문 형제님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "c46b83b354ef7ea41636fb9609fc533a28d048d441e98d2a7e50f2133a20e641"
+   "replacement": "@흘라알루 가문#의 가문의 형제님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "1942ab9a5af0d255ebb963fa742e412893511258beb4b81029d54b852ef8d8b9"
   },
   {
    "record_type": "INFO",
@@ -23571,8 +23760,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "89c78a00f13b405950b596632413c3692f5a32844a5eded72d8a6f320e6e5a60",
-   "replacement": "@흘라알루 가문#의 혈족님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "60e98fea70ba6cbb1d000913cbf1dad3ed4855e2000e4a963b166d53a6ca4b43"
+   "replacement": "@흘라알루 가문#의 일족원님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "0f316ac5bec519570dccd1a4347f4ff7f4261252120655f729705fc58eead1a2"
   },
   {
    "record_type": "INFO",
@@ -23825,6 +24014,15 @@
    "field_sha256": "0cf467bd9a57c4e29bb7a974f7ab625f9b9730336791339ddcc862a7c5bfded1",
    "replacement": "그래서, @신의 개입# @두루마리#를 찾았습니까? 그 두루마리를 주면 자유의 몸이 됩니다.",
    "expected_field_sha256": "6338b70bfd69eb54399722e77d75cc2d61a22cf66dc709945d3f013e4838e249"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "105428000152559358",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "3f1b6d832b6c3c41936d972aaddd3d57efd02e68b8057294d128f9771430429d",
+   "replacement": "군단의 요원이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "0844905f72d22c88030cc98feac8f8c4345c01c0883edde2bb1adf8294454eb1"
   },
   {
    "record_type": "INFO",
@@ -24233,6 +24431,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "108686502031422514",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "7568a0c74e64c4151ca8ab2f53e0ad8d35890ab3616b45f374d16a2f65257c3e",
+   "replacement": "날씨 한번 고약하군, 안 그래?",
+   "expected_field_sha256": "315716a97017b5b3d4dd2f8806453c17bc087c1bb9359040ffee9b4ae8d6c9ee"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "108821828413715175",
    "matches": 1,
    "field": "NAME",
@@ -24363,8 +24570,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "c228ac86ea729794b1019ceb23f120183de060341d001d3bf129707f68908dab",
-   "replacement": "@흘라알루 가문#의 수행원이시군요. 무엇을 도와드릴까요?",
-   "expected_field_sha256": "66f9db3796a99213004bbd5303699a7449f51586bbec478722f0b2d35f44cc14"
+   "replacement": "@흘라알루 가문#의 가신이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "485a95d4c36007a4f09fa8fc3d1b2ba7f649e4a2fe15b428eb649f0266e6757e"
   },
   {
    "record_type": "INFO",
@@ -25047,8 +25254,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "fab236ca5edcda74094bf61b8444d48286b8a25630d665395d71d0c8ba7a93cf",
-   "replacement": "@레도란 가문#의 법관이시군요. 무엇을 도와드릴까요?",
-   "expected_field_sha256": "f78d53c6db0bbe6be5a87b70ca906a081448070d2d8cc264971a094a83a2c823"
+   "replacement": "@레도란 가문#의 법률가이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "7425c58e858e5895a252badfea3b24a3db867e7622a343bfef78b860125d21f2"
   },
   {
    "record_type": "INFO",
@@ -25184,6 +25391,15 @@
    "field_sha256": "a05b9848e2267609fcc5620b0e604d8c7ca9402a8394505708b35a9599f52e2d",
    "replacement": "엔드린 레탄은 성 릴름스의 신발을 찾아 @신전#으로 돌려달라고 했다. 최근 한 사제가 신발이 비벡 북동쪽 알드 소사의 깊은 곳에 있는 꿈을 꾸었다.",
    "expected_field_sha256": "e407c613d32dad200813d443f5394609e8c235def067489efdaf612bb5913d8a"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "116532226734583008",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "d2b332094b52827d8c72fa3ce9b61caf7e50079502f797202208730e5c533e79",
+   "replacement": "잠깐, 잠깐, 잠깐! 이제 기억났다! '탈의 무희!' 바로 그거야! 그 여자는 탈의 무희로 일했어.",
+   "expected_field_sha256": "96a6bd846cc262230fc52c0ed8f7749d833c4c08d05ef22158fb2f9ca25625bf"
   },
   {
    "record_type": "INFO",
@@ -26726,6 +26942,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "130315491620815508",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "aadd52b4b957861d720bb84950bc8e9fa22c142d59d4215c584a36814b22ed29",
+   "replacement": "좀 비켜 주겠소?",
+   "expected_field_sha256": "abf65a14f47800fefd05502fd23a4394a7c7cec59cb69afca3718ef3742b84fd"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "130415100619219902",
    "matches": 1,
    "field": "NAME",
@@ -26964,8 +27189,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "667c8387947a5e315428216afe2cde2ee6fefd6bd1932e38a5c071c876e4b5a9",
-   "replacement": "@마법사 길드#의 수습생이시군요. 환영합니다.",
-   "expected_field_sha256": "f1b6f13ad9319cf02bf35c7fde00544515765d6f0366c4170439a87e7df9d84d"
+   "replacement": "@마법사 길드#의 견습생이시군요. 환영합니다.",
+   "expected_field_sha256": "6b23ff4a6fca91ad383102b9c0c459af5e8641be438fc7bc321333a2cbe9fc02"
   },
   {
    "record_type": "INFO",
@@ -28310,6 +28535,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "143021583176326689",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "11f266e49ce38c2c0d7d611a0e58e6a610753327bb51ee4692d86d1ccbf7941a",
+   "replacement": "무슨 일이냐, 촌놈아?",
+   "expected_field_sha256": "f97931bedc219703f0715087009f9e0b414c7f7f9f19f7d032fc519a311906b5"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "143021794307847288",
    "matches": 1,
    "field": "NAME",
@@ -28512,8 +28746,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "c704ec5c963846bdc8c249276cc3efe0471784e285a2733e299a352b40487adc",
-   "replacement": "@마법사 길드#의 주문사이시군요. 환영합니다.",
-   "expected_field_sha256": "b1f5aa2424b6d60cc6488b5fd6d6a40fce41a6b0326328913dde1f49d4776c97"
+   "replacement": "@마법사 길드#의 원소술사이시군요. 환영합니다.",
+   "expected_field_sha256": "d56292f8e5cbea79b4bcb0b9c28c4e2753626bae4af4d89a74e86a908f7b8934"
   },
   {
    "record_type": "INFO",
@@ -28757,6 +28991,15 @@
    "field_sha256": "afd68cc149a64a590f28611a8e22179ba599d3d199b5dc8a87e8aa650bbd6c81",
    "replacement": "축복을 받고 싶다면 제단에서 기도하고 기부금을 내시면 됩니다. 미리사가 성소로 돌아오면 주문과 @물약#도 팔아 드릴 겁니다.",
    "expected_field_sha256": "8d746a80ca5c21266cdb12bab4e8ca7bbe164b76e988dd61d5dfa5362ce81537"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "147496572718419138",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "ad2200a3e33fc80861e0b0900b65c40fd9b367a56babaec91b9c36168cd99004",
+   "replacement": "이 정도면 춥지, 안 그래?",
+   "expected_field_sha256": "7e171c2d3592893a6d11db73a71cd564d6a616e238cda96767bd102f61b8887b"
   },
   {
    "record_type": "INFO",
@@ -29196,8 +29439,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "2458e44dfd2a9247b70aead299fe1daf3bc7a9ff242dde04d4a10bd987121a45",
-   "replacement": "@질문#에 오래 참아 주는 성격이 아니야, @외지인#.",
-   "expected_field_sha256": "49055a584ca9e17575d0280e7fb8dfa6dfa561a5bd4340283c9ca0e0682154c7"
+   "replacement": "난 @질문# 받아 줄 인내심이 별로 없어, @외지인#.",
+   "expected_field_sha256": "2ff2b54b59b821f791deb449ab3006df6a0b6addf6153c8d615f58943006485c"
   },
   {
    "record_type": "INFO",
@@ -29246,6 +29489,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "152719019370123431",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "1bab0f37ed8965322d39d691bd4e768423c6493c907f17bab3a6b4153f990b79",
+   "replacement": "우읍!",
+   "expected_field_sha256": "e619129e700e1fbdb63ac657a4d7af40b977aa7e2f7856c64ae6981ddf33ded5"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "152731857410004742",
    "matches": 1,
    "field": "NAME",
@@ -29286,8 +29538,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "f630cac6c0255a9a89162679561bd0f7c025187d7550a32d65987431468670ab",
-   "replacement": "@텔바니 가문#의 대마도사님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "d2cab69df621cc330075314f5a49990805c9284f32da8da8a47e753aebcd4730"
+   "replacement": "@텔바니 가문#의 대마법사님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "1060517f151b0a61ca7e71d555d9938c3a908949eeee457a25ba97bf9e42254a"
   },
   {
    "record_type": "INFO",
@@ -31392,8 +31644,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "89c78a00f13b405950b596632413c3692f5a32844a5eded72d8a6f320e6e5a60",
-   "replacement": "@흘라알루 가문#의 혈족님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "60e98fea70ba6cbb1d000913cbf1dad3ed4855e2000e4a963b166d53a6ca4b43"
+   "replacement": "@흘라알루 가문#의 일족원님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "0f316ac5bec519570dccd1a4347f4ff7f4261252120655f729705fc58eead1a2"
   },
   {
    "record_type": "INFO",
@@ -31973,6 +32225,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "174421161839674014",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "864fc475cd5845de8e44ffc10e595ba2dd5892b8f5f2ca55cfed6ca9e469ff25",
+   "replacement": "읍.",
+   "expected_field_sha256": "9c038d59beffdab2e1c014a8efddb5ee5dc45e31f3575ff9deede5e734be05b5"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "174531490565182794",
    "matches": 1,
    "field": "NAME",
@@ -32085,8 +32346,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "1a9b26e1f9a079082bade6c4e2dac466114b30a4e8cedea050967e8cd912d7b1",
-   "replacement": "@의무#와 명예를, @모락 통#의 백색 종복이여.",
-   "expected_field_sha256": "bdf9cf6b38399230adaf6b6d2e89f6949e74035341e00c2d22dd6a4b68a4f18e"
+   "replacement": "@의무#와 명예를, @모락 통#의 흰 종이여.",
+   "expected_field_sha256": "b3775aa08d942a7614b2ab5ab6bf2cf419be66bbbe658eadce65547841d37a94"
   },
   {
    "record_type": "INFO",
@@ -32904,8 +33165,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "eec33ec877fba81203d7fdf3fcb0afcedf1862790d8a50a2cc54ed7674eb7744",
-   "replacement": "@흘라알루 가문#의 가문 사촌님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "a62ebb5d0f9c3881c8d03f0bed37a409974b18e946e166611237c7dd21c5c1b2"
+   "replacement": "@흘라알루 가문#의 가문의 사촌님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "b0549f583b0706f120575a9e1bb4f37925e8f63c7e7f12c3f889189b2601b582"
   },
   {
    "record_type": "INFO",
@@ -33903,8 +34164,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "7736b89d2e06f575a76357dd890102c0d3d2258b3400d6537b0fc0efd627fb1f",
-   "replacement": "감염됐군. 가서 @치료사#를 찾아.",
-   "expected_field_sha256": "e0b735980d4af8c61c26cc4854ee53c5efbe5f2d2defb92e6ec1ce9e8896a7b2"
+   "replacement": "병에 걸렸군. 가서 @치료사#를 찾아.",
+   "expected_field_sha256": "3354b10f999f429ece89023348c38b1ae11278d28d987846fb33fcb4a4814bbb"
   },
   {
    "record_type": "INFO",
@@ -37823,6 +38084,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "223444002988615046",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "f647a1678814c87ced03cdf7f411fd8f9f5849ac1356c45ce9d1f2cfddffe45e",
+   "replacement": "그만하면 됐다!",
+   "expected_field_sha256": "c07b1a2bd4dd0211d22cf90568470108d72f8c50d1e90ee81fd2512004dbfe54"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "223453039296044114",
    "matches": 1,
    "field": "NAME",
@@ -38180,6 +38450,15 @@
    "field_sha256": "4ebbee6f7acb215fd08f791b8064d4ab20dbbe7c7aea8e1d869cba41f0b67610",
    "replacement": "나를 잘 지켜 줬군, %PCName. 고맙네. 자, 이걸 받게. 내가 알기로는 세상에 하나뿐인 물건일세. 아, 평소 보수도 함께 주지.",
    "expected_field_sha256": "b980fcc97589793ce58764c86d243f915bbb9800999feeef6b28dda91ec5ac69"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "226041041265723271",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "11805d9ff0a3739714a90a8a6e5f8d88c863d7ce131258b914ff937733b02615",
+   "replacement": "레도란의 가문의 사촌님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "16b4949bb9d182b4897b4b55ce9801d8d74949277b68774993d61167e71a61b6"
   },
   {
    "record_type": "INFO",
@@ -41153,6 +41432,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "250746874479012378",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "e8ed5d98a8ffebbf8c0996332925bdf5fcb1d10fe91f47200496282adc9b3f14",
+   "replacement": "매 순간 알름시비와 함께하기를, 예언자님.",
+   "expected_field_sha256": "a16fc74bf8e8f07ab98bfea53a286bb4209914585a6cdeb48844271e682476d2"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "250747421089024209",
    "matches": 1,
    "field": "NAME",
@@ -42026,6 +42314,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "257318882556016957",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "1b5a449729acf223f72a02386fab90cfc0fcda25a32b1318f7c97e4d17437e1e",
+   "replacement": "길드는 산적을 알아봅니다.",
+   "expected_field_sha256": "46c17cf30dd0e4dd06058dc606d59730813635282e5f8ae3c1a9ab34035c3183"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "257347182032621453",
    "matches": 1,
    "field": "NAME",
@@ -42813,8 +43110,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "89c78a00f13b405950b596632413c3692f5a32844a5eded72d8a6f320e6e5a60",
-   "replacement": "@흘라알루 가문#의 혈족님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "60e98fea70ba6cbb1d000913cbf1dad3ed4855e2000e4a963b166d53a6ca4b43"
+   "replacement": "@흘라알루 가문#의 일족원님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "0f316ac5bec519570dccd1a4347f4ff7f4261252120655f729705fc58eead1a2"
   },
   {
    "record_type": "INFO",
@@ -44514,8 +44811,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "192002e646b1911813487a1bbfc374a48c50f6fee9d708d2f08ef5c67250999f",
-   "replacement": "@텔바니 가문#의 마도사님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "3ebf2754f4b0c72a3c3862da5ba718983e577d6a7f718ff8dab200247adb3cc8"
+   "replacement": "@텔바니 가문#의 마지스터님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "683dae74f027746d8246a482a123dfeb82784da974fcf454065a79bbfe136864"
   },
   {
    "record_type": "INFO",
@@ -45207,8 +45504,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "4a5b56eca4e18295b887ced2eb63178865f8334b369b5b1653f689f0cb866dac",
-   "replacement": "@레도란 가문#의 혈족님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "ee1c771b68916f63fd9f3adf2fbc45a399dab64267f6f6913499577589a23daa"
+   "replacement": "@레도란 가문#의 일족원님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "ede9731531af7714d81c13abec6f1a91f167a2f1bc81805ec59924b8425bfb51"
   },
   {
    "record_type": "INFO",
@@ -45983,6 +46280,15 @@
    "field_sha256": "d481870a23b1e05c270bbef24d7918b348c4652faa6d0f3041af9ec6bed614f2",
    "replacement": "\"@느출레프트 연대기#\"는 아주 희귀하네. @드웨머# 유적 @느출레프트#에 아직 책이 남아 있을 가능성이 높지. 아니면 서적상들에게 어디서 한 부를 구할 수 있는지 물어보게.",
    "expected_field_sha256": "a03de7c863ac3c67580259c39a64248c0114eb5a3f08c7baf5b125e17c25c95e"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "289981310164114895",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "cee744ac15e65cd3be62a6acacfa189d235b8da9f48b872af3c02248f8367e3f",
+   "replacement": "군단의 챔피언이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "034f9d66e7d9b6c29270c8b7aced8b7a0b0c735222e9deebc58dde8623238f2a"
   },
   {
    "record_type": "INFO",
@@ -47180,6 +47486,15 @@
    "field_sha256": "78d4b09bec33b493f19a27df67a431b5ef4faa98838c46f06345c552c1a069d6",
    "replacement": "여기는 @비터 코스트 지역#의 항구 마을 @세이다 닌#이다, @외지인#. 나는 대상 운송업자로서 이곳 @실트 스트라이더# 정류장을 관리하지. 타고 갈 생각이라면 @목적지#를 말해라. 세이다 닌이 처음이라면 이곳의 @서비스#나 세이다 닌에서 찾는 @특정 장소#도 알려 줄 수 있다. @특별히 찾는 사람#이 있다면 어디를 찾아봐야 할지 알지도 모르지.",
    "expected_field_sha256": "151144ff37e0b0c931ec5b62cb1531a28fee1df004fb003d8f81d74a136191c6"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "300233158923593960",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "379597a4cc8bb1b42857a765165a4cd758eca359189952b32fec058237fbd710",
+   "replacement": "아, 안녕하시오. 뭔가 필요하오?",
+   "expected_field_sha256": "f280f4143b491d9aa2632b1411c454013890b0a20cb6c873c5fd881f0e0d4403"
   },
   {
    "record_type": "INFO",
@@ -49217,6 +49532,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "315951076397361039",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "c55337851b65d7f68824cebdc8c88bbcc01e87aa33daaa49262c5224802343b7",
+   "replacement": "레도란의 가문의 아버지님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "aac5966f135a7073789aa252c17f36d572bb43cf67f6bfbb430cbd2a2b9c7db1"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "316023386305656942",
    "matches": 1,
    "field": "NAME",
@@ -49331,6 +49655,15 @@
    "field_sha256": "6ddcb09519a8416a616b69378b7d05039c130c02fb1fdf6067047fd1f5e60655",
    "replacement": "@머크#는 머크스펀지 식물에서 나오는 축축하고 섬유질인 점액입니다. @일반 질병# 치료 성질이 있지요. @초크위드#와 @녹색 지의류#도 일반 질병 치료 성질을 지닌 흔하고 쉽게 구할 수 있는 재료입니다. 이상하게도 @무덤 먼지#에도 이 유익한 성질이 있습니다.",
    "expected_field_sha256": "940abdf3767631ffb09f08c478ea6af716d40df702471de3b3a0f924af57e0f7"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "317421651632609233",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "3f1b6d832b6c3c41936d972aaddd3d57efd02e68b8057294d128f9771430429d",
+   "replacement": "군단의 요원이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "0844905f72d22c88030cc98feac8f8c4345c01c0883edde2bb1adf8294454eb1"
   },
   {
    "record_type": "INFO",
@@ -49982,6 +50315,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "323961726115479461",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "c770e3084cf086915a112c6b289a57effe11ab0fa4df77a357eea5cd43a131d7",
+   "replacement": "누구와도 어울리고 싶지 않다. 가 버려.",
+   "expected_field_sha256": "bb0bd1d57934ae6077659dcdeed60584e52198dcd329bb5793ae05dd6d182a71"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "323961777544686368",
    "matches": 1,
    "field": "NAME",
@@ -50148,8 +50490,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "8ba2a4376b43ec899c90cf0fee314318bb8311ed462413312f90403e69f04f38",
-   "replacement": "@흘라알루 가문#의 가문 형제님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "c46b83b354ef7ea41636fb9609fc533a28d048d441e98d2a7e50f2133a20e641"
+   "replacement": "@흘라알루 가문#의 가문의 형제님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "1942ab9a5af0d255ebb963fa742e412893511258beb4b81029d54b852ef8d8b9"
   },
   {
    "record_type": "INFO",
@@ -51086,6 +51428,15 @@
    "field_sha256": "5b00ebf14a4d057803ab7b8efb3f869d1b3e9c6234b9d32100877c81cc04276d",
    "replacement": "@제국 문화#는 흡혈 @뱀파이어#를 사냥해 없애야 할 파괴적인 괴물로 여긴다. 하지만 고결하고 덕망 높은 뱀파이어에 대한 낭만적 관념도 @제국#의 전통 속에 남아 있으며, 뱀파이어가 정체를 숨긴 채 @마법사 길드#와 제국 귀족 사회에 섞여 산다고도 한다.",
    "expected_field_sha256": "3f274921c532fdc683f24f68ec7857e39bbeddf56b93109961c53239ae3971cf"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "361621746893319850",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "6b2955cb0e907e85679702363e0d5ef3712c4d9779d4d09badf643f9cff605bc",
+   "replacement": "반갑소! 환영하오! 할 말을 해 보시오.",
+   "expected_field_sha256": "33bc80b2bbef4e61d4b061d98f8ea23c350d001854c4216ed6e6da19c8ead683"
   },
   {
    "record_type": "INFO",
@@ -52722,8 +53073,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "192002e646b1911813487a1bbfc374a48c50f6fee9d708d2f08ef5c67250999f",
-   "replacement": "@텔바니 가문#의 마도사님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "3ebf2754f4b0c72a3c3862da5ba718983e577d6a7f718ff8dab200247adb3cc8"
+   "replacement": "@텔바니 가문#의 마지스터님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "683dae74f027746d8246a482a123dfeb82784da974fcf454065a79bbfe136864"
   },
   {
    "record_type": "INFO",
@@ -53253,8 +53604,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "8ba2a4376b43ec899c90cf0fee314318bb8311ed462413312f90403e69f04f38",
-   "replacement": "@흘라알루 가문#의 가문 형제님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "c46b83b354ef7ea41636fb9609fc533a28d048d441e98d2a7e50f2133a20e641"
+   "replacement": "@흘라알루 가문#의 가문의 형제님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "1942ab9a5af0d255ebb963fa742e412893511258beb4b81029d54b852ef8d8b9"
   },
   {
    "record_type": "INFO",
@@ -54059,6 +54410,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "497123191626519558",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "48909e82e5e97c92c22dbb6acec983dd0d591cba728d4683a52e0337249c54c0",
+   "replacement": "편력기사님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "394c01f452e1c93ed32fc9830c214678687d9e21009c63b8c4e140c18f576179"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "497913241169721245",
    "matches": 1,
    "field": "NAME",
@@ -54090,8 +54450,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "e3b8f922562e765a8726d02df617fbeabc469c62859e5fc26768902b78f00664",
-   "replacement": "@레도란 가문#의 수행원이시군요. 무엇을 도와드릴까요?",
-   "expected_field_sha256": "4413c80a9e5fdf28a41cb016c97d166db861bbc3e3672fb993deaf7725ab9593"
+   "replacement": "@레도란 가문#의 가신이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "c03a14d4fc0c37fa8f1c4c6a9de5ed3bc71ed588f29c5c0f1872384539de3b3d"
   },
   {
    "record_type": "INFO",
@@ -54666,8 +55026,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "43671a819c516a2887ec2ccbdad29d386a91c12443bbbe591826c870f3fa276a",
-   "replacement": "@텔바니 가문#의 주문장인님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "f7261d7c52b31ba8def39cad586aa41fb417f2ed41095a55c70cfca87866f5ea"
+   "replacement": "@텔바니 가문#의 주문공님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "282540d9eaebf9ea089366c53eaf43f4f9ce2af2dfbdb35ee664683054a6f7a8"
   },
   {
    "record_type": "INFO",
@@ -55679,6 +56039,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "574527770113495031",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "93b912a3cb37bcc8dfc41081b93f4aaa24cb843ed8ffc70a3048deeaea097dd4",
+   "replacement": "그 병은 다른 곳으로 가져가.",
+   "expected_field_sha256": "a172df8af9cb0a9bc5830f7878c08f3553995e4ffba0c40e9cf26d12415a47ce"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "574580391613828057",
    "matches": 1,
    "field": "NAME",
@@ -55928,6 +56297,15 @@
    "field_sha256": "dad6c1203cee7de1c9bd483d2df2ac1cd16e88888723d7020ec9cf391ea65b3e",
    "replacement": "그래서 그 아이를 찾았다고? 자네의 @탈출#을 방해하지는 않겠지만, 그 아이가 내 탑으로 돌아온다면 나는 책임지지 않겠네.",
    "expected_field_sha256": "54951a2d8a4dd6e87da07af3f44c2f17fba74ea68d84b9db2c66d75b9820c370"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "581931745649821297",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "a8045b75ec38dfe720d163174c1fe32083ef87704df455f74596ab371f2dc7bb",
+   "replacement": "말이야 쉽지.",
+   "expected_field_sha256": "64ae28c212d51eb90cc694d61bade482a2dc08012cd59cb1647886c6aa364916"
   },
   {
    "record_type": "INFO",
@@ -56682,8 +57060,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "e3b8f922562e765a8726d02df617fbeabc469c62859e5fc26768902b78f00664",
-   "replacement": "@레도란 가문#의 수행원이시군요. 무엇을 도와드릴까요?",
-   "expected_field_sha256": "4413c80a9e5fdf28a41cb016c97d166db861bbc3e3672fb993deaf7725ab9593"
+   "replacement": "@레도란 가문#의 가신이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "c03a14d4fc0c37fa8f1c4c6a9de5ed3bc71ed588f29c5c0f1872384539de3b3d"
   },
   {
    "record_type": "INFO",
@@ -57245,6 +57623,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "639616048752630334",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "48909e82e5e97c92c22dbb6acec983dd0d591cba728d4683a52e0337249c54c0",
+   "replacement": "편력기사님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "394c01f452e1c93ed32fc9830c214678687d9e21009c63b8c4e140c18f576179"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "640110986418626260",
    "matches": 1,
    "field": "NAME",
@@ -57386,6 +57773,15 @@
    "field_sha256": "bc80bc0e79ec904414ffecc2a3ac3ef6b4a1ecd3245e5efc3d849e8bf4be71c2",
    "replacement": "자네는 @레도란 가문#의 %PCRank일세.",
    "expected_field_sha256": "e659c28b28b4d2335259098ee4ef4ace59eabcb8b925eb10e9fb4693a0c66125"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "648421437252504743",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "1f9f00bffe3171e4302a333299d03947b009b72a857511215679317d0844fd34",
+   "replacement": "레도란의 가문의 형제님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "2811ea6ea9301f3e925d159aabc8342f39e9836f5a2954b75c1a226d51b07302"
   },
   {
    "record_type": "INFO",
@@ -57866,6 +58262,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "669919940278129347",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "b92abfcb0a6be7ee6c13c7f975a96e18007afd17a66fd8ceef9f19ba011e7b40",
+   "replacement": "빨리 말해, @카짓#.",
+   "expected_field_sha256": "27547c06c5f03af05b9f66d914467892cabf8e2f3f2ee291f246f565fb5c0550"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "670117236176892167",
    "matches": 1,
    "field": "NAME",
@@ -57951,8 +58356,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "7736b89d2e06f575a76357dd890102c0d3d2258b3400d6537b0fc0efd627fb1f",
-   "replacement": "감염됐군. 가서 @치료사#를 찾아.",
-   "expected_field_sha256": "e0b735980d4af8c61c26cc4854ee53c5efbe5f2d2defb92e6ec1ce9e8896a7b2"
+   "replacement": "병에 걸렸군. 가서 @치료사#를 찾아.",
+   "expected_field_sha256": "3354b10f999f429ece89023348c38b1ae11278d28d987846fb33fcb4a4814bbb"
   },
   {
    "record_type": "INFO",
@@ -57960,8 +58365,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "9db2a8553bb8fa52f257c72924fce6c54961bd16d35f2ed4b17e536f031e04ab",
-   "replacement": "@흘라알루 가문#의 법관님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "fbba0e8d5a724c00a94f5f2929fc67687efa5c812913802164be7618b74d1d21"
+   "replacement": "@흘라알루 가문#의 법률가님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "bf915e692b4872b035fc0120f7f3394e62f7da763c22cc95a27ceb5edbbea340"
   },
   {
    "record_type": "INFO",
@@ -58577,6 +58982,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "701726369924531220",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "2a3112de4e44d8c8c4ab4877e038574791b33d8f792c33fe50bcf955daf08736",
+   "replacement": "다른 이들에게는 금지되어도 대사제님께는 아닙니다.",
+   "expected_field_sha256": "cdb14ec3c09eb40b574abe914185d83ebb92030ef5bc9d40c4ed1329fbe267d1"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "701879142185118698",
    "matches": 1,
    "field": "NAME",
@@ -59031,8 +59445,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "eec33ec877fba81203d7fdf3fcb0afcedf1862790d8a50a2cc54ed7674eb7744",
-   "replacement": "@흘라알루 가문#의 가문 사촌님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "a62ebb5d0f9c3881c8d03f0bed37a409974b18e946e166611237c7dd21c5c1b2"
+   "replacement": "@흘라알루 가문#의 가문의 사촌님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "b0549f583b0706f120575a9e1bb4f37925e8f63c7e7f12c3f889189b2601b582"
   },
   {
    "record_type": "INFO",
@@ -59085,8 +59499,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "532f04f3ed6f684c7b3982589964f168e34ed4aff4d3cd851590d7565dd53186",
-   "replacement": "@알트머#, 그대와는 아무 상관도 맺고 싶지 않소.",
-   "expected_field_sha256": "8b086ed722a7bff18e837a91eaf729d0228d057553da76704b3f842ee728e88a"
+   "replacement": "@알트머#, 그대와는 아무 관계도 맺고 싶지 않소.",
+   "expected_field_sha256": "dbcd69845f587fb793da84b1145e86c4937d61de7851161d90d9ee606810b502"
   },
   {
    "record_type": "INFO",
@@ -59234,6 +59648,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "733616665145711891",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "f224a158da541b86f11ddab98f7bd10ddb6a1335f451274d502dc7f75bd55da0",
+   "replacement": "군단병이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "15111001aa9bb28a1b45c847a3cbc979deb61bffc3a4a43f09962bbaea7ee167"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "733930594248439348",
    "matches": 1,
    "field": "NAME",
@@ -59355,8 +59778,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "c228ac86ea729794b1019ceb23f120183de060341d001d3bf129707f68908dab",
-   "replacement": "@흘라알루 가문#의 수행원이시군요. 무엇을 도와드릴까요?",
-   "expected_field_sha256": "66f9db3796a99213004bbd5303699a7449f51586bbec478722f0b2d35f44cc14"
+   "replacement": "@흘라알루 가문#의 가신이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "485a95d4c36007a4f09fa8fc3d1b2ba7f649e4a2fe15b428eb649f0266e6757e"
   },
   {
    "record_type": "INFO",
@@ -60215,6 +60638,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "788326246463818846",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "f224a158da541b86f11ddab98f7bd10ddb6a1335f451274d502dc7f75bd55da0",
+   "replacement": "군단병이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "15111001aa9bb28a1b45c847a3cbc979deb61bffc3a4a43f09962bbaea7ee167"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "788617731500217246",
    "matches": 1,
    "field": "NAME",
@@ -60611,6 +61043,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "804422799531027812",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "d2b332094b52827d8c72fa3ce9b61caf7e50079502f797202208730e5c533e79",
+   "replacement": "잠깐, 잠깐, 잠깐! 이제 기억났다! '탈의 무희!' 바로 그거야! 그 여자는 탈의 무희로 일했어.",
+   "expected_field_sha256": "96a6bd846cc262230fc52c0ed8f7749d833c4c08d05ef22158fb2f9ca25625bf"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "804810767183614665",
    "matches": 1,
    "field": "NAME",
@@ -60777,8 +61218,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "4148fa3c117f07eb997f263351ccc7f9c8f0cc05fa2615d4324d6b8eeffcb2f3",
-   "replacement": "@전사 길드#장님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "9cfab68a7def6ae47c05316dd4a3997a2b2ba73bbfc3acc371b8bedd53524c7a"
+   "replacement": "@전사 길드#의 대가님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "db2f100e7eb588610ec65b769c4490f0b0b5c13d35a7851991de1dee9afb98fc"
   },
   {
    "record_type": "INFO",
@@ -61308,8 +61749,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "a75cb768fd8e12a4a593374a870ea3dc978dae4e8cfa650259fd5a880684523d",
-   "replacement": "@텔바니 가문#의 수행원이시군요. 무엇을 도와드릴까요?",
-   "expected_field_sha256": "4c81b4aee745c50afb07a4dfc6b8217dd71bbf37d6c9a6a05acb4cd2e3c70807"
+   "replacement": "@텔바니 가문#의 가신이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "072f2e0c10003649accb87a9523e9f5cad5f70aef64f8f0094d142ca608da8f8"
   },
   {
    "record_type": "INFO",
@@ -61427,6 +61868,15 @@
    "field_sha256": "a0c36359e71dec974f47f025c9da60881544aaf9b4da0bb00fc4c17cb4735d63",
    "replacement": "며칠 전 @비벡#에서 레도란 사람이 @결투#를 거부했대. @레도란 가문#에조차 겁쟁이가 있다면 다음에 @노드#가 침략할 때 누가 우리를 지키겠어?",
    "expected_field_sha256": "7503b619936fd86522166381cd7ab6854f2e34f393f1857b710a9c7a56a4ec30"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "838386442730323875",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "db871a5764214de97cd31ecc5531713b3a092a5a4e36ab84451e128dd77d3753",
+   "replacement": "군단의 신병이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "2e9111f4b3824d572e1b18c945edc78fbf7f7b70251aace8323d2f8882acff92"
   },
   {
    "record_type": "INFO",
@@ -62145,8 +62595,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "c52c79bdbc53d12af32dff56c8f625354953220db831d5ed95957969ae2f814c",
-   "replacement": "@브레튼#, 그대와는 아무 상관도 맺고 싶지 않소.",
-   "expected_field_sha256": "20f57df219da0e9283b042db845d40732cbd408d7a4306211f5b01546efcfc91"
+   "replacement": "@브레튼#, 그대와는 아무 관계도 맺고 싶지 않소.",
+   "expected_field_sha256": "8ce226bf9876b9869744dbbbd36730708408df19b63901f63086356767730d6c"
   },
   {
    "record_type": "INFO",
@@ -62381,6 +62831,15 @@
    "field_sha256": "2b69cc6286f1cc5febe49c76b6bf6a78771b8e1b971b444bc2f8e0d4e2acfa49",
    "replacement": "너는 부정하다, @외지인#. 병든 무언가에 손을 댔군. 그저 @흔한 질병#일 뿐이지만, 지혜로운 여인이나 @상인#을 찾아가 치료 @물약#을 구해야 한다.",
    "expected_field_sha256": "f4e38de8dc850cf95276acaad5d656a8837b367906ca15b03674950c618203de"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "877593591119531234",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "46e510e777dde5a48fc3dfe6af0e812aa89a2124d5fe4306d9144d4775809984",
+   "replacement": "알름시비의 축복을, 대가님.",
+   "expected_field_sha256": "fabfed1cc49f24bf7d872f9b64ccdd6ff056c28a39b3e28053e0d737cb14255f"
   },
   {
    "record_type": "INFO",
@@ -63365,6 +63824,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "920232102411926413",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "ed7aa04e39c6f28e37b638ea2fc20ca6ec68aa248a7a2b6ec2314988deb49f85",
+   "replacement": "평안과 행운을 비네, 친구.",
+   "expected_field_sha256": "e31beb9a8a78198cb869f41961aafaefc15e10b5e4ac7baf4f0ce78ae782f246"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "920286171626610011",
    "matches": 1,
    "field": "NAME",
@@ -63452,6 +63920,15 @@
    "field_sha256": "9e18cb7af99966e8778cbde0d5ddd157543753deb064d1a45c9ff8b601c6bb85",
    "replacement": "@발모라#의 @제국 교단# 성소는 마을 남동쪽 바깥 @문모스 요새#에 있습니다. 알다시 티로스란이 그곳의 책임 사제입니다. 제단은 @질병#과 독을 치료하며, 그 밖의 여러 @서비스#도 제공합니다.",
    "expected_field_sha256": "f5cd03c289f571c7dfb5aa65548c55dd535f5b61b971596aeba34fa2d71922d5"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "923181951689523479",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "6af4519f2c7b10c3359e167961d88bc3199c8a3519f626d30dd21aaf2978ce86",
+   "replacement": "잠깐 정도는 시간을 낼 수 있겠군.",
+   "expected_field_sha256": "6a1329e9be076b921722a112e5d4c4592a36d9a37831eb6ccbbce26ae8ec611d"
   },
   {
    "record_type": "INFO",
@@ -63774,8 +64251,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "0f10442c3f902d82b336c0f77f919d42f6ba4739b0c6409c4f51d6ddb7780cca",
-   "replacement": "@텔바니 가문#의 법관이시군요. 무엇을 도와드릴까요?",
-   "expected_field_sha256": "af8a0831e0f188ff653c47fc526cabf807275aeb123bff4eb79ed52423e26040"
+   "replacement": "@텔바니 가문#의 법률가이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "caad76450b7215381f2fcae8cdd3cf1773dd649da664ed06eb1a77ceca7011c1"
   },
   {
    "record_type": "INFO",
@@ -64980,8 +65457,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "ba06078dacf2f6c1b9952aea46f63db7b501bfa5f228b19e5bf81e9a375fcbba",
-   "replacement": "@의무#와 명예를, @모락 통#의 협력자여.",
-   "expected_field_sha256": "9f5c03ef5cb651beb5711b9a926f9b3fe8b1a2e4c32f4313c6eb709b3065ad10"
+   "replacement": "@의무#와 명예를, @모락 통#의 준회원이여.",
+   "expected_field_sha256": "9517f05c0e8748ad48e2b025bd2a17cdea00b2b7c61a1f4b49150bef3fcbd836"
   },
   {
    "record_type": "INFO",
@@ -65063,6 +65540,15 @@
    "field_sha256": "8b00d95861bbf84edb318bfc2ec7c8b6b3e509134020cdb0c6d6ba241342f855",
    "replacement": "데셀레에게서 빚은 받아 왔나? 아니면 시간만 낭비한 건가? 말해 보게.",
    "expected_field_sha256": "bb3b0ac72a46e947d11cf589d99fd25d8b121837660a21645471abb502030a09"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1003228961742030494",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "db871a5764214de97cd31ecc5531713b3a092a5a4e36ab84451e128dd77d3753",
+   "replacement": "군단의 신병이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "2e9111f4b3824d572e1b18c945edc78fbf7f7b70251aace8323d2f8882acff92"
   },
   {
    "record_type": "INFO",
@@ -65502,8 +65988,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "f630cac6c0255a9a89162679561bd0f7c025187d7550a32d65987431468670ab",
-   "replacement": "@텔바니 가문#의 대마도사님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "d2cab69df621cc330075314f5a49990805c9284f32da8da8a47e753aebcd4730"
+   "replacement": "@텔바니 가문#의 대마법사님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "1060517f151b0a61ca7e71d555d9938c3a908949eeee457a25ba97bf9e42254a"
   },
   {
    "record_type": "INFO",
@@ -65745,8 +66231,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "d5011a9363362dc4142d9937b7ed6f34ca93e25e115307a95cff01a2c65d806c",
-   "replacement": "@황폐#병에 걸렸군, %PCName. @바덴펠#에서 옮은 모양이야. 서둘러 치료하는 게 좋겠어.",
-   "expected_field_sha256": "d72d0787f2d67c816263d5ace20902f2c5692ea850a31fa697b1f5e7415fa4a0"
+   "replacement": "@황폐병#에 걸렸군, %PCName. @바덴펠#에서 옮은 모양이야. 서둘러 치료하는 게 좋겠어.",
+   "expected_field_sha256": "684b60501903baab7819b6851e9f6e033532a1b7015426dcb368265e976dba5a"
   },
   {
    "record_type": "INFO",
@@ -66641,6 +67127,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "1081532367273231346",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "98f5fd27a8fb7f3bb1aaa619299e81617f79c09e4b680056508a5dddf2030753",
+   "replacement": "허읍.",
+   "expected_field_sha256": "1dec606282cc73e9e73b59c51aa9a974df793431217d8ba50460cbc0b3a8d681"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "1081644981771324441",
    "matches": 1,
    "field": "NAME",
@@ -67014,8 +67509,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "fab236ca5edcda74094bf61b8444d48286b8a25630d665395d71d0c8ba7a93cf",
-   "replacement": "@레도란 가문#의 법관이시군요. 무엇을 도와드릴까요?",
-   "expected_field_sha256": "f78d53c6db0bbe6be5a87b70ca906a081448070d2d8cc264971a094a83a2c823"
+   "replacement": "@레도란 가문#의 법률가이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "7425c58e858e5895a252badfea3b24a3db867e7622a343bfef78b860125d21f2"
   },
   {
    "record_type": "INFO",
@@ -67032,8 +67527,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "c228ac86ea729794b1019ceb23f120183de060341d001d3bf129707f68908dab",
-   "replacement": "@흘라알루 가문#의 수행원이시군요. 무엇을 도와드릴까요?",
-   "expected_field_sha256": "66f9db3796a99213004bbd5303699a7449f51586bbec478722f0b2d35f44cc14"
+   "replacement": "@흘라알루 가문#의 가신이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "485a95d4c36007a4f09fa8fc3d1b2ba7f649e4a2fe15b428eb649f0266e6757e"
   },
   {
    "record_type": "INFO",
@@ -67460,6 +67955,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "1122420806862526257",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "46e510e777dde5a48fc3dfe6af0e812aa89a2124d5fe4306d9144d4775809984",
+   "replacement": "알름시비의 축복을, 대가님.",
+   "expected_field_sha256": "fabfed1cc49f24bf7d872f9b64ccdd6ff056c28a39b3e28053e0d737cb14255f"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "1122611769735921433",
    "matches": 1,
    "field": "NAME",
@@ -67592,6 +68096,15 @@
    "field_sha256": "ec02f56600cc1a8052a5538eebb9982e936bc2fce0f1363f608e287845b23b03",
    "replacement": "당신처럼 학문을 존중하는 분이 길드를 이끌었으면 좋겠습니다, %PCRank. 그와 이야기해서 사리를 깨닫게 해 주시겠습니까?",
    "expected_field_sha256": "e1ee1f1d01f6af928d8c0148f5b5f6a4e0979462866ec7a56bbfd34467b14b13"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1127714408127229673",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "3f1b6d832b6c3c41936d972aaddd3d57efd02e68b8057294d128f9771430429d",
+   "replacement": "군단의 요원이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "0844905f72d22c88030cc98feac8f8c4345c01c0883edde2bb1adf8294454eb1"
   },
   {
    "record_type": "INFO",
@@ -68742,8 +69255,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "b751c28623b2af02cf753e5e59e92389f11b38d95f04586eb3f63a3c5c8ecf50",
-   "replacement": "@흘라알루 가문#의 가문 아버지님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "5d68f528b1d1e934c5a47f833847254e55219a62983d5126c5f96b1f1d08d5ad"
+   "replacement": "@흘라알루 가문#의 가문의 아버지님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "29f32ad780d6decfb3790e306a801194b45788785703765ab9fbd9939b03fdd0"
   },
   {
    "record_type": "INFO",
@@ -69545,6 +70058,15 @@
    "field_sha256": "96a9a2f28836400c5dfe6a542558b32c1d6cbdaa1198a06f937d56fed783581b",
    "replacement": "그래, @마브리가시# 야영지로 간다.",
    "expected_field_sha256": "0f106f7b8b4316244529168c2e1f56f735841f2747a55b91227a0647a5f05b03"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1231118170262285245",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "b96cad0fbd68bc1e930912173e47f485a59e4ba238f2f18f0c72ae1b65037cb5",
+   "replacement": "전부 싸게 내놓았습니다!",
+   "expected_field_sha256": "a14da0cdf818b00ab6a711ca5acdc31de47740731b420163e006fd4af37c1c21"
   },
   {
    "record_type": "INFO",
@@ -70418,6 +70940,15 @@
    "field_sha256": "f569cf670481ae466e0dbe6d6799f188caf956d7d82f95c7b76acfcb234cf186",
    "replacement": "길을 잃었을지도 모르지. @코알 동굴# 쪽으로 남하하면서 그를 찾아보겠네.",
    "expected_field_sha256": "cc40ed1bc8483457f4996a12338e923a7921bcb4e603602bdad690f0bede9308"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1271516649277665413",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "814d3ae701cd3359718223e19744db64af2cf2dc8b3104439632ad63d5ea7b68",
+   "replacement": "어서 오게, 친구. 오늘은 무얼 사 가겠나?",
+   "expected_field_sha256": "382a273f757c56b9a00f3d7e9be1ce00c462123969681df1c1939d7ee43618a9"
   },
   {
    "record_type": "INFO",
@@ -71487,8 +72018,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "4a5b56eca4e18295b887ced2eb63178865f8334b369b5b1653f689f0cb866dac",
-   "replacement": "@레도란 가문#의 혈족님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "ee1c771b68916f63fd9f3adf2fbc45a399dab64267f6f6913499577589a23daa"
+   "replacement": "@레도란 가문#의 일족원님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "ede9731531af7714d81c13abec6f1a91f167a2f1bc81805ec59924b8425bfb51"
   },
   {
    "record_type": "INFO",
@@ -72047,6 +72578,15 @@
    "field_sha256": "5131f47e625ec3ab613a75ad9b0f29f4af4a071c8b86e6f51ed1e35322220705",
    "replacement": "나는 @바덴펠# 공작 @베담 드렌#일세. @에본하트#에 온 것을 환영하네, @외지인#.",
    "expected_field_sha256": "28b4eb4c7ee8da402f88ec74618dc6d33cd0bd5a0fab2cb39437ae622fbcfb86"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1345239021023518520",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "4843c5d44d6ed7dae1b88b4b4cb0c00692ec403c165d610ab556d6b8432b521e",
+   "replacement": "진정 영광이오. 무엇을 도와드리겠소?",
+   "expected_field_sha256": "e3724cb282e2030dfd2a03f171fe1352cd5dda71e7eb363d70c4788ccf929ae6"
   },
   {
    "record_type": "INFO",
@@ -72765,8 +73305,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "146541d6fe5bb6e6cfefbbf05ef890cd072e6cedb587ebd69cc6401ce8af87a4",
-   "replacement": "우리 모두에게 @행운#과 전리품을, 풋내기여.",
-   "expected_field_sha256": "bf23fcf187a391b87bbc937aa3b504c029d6b440c709eee01f1a7a2d381aab40"
+   "replacement": "우리 모두에게 @행운#과 전리품을, 젖은 귀여.",
+   "expected_field_sha256": "cf980bf30e2204374a4a619ec7aa6983d7bef07a0e538df04c7f7ce296ca71aa"
   },
   {
    "record_type": "INFO",
@@ -73098,8 +73638,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "1b39c4a4e24d8bddb9bbf1d0ed8079762d787562619bc69e35ac6e06f5df6560",
-   "replacement": "@의무#와 명예를, @모락 통#의 종복이여.",
-   "expected_field_sha256": "9cb5f97ec13ec403664361e4afa551e5c6c7423bc1df43acde02b558ffbc2712"
+   "replacement": "@의무#와 명예를, @모락 통#의 종이여.",
+   "expected_field_sha256": "cfbb3b57f6504d3d03a0b9b8e2b0ca1bbfb7a9ac0eaf21b991a3103838558b21"
   },
   {
    "record_type": "INFO",
@@ -73172,6 +73712,15 @@
    "field_sha256": "7b3d74f4f49d6a32f5f0f9883cbf26a4e910838c2e038b3be7b522de9ff59346",
    "replacement": "@소사 실#은 제1평의회에서 가장 강대한 마법사이자 가장 현명한 조언자였다.",
    "expected_field_sha256": "b159a48edddf473e9bb7f89f55a8e5dabf90c0b5a3b0f2a43482daf9c279ccde"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1407628182211415018",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "a8ffad9151dce4a32aa6da8096faa65d6cc25a3cea4a942f9f896db19565eefa",
+   "replacement": "군단의 창병이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "72b5d6484f6e02d74fd220a0abd1e6666f7d6cf9348db8b829b0e33880c1fd6e"
   },
   {
    "record_type": "INFO",
@@ -74309,6 +74858,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "1461116772250021997",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "ad2200a3e33fc80861e0b0900b65c40fd9b367a56babaec91b9c36168cd99004",
+   "replacement": "이 정도면 춥지, 안 그래?",
+   "expected_field_sha256": "7e171c2d3592893a6d11db73a71cd564d6a616e238cda96767bd102f61b8887b"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "1461171551570210862",
    "matches": 1,
    "field": "NAME",
@@ -74457,8 +75015,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "bc6e498445c4dc64b135206944348228056dac6645138f65aa9ad1b5f4ebc0e0",
-   "replacement": "@전사 길드#의 감시자님, 힘과 @이익#이 함께하기를.",
-   "expected_field_sha256": "e41de22a67e2b947a19e92e242194fb6d389482a452daa5850bf60218e0a19c3"
+   "replacement": "@전사 길드#의 감시자님, 힘과 이익이 함께하기를.",
+   "expected_field_sha256": "b0f6802e407a7b7051b88cde303307932ac3d6b8fd8b4be513887cbf993ab3b3"
   },
   {
    "record_type": "INFO",
@@ -75092,6 +75650,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "1502845862946226463",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "287c2ab50e29069aa3f881778105b2654c03ac784aed82561a45b3dbf1b14c9e",
+   "replacement": "어떤 약점이나 허물도 지니지 마라.",
+   "expected_field_sha256": "ba01bfef69e2a6a50ea7a554cc4eb5cba01a934b44fada96f2de3be945bbdf9b"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "1502998911577228069",
    "matches": 1,
    "field": "NAME",
@@ -75195,8 +75762,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "b751c28623b2af02cf753e5e59e92389f11b38d95f04586eb3f63a3c5c8ecf50",
-   "replacement": "@흘라알루 가문#의 가문 아버지님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "5d68f528b1d1e934c5a47f833847254e55219a62983d5126c5f96b1f1d08d5ad"
+   "replacement": "@흘라알루 가문#의 가문의 아버지님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "29f32ad780d6decfb3790e306a801194b45788785703765ab9fbd9939b03fdd0"
   },
   {
    "record_type": "INFO",
@@ -75215,6 +75782,15 @@
    "field_sha256": "ea34c288fe2ce6527b5a57015ca5c3f1b797f3ba77f0bd5667a58079209bf7fd",
    "replacement": "이 처형 @영장#은 이미 자네에게 줬네, %PCName.",
    "expected_field_sha256": "809f42efaa561bf49bef8e489f648239a17f316fadfc302feeecdca41adc8357"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1506832275175215507",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "74d21004dfbfb41c05df7223291edc52463240343faa4030be86860112d4a75d",
+   "replacement": "보아하니 혼자 옷을 입었군.",
+   "expected_field_sha256": "8dfe4035b424ab7f1d1e139d8f0f77a980c48d9bdb7a2a94cd452dd0b9ddb1a2"
   },
   {
    "record_type": "INFO",
@@ -75600,8 +76176,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "fab236ca5edcda74094bf61b8444d48286b8a25630d665395d71d0c8ba7a93cf",
-   "replacement": "@레도란 가문#의 법관이시군요. 무엇을 도와드릴까요?",
-   "expected_field_sha256": "f78d53c6db0bbe6be5a87b70ca906a081448070d2d8cc264971a094a83a2c823"
+   "replacement": "@레도란 가문#의 법률가이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "7425c58e858e5895a252badfea3b24a3db867e7622a343bfef78b860125d21f2"
   },
   {
    "record_type": "INFO",
@@ -75866,6 +76442,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "1538184812937227669",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "d2b332094b52827d8c72fa3ce9b61caf7e50079502f797202208730e5c533e79",
+   "replacement": "잠깐, 잠깐, 잠깐! 이제 기억났다! '탈의 무희!' 바로 그거야! 그 여자는 탈의 무희로 일했어.",
+   "expected_field_sha256": "96a6bd846cc262230fc52c0ed8f7749d833c4c08d05ef22158fb2f9ca25625bf"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "1538253213186831688",
    "matches": 1,
    "field": "NAME",
@@ -75998,6 +76583,15 @@
    "field_sha256": "17eaec0131422d0a97b3e53f9ed14ac67e9c93576cb34c9a8b08a1e2b52b30ed",
    "replacement": "왜 당신이... 잠깐. 그거 \"@드웨머 애니먼큘라이#의 비밀\" 사본입니까?!",
    "expected_field_sha256": "5bc2422df6c9df79a3284655d3179b2b9124813b43ddc521a7668b0b7fdb7834"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1545315431727412950",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "e80f6da9b7f551dca2457804296927e96b32ba0ad04d168f795e7889b5621ac9",
+   "replacement": "자, 어서 말해 봐.",
+   "expected_field_sha256": "0d4155dc4fd9d56b0fb87ba605957cc9f3e16e16fd27169a6dfa8b3dde978d0a"
   },
   {
    "record_type": "INFO",
@@ -77576,6 +78170,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "1618818374766125421",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "cee744ac15e65cd3be62a6acacfa189d235b8da9f48b872af3c02248f8367e3f",
+   "replacement": "군단의 챔피언이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "034f9d66e7d9b6c29270c8b7aced8b7a0b0c735222e9deebc58dde8623238f2a"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "1620046783013117225",
    "matches": 1,
    "field": "NAME",
@@ -77627,6 +78230,15 @@
    "field_sha256": "90773e3269fe776e8e9f9db12fb56981877d3be21e2f407cd4077dd87970ccbf",
    "replacement": "@재 궤양#은 환자의 행동에 영향을 주는 급성 @황폐병#이다. @코프루스# 짐승이나 다른 @황폐병 괴물#에게서 옮을 수 있다.",
    "expected_field_sha256": "0b5667022a58f08a3cac8f44fc628214ac40f8910a8c0b16cf9c06b339ba874e"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1621519630226086414",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "a8045b75ec38dfe720d163174c1fe32083ef87704df455f74596ab371f2dc7bb",
+   "replacement": "말이야 쉽지.",
+   "expected_field_sha256": "64ae28c212d51eb90cc694d61bade482a2dc08012cd59cb1647886c6aa364916"
   },
   {
    "record_type": "INFO",
@@ -77981,6 +78593,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "1638226481229648622",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "c7af0e443df2fe00445d6bcc32f9cc7a9eef80e9520c67180a90a14743be1e5a",
+   "replacement": "안녕하시오, 세라.",
+   "expected_field_sha256": "923780c7154230a4d52c5160ec33ec9752bf807fe07ce78336cdc6b36ce8d9aa"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "1638297401897825470",
    "matches": 1,
    "field": "NAME",
@@ -78059,6 +78680,15 @@
    "field_sha256": "d0a2ea41e4bb83a2357817f394115aab38a8e2540550dd156bed0e8e034ce480",
    "replacement": "애쉬랜더 @우르실라쿠# 부족은 @바덴펠# 북부 해안, @마르 간# 마을 북쪽의 @우르실라쿠 야영지#에 상설 정착지를 두고 있습니다.",
    "expected_field_sha256": "9be0b0c25762620d4a7861c2c37b0ade1a404feb7bffcda9e8fdd1d796b0f0a8"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1641213955310482285",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "11805d9ff0a3739714a90a8a6e5f8d88c863d7ce131258b914ff937733b02615",
+   "replacement": "레도란의 가문의 사촌님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "16b4949bb9d182b4897b4b55ce9801d8d74949277b68774993d61167e71a61b6"
   },
   {
    "record_type": "INFO",
@@ -78498,8 +79128,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "e3b8f922562e765a8726d02df617fbeabc469c62859e5fc26768902b78f00664",
-   "replacement": "@레도란 가문#의 수행원이시군요. 무엇을 도와드릴까요?",
-   "expected_field_sha256": "4413c80a9e5fdf28a41cb016c97d166db861bbc3e3672fb993deaf7725ab9593"
+   "replacement": "@레도란 가문#의 가신이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "c03a14d4fc0c37fa8f1c4c6a9de5ed3bc71ed588f29c5c0f1872384539de3b3d"
   },
   {
    "record_type": "INFO",
@@ -78572,6 +79202,15 @@
    "field_sha256": "ed3a769cc55c04ba7aacc4e7e04b80e36f1edd8456a09b2e67140f164c9a436f",
    "replacement": "날 바보로 아나? 500금화도 없지 않나.",
    "expected_field_sha256": "0908c85136e5957d777b7efe2b5941755e840074912520b563eadee92831ae33"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1664458352587030186",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "0f1a38ed8b00c567fd0f9171f7f3e503e96ee95fa6ae5267ac716db1b4aa211b",
+   "replacement": "안녕하십니까. 반갑습니다.",
+   "expected_field_sha256": "ab533fae1735ace7296e926c0a55267f8d593be5ebdfea3f7a86f3d0b884dac5"
   },
   {
    "record_type": "INFO",
@@ -79580,6 +80219,15 @@
    "field_sha256": "9e2d67c507a39ca56375983c13d618f3b30a118ce124a392876b8d11965dfba4",
    "replacement": "@레도란 가문#의 정당한 수장 @볼빈 베님#을 죽였군. 이제 사람들이 어떻게 자네를 믿겠나?",
    "expected_field_sha256": "b9ca2c490e5d56d9cc30e82afa7e481c9d75876f69a0435dc10520a4d46e7881"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1711257923268415453",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "a8045b75ec38dfe720d163174c1fe32083ef87704df455f74596ab371f2dc7bb",
+   "replacement": "말이야 쉽지.",
+   "expected_field_sha256": "64ae28c212d51eb90cc694d61bade482a2dc08012cd59cb1647886c6aa364916"
   },
   {
    "record_type": "INFO",
@@ -81545,6 +82193,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "1804157673063529335",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "8965b62c5162148223772d28fccf9e7d75e43910f3567b1622850be2da12f52c",
+   "replacement": "오늘은 그리 자비로운 기분이 아니군, 평민.",
+   "expected_field_sha256": "4bb82c782c3d2d25c1c9d8d580902155de28b2a9778eadd916523ee9dd4a2b7e"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "1804318189102134657",
    "matches": 1,
    "field": "NAME",
@@ -81810,8 +82467,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "9db2a8553bb8fa52f257c72924fce6c54961bd16d35f2ed4b17e536f031e04ab",
-   "replacement": "@흘라알루 가문#의 법관님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "fbba0e8d5a724c00a94f5f2929fc67687efa5c812913802164be7618b74d1d21"
+   "replacement": "@흘라알루 가문#의 법률가님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "bf915e692b4872b035fc0120f7f3394e62f7da763c22cc95a27ceb5edbbea340"
   },
   {
    "record_type": "INFO",
@@ -82602,8 +83259,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "d7219f6acdeb5b4e18b8f6caae70cd445411aa139c6d68356cf01985e12b09b0",
-   "replacement": "@마법사 길드#의 소환사이시군요. 환영합니다.",
-   "expected_field_sha256": "e7986baf2d05dfd182df0ed38a79eb54ab6a9a0e5b49dc963c3e21579d509dbd"
+   "replacement": "@마법사 길드#의 소환술사이시군요. 환영합니다.",
+   "expected_field_sha256": "6e8fadc4667b86956a59458fb068b099565805858697de63ede841ce93bd34f5"
   },
   {
    "record_type": "INFO",
@@ -83237,6 +83894,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "1891115641969931021",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "b92abfcb0a6be7ee6c13c7f975a96e18007afd17a66fd8ceef9f19ba011e7b40",
+   "replacement": "빨리 말해, @카짓#.",
+   "expected_field_sha256": "27547c06c5f03af05b9f66d914467892cabf8e2f3f2ee291f246f565fb5c0550"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "1891253872281118172",
    "matches": 1,
    "field": "NAME",
@@ -83792,6 +84458,15 @@
    "field_sha256": "db1a7e19c99e6a987f5b73523cf3cfdfe3b27097ab367512cc0e3602c58f294f",
    "replacement": "@드웨머# 유령은 버려진 고대 @드웨머 유적#에서 나타납니다. 공격적이고 위험하지만, 드웨머의 망령이 필멸의 세계에서 추방된 뒤 남는 얇은 잔여물인 @엑토플라즘#은 약간의 마법적 성질을 지닌 희귀하고 값비싼 물질입니다. 일반 무기는 이들에게 해를 입히지 못하며, @마법이 부여된# 무기나 @은#제 무기, 치명적인 주문만 효과가 있습니다.",
    "expected_field_sha256": "544bdc92325b20922c5602a52d89ed709584daa9cb598344d0a9266281aad582"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1909931335186523148",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "6b2955cb0e907e85679702363e0d5ef3712c4d9779d4d09badf643f9cff605bc",
+   "replacement": "반갑소! 환영하오! 할 말을 해 보시오.",
+   "expected_field_sha256": "33bc80b2bbef4e61d4b061d98f8ea23c350d001854c4216ed6e6da19c8ead683"
   },
   {
    "record_type": "INFO",
@@ -84366,8 +85041,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "d3fee443a39e3d4327d15a39f35c3708ff95015388740d15ca7d110106825345",
-   "replacement": "@의무#와 명예를, @모락 통#의 눈먼 종복이여.",
-   "expected_field_sha256": "3e656ece05fb7896461b056d6a71a9ebe57fd0019a5c191b078e09335475696a"
+   "replacement": "@의무#와 명예를, @모락 통#의 눈먼 종이여.",
+   "expected_field_sha256": "7815b7f3c229f0b01c09312ad344da158e937d2c8a455b4976c47878d318fff7"
   },
   {
    "record_type": "INFO",
@@ -85095,8 +85770,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "ca4fed5e2487c3606ce119996ad101b163a4d8c696c8f7f351b87e3e386ca761",
-   "replacement": "@황폐#병은 가차 없소. 피신하시오.",
-   "expected_field_sha256": "670f483b79167d81eef854c145406d2dacc89430328ca6bca4aafe0eaa379ccb"
+   "replacement": "@황폐병#은 가차 없소. 피신하시오.",
+   "expected_field_sha256": "6a21ce663b728820cf1f628caeba5163a3798668283bc5e02ae6bbd33adcb989"
   },
   {
    "record_type": "INFO",
@@ -85754,6 +86429,15 @@
    "field_sha256": "5fdd842f503869ff1adbe552cdb4feffce7353b86b47bd3e830fa62d39d076d5",
    "replacement": "내 시간을 낭비하는군, @던머#.",
    "expected_field_sha256": "5313d7c385bee9301835776c3c1c109c566c86f7005c06d6de37a46d934ebd69"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1986486412901227809",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "0e267474775ffaf5d416275175b4221a8107cb850d4d35f161c5c5415fb626e8",
+   "replacement": "그거 돌려줘!",
+   "expected_field_sha256": "bde3879e25dbb2d54d01ad15e585c3ae2821331417d9f98cea7eb38c1c53a99a"
   },
   {
    "record_type": "INFO",
@@ -87431,15 +88115,6 @@
   },
   {
    "record_type": "INFO",
-   "record_id": "2061111351971320772",
-   "matches": 1,
-   "field": "NAME",
-   "field_sha256": "578d717568d5a8f3cde167db0def7f5de2d36b52416bfab5db39ac1319efa830",
-   "replacement": "정말 @매력#적인 성격이군.",
-   "expected_field_sha256": "1518edc2aee5c85ef26bb440ff23de730e2f5897b53d6a843d209902278425d8"
-  },
-  {
-   "record_type": "INFO",
    "record_id": "2061627532884214744",
    "matches": 1,
    "field": "NAME",
@@ -87491,15 +88166,6 @@
    "field_sha256": "a8e24c4067489f816b8eece2d07bbd477a1dc2a3e45e08f55b005953edac6276",
    "replacement": "그렇습니다. 이것이 @성 릴름스의 신발#입니다. @신전#의 제자리로 돌려주시겠습니까?",
    "expected_field_sha256": "d7c58be04be0a43e1c1c99414bfa45dfb1737bb3768a9754589cc742f25f26df"
-  },
-  {
-   "record_type": "INFO",
-   "record_id": "2063716982141728323",
-   "matches": 1,
-   "field": "NAME",
-   "field_sha256": "9cf5b3a874fa8c83c5133fd5bd57d0ca89e1e1f301ba8966d1e499e1ebc4c20c",
-   "replacement": "왕의 이름으로 묻는다. 무슨 @용건#인가?",
-   "expected_field_sha256": "5dbbf743614a2368bd7e0b14bf097fbd3861fca9f63cefe9cc74665fd086fce1"
   },
   {
    "record_type": "INFO",
@@ -88880,6 +89546,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "2130010009260328435",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "cee744ac15e65cd3be62a6acacfa189d235b8da9f48b872af3c02248f8367e3f",
+   "replacement": "군단의 챔피언이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "034f9d66e7d9b6c29270c8b7aced8b7a0b0c735222e9deebc58dde8623238f2a"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "2130111101775325749",
    "matches": 1,
    "field": "NAME",
@@ -89174,6 +89849,15 @@
    "field_sha256": "3cc77298d254607c4779d59104c2bc8024c8deedd6262e94c695afc79c6862e9",
    "replacement": "@시로딜#은 탐리엘의 인간 제국 고급 문화가 태어난 곳이다. 대륙에서 가장 넓은 지역이며, 대부분이 끝없는 밀림이다. @제국# 도시는 비옥한 니베네이 계곡인 심장부에 자리한다. 인구가 밀집한 중앙 계곡은 거대한 강들이 아르고니아의 늪과 토팔 만으로 흘러드는 야생 우림에 둘러싸여 있다. 지형은 서쪽으로 완만하게, 북쪽으로 급격히 높아진다. 서해안과 중앙 계곡 사이에는 낙엽수림과 맹그로브 늪이 펼쳐져 있다.",
    "expected_field_sha256": "2831565cb827c7eb545bfa8c09ca11ca45dfa415f40923d20d3964ed1418fc71"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "2147621672796211540",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "f224a158da541b86f11ddab98f7bd10ddb6a1335f451274d502dc7f75bd55da0",
+   "replacement": "군단병이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "15111001aa9bb28a1b45c847a3cbc979deb61bffc3a4a43f09962bbaea7ee167"
   },
   {
    "record_type": "INFO",
@@ -89921,6 +90605,15 @@
    "field_sha256": "bf4f246f75836018646c8b87e8098656066e46d47c837705690d1d06b57f89c9",
    "replacement": "아무것도 없다고? 그래도 @소식# 알려 줘서 고마워.",
    "expected_field_sha256": "a406258d2eebac32fb7bb8bfdcb6f0f883ec93fbebd4eeef8c796ef383c32659"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "2186421875114118427",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "8b6038fb1f3c7347a618ffc5ccac185378050ff4978088f7618c4cb50a9307c3",
+   "replacement": "애완동물 아니면 고기! 스크립이나 쥐 사 가! 최고 품질이라고!",
+   "expected_field_sha256": "5f2a66e928cd2d5e65711005ddb5520fd5cd9540aa8634793042e4ef62aec404"
   },
   {
    "record_type": "INFO",
@@ -91116,8 +91809,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "1394bcf13fcbc40f9fbb1b8480af20687afddb97ebd63e8a10c1e01319f369c7",
-   "replacement": "@아르고니안#, 그대와는 아무 상관도 맺고 싶지 않소.",
-   "expected_field_sha256": "d8258d76a139a64d93cb1cb665e33e95a622c71147679786c8452812e1b9560a"
+   "replacement": "@아르고니안#, 그대와는 아무 관계도 맺고 싶지 않소.",
+   "expected_field_sha256": "bc8fc2644c151e06c4ddc2a7f4fbca8f629765e49513fc1f2a470d4adbc73b3d"
   },
   {
    "record_type": "INFO",
@@ -92799,8 +93492,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "97d0129dd8ae6ebaff13eba9b5bbc4cefa83385c3ee1178ecebd4b7f9f080a77",
-   "replacement": "안녕하시오, @외지인#. 도와드릴까요?",
-   "expected_field_sha256": "749f33bbbc6a92c6a7a9d1712596e5e1ad73bd72838840b6a41535e572fd0542"
+   "replacement": "안녕하시오, @외지인#. 도와드릴 일이 있소?",
+   "expected_field_sha256": "041f944d5ded44386371fcc9619e494c3e315dd89640c437ec5a457be7943d03"
   },
   {
    "record_type": "INFO",
@@ -92936,6 +93629,15 @@
    "field_sha256": "d30e921ca8e4695c5ef2b82d186123c64008283d390893c8a9f9170d2d627c4b",
    "replacement": "@알드 벨로시#는 @웨스트 개시# 북부 해안에 있는 아주 작은 어촌이야.",
    "expected_field_sha256": "70a989364c82db52e0a21e56a6fa58ad7dabec8e1c2f57665a467a731cdaffbd"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "2330514171639430252",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "e8ed5d98a8ffebbf8c0996332925bdf5fcb1d10fe91f47200496282adc9b3f14",
+   "replacement": "매 순간 알름시비와 함께하기를, 예언자님.",
+   "expected_field_sha256": "a16fc74bf8e8f07ab98bfea53a286bb4209914585a6cdeb48844271e682476d2"
   },
   {
    "record_type": "INFO",
@@ -94604,6 +95306,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "2413029941699124975",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "6af4519f2c7b10c3359e167961d88bc3199c8a3519f626d30dd21aaf2978ce86",
+   "replacement": "잠깐 정도는 시간을 낼 수 있겠군.",
+   "expected_field_sha256": "6a1329e9be076b921722a112e5d4c4592a36d9a37831eb6ccbbce26ae8ec611d"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "2413528845184014714",
    "matches": 1,
    "field": "NAME",
@@ -95414,6 +96125,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "2451215479114971610",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "1f9f00bffe3171e4302a333299d03947b009b72a857511215679317d0844fd34",
+   "replacement": "레도란의 가문의 형제님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "2811ea6ea9301f3e925d159aabc8342f39e9836f5a2954b75c1a226d51b07302"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "2451239792254631410",
    "matches": 1,
    "field": "NAME",
@@ -95708,6 +96428,15 @@
    "field_sha256": "25ca24fecfbced9a60f61e79d625e2c15fe9a7398df040c9096c52ebd300af95",
    "replacement": "물론이지요, 부드러운 피부여. 제 @사과#와 함께 이 @물약#을 에드윈나에게 가져다주십시오. 다음에 이곳에 오시면 다시 말을 걸어 주십시오. 맡길 @임무#가 있을지도 모릅니다, %PCRank.",
    "expected_field_sha256": "50ab180664ebca8835b24f1aaf24abaf1a948b584de25437ba2013c240c6be03"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "2462235541357816465",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "be14e35936d9730f0c2714e5082ceae7f481569dc66e66fda27fcb1fdb37df7d",
+   "replacement": "어서 말해, 여자야!",
+   "expected_field_sha256": "68874eacb5959010cf90a98c91f107d950349e29962c62c453eb7f0ec9834897"
   },
   {
    "record_type": "INFO",
@@ -96557,6 +97286,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "2508451653046026720",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "66c02ab3e7a377aea7713f283d6f437499f88efb3c67ebe476af123bc88275df",
+   "replacement": "우리 마을로 돌아왔군, @외지인#이여. @이곳에 온 용무#가 뭐지?",
+   "expected_field_sha256": "96706cac12f49e8223dd8d20fd260750ddab02b86fe269330c7f938965dee49a"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "2509216744128259547",
    "matches": 1,
    "field": "NAME",
@@ -96842,6 +97580,15 @@
    "field_sha256": "73876bbebe0122539b87e7650c43bc4cd780c88c7ae395d7366177a44ec1ad88",
    "replacement": "이 섬 어디서나 볼 수 있어. 하지만 조심해. 병을 옮기는 놈들도 있으니까!",
    "expected_field_sha256": "fff7bb75d22b1b5a412906adafcd59d18f2a2629e74d7d4abb26e988bd121132"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "2520013262574821423",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "2a138fd1094e091cfb6b5aecaec8c3761cab3cb4a4e27a4a150c1835e4b6931e",
+   "replacement": "참 눈에 띄는군. 무엇을 도와드리겠소?",
+   "expected_field_sha256": "a766448aca1e36e69f1ff539ab738c6f9cb59f680702c7cd3d4d742c0ec2aa1e"
   },
   {
    "record_type": "INFO",
@@ -97538,6 +98285,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "2557395332266924542",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "bffb1074bd1771454a99ced78b4ca12eb39fb8b545f2915486d463b223107d54",
+   "replacement": "잡것.",
+   "expected_field_sha256": "5fa83490cd75124d9a6e05d5b8c42f86b0c76f577e32c8aae08dc839db7a3bdc"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "2557711499293858068",
    "matches": 1,
    "field": "NAME",
@@ -97749,8 +98505,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "97d0129dd8ae6ebaff13eba9b5bbc4cefa83385c3ee1178ecebd4b7f9f080a77",
-   "replacement": "안녕하시오, @외지인#. 도와드릴까요?",
-   "expected_field_sha256": "749f33bbbc6a92c6a7a9d1712596e5e1ad73bd72838840b6a41535e572fd0542"
+   "replacement": "안녕하시오, @외지인#. 도와드릴 일이 있소?",
+   "expected_field_sha256": "041f944d5ded44386371fcc9619e494c3e315dd89640c437ec5a457be7943d03"
   },
   {
    "record_type": "INFO",
@@ -98289,8 +99045,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "192002e646b1911813487a1bbfc374a48c50f6fee9d708d2f08ef5c67250999f",
-   "replacement": "@텔바니 가문#의 마도사님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "3ebf2754f4b0c72a3c3862da5ba718983e577d6a7f718ff8dab200247adb3cc8"
+   "replacement": "@텔바니 가문#의 마지스터님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "683dae74f027746d8246a482a123dfeb82784da974fcf454065a79bbfe136864"
   },
   {
    "record_type": "INFO",
@@ -99068,6 +99824,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "2633643793214628890",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "7014493c7e7855ded3c80b6fc368b5092c0908c07e24f3751a1910f34e217a0b",
+   "replacement": "아악!",
+   "expected_field_sha256": "5a849aff44e871dae201dcdb892f02985fd277a756af475db06adb17cb040b3d"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "2633836843242720953",
    "matches": 1,
    "field": "NAME",
@@ -99252,8 +100017,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "eec33ec877fba81203d7fdf3fcb0afcedf1862790d8a50a2cc54ed7674eb7744",
-   "replacement": "@흘라알루 가문#의 가문 사촌님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "a62ebb5d0f9c3881c8d03f0bed37a409974b18e946e166611237c7dd21c5c1b2"
+   "replacement": "@흘라알루 가문#의 가문의 사촌님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "b0549f583b0706f120575a9e1bb4f37925e8f63c7e7f12c3f889189b2601b582"
   },
   {
    "record_type": "INFO",
@@ -100481,6 +101246,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "2697325428301618820",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "11f266e49ce38c2c0d7d611a0e58e6a610753327bb51ee4692d86d1ccbf7941a",
+   "replacement": "무슨 일이냐, 촌놈아?",
+   "expected_field_sha256": "f97931bedc219703f0715087009f9e0b414c7f7f9f19f7d032fc519a311906b5"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "2697328327259714631",
    "matches": 1,
    "field": "NAME",
@@ -100521,8 +101295,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "9bdfa7a1ca7df6aa4e73967bc4941b70fbb4dbb512c4b56df636dee6456bbb20",
-   "replacement": "무슨 일이오, @임페리얼#?",
-   "expected_field_sha256": "38c8771ce8972557ca82c9b86fe6c8357145c544682588e77b676fa10e0d0d72"
+   "replacement": "무슨 일이지, @임페리얼#?",
+   "expected_field_sha256": "cd38625bea77c98f58975656a312246e11f76652bfd676dc07c38daea51615bb"
   },
   {
    "record_type": "INFO",
@@ -101183,6 +101957,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "2733827307666132740",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "a8ffad9151dce4a32aa6da8096faa65d6cc25a3cea4a942f9f896db19565eefa",
+   "replacement": "군단의 창병이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "72b5d6484f6e02d74fd220a0abd1e6666f7d6cf9348db8b829b0e33880c1fd6e"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "2734215869117771702",
    "matches": 1,
    "field": "NAME",
@@ -101574,8 +102357,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "83b422769200bb29aa49f3e1d73baf7c309a648490697e1f23b9960f9c5e06e2",
-   "replacement": "@오크#, 그대와는 아무 상관도 맺고 싶지 않소.",
-   "expected_field_sha256": "9825a1f5d9cd9260ebc3636791b89aaaafc2a45084a6786c8f9ba79fe7f9e5ea"
+   "replacement": "@오크#, 그대와는 아무 관계도 맺고 싶지 않소.",
+   "expected_field_sha256": "eeded4ede82be2dc5f50537e782a18ea705317b457c4d572fc06c8f258b260d4"
   },
   {
    "record_type": "INFO",
@@ -101882,6 +102665,15 @@
    "field_sha256": "9ceecfd149e216266dabe7e0e3d7699ee59a51d6ad4e06c7ae2f04c0c6838d9b",
    "replacement": "저는 그의 암살자 라네스와 나빌 @이에니스#에게 전갈을 전했습니다. 내용은 그의 형제인 공작 @베담 드렌#을 죽이려는 @음모#였지요. 그 전갈은 드렌의 별장 지하실, 잠겨 있고 함정까지 설치된 문 두 개 뒤의 책장 위 작은 상자에 있습니다. 오르바스 드렌에게 영향력을 행사할 일이 생긴다면 그 전갈이 아주 유용할 겁니다.",
    "expected_field_sha256": "300eadce4bfddcbe5f473b9f8f24b49436fc8a407976d1ddf11d7b640ea2939f"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "2765215771176312536",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "aadd52b4b957861d720bb84950bc8e9fa22c142d59d4215c584a36814b22ed29",
+   "replacement": "좀 비켜 주겠소?",
+   "expected_field_sha256": "abf65a14f47800fefd05502fd23a4394a7c7cec59cb69afca3718ef3742b84fd"
   },
   {
    "record_type": "INFO",
@@ -102260,6 +103052,15 @@
    "field_sha256": "a27992ad2bca24152bc82ec9124f627b638ee1c89e6b0c3cdccd1c44057a16b4",
    "replacement": "여기는 @바덴펠# 북쪽 해안의 쿨이다, 이방인. 뭘 원하지?",
    "expected_field_sha256": "7b14cfb583d3ec493977116116cbc01b7c00a8f646a7c60b444c87b11e90ceae"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "2782921882971817430",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "84170aecae712e36531107148f10b63a911e9a6040d284da5b331c43268f753c",
+   "replacement": "지금은 안 되오. 저리 가시오.",
+   "expected_field_sha256": "e3505a042456269624362978298335f4125f148f08a2329124de8488740acb4a"
   },
   {
    "record_type": "INFO",
@@ -102852,8 +103653,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "b83ae84d62e241f1f69c4bb3952edb783df062cd8ab6065b44e613b041e22097",
-   "replacement": "@카짓#, 그대와는 아무 상관도 맺고 싶지 않소.",
-   "expected_field_sha256": "e726a24b0a7a52001a0193781d96b198f69388eb7c498aae52eb63cf3cd17e2d"
+   "replacement": "@카짓#, 그대와는 아무 관계도 맺고 싶지 않소.",
+   "expected_field_sha256": "622b9f6aec07df00269778d6e7fcd2cdca1d18f8da369eecd49fb6bb51357b35"
   },
   {
    "record_type": "INFO",
@@ -104321,6 +105122,15 @@
    "field_sha256": "4813dc1a43593349e203608a1f7456d4d854c66df1ade56ada6ac16dce7281e3",
    "replacement": "안 돼! 너는 @거짓 화신#이자 거짓말의 악마다! 아주라에게 선택받은 @모로윈드#의 구원자라고 주장하면서 @트리뷰널#을 저주하고 거짓 신이라 부르며, 백성들이 진정한 수호자에게 등을 돌리게 하고 있다! 너는 몽상가이자 기만자이며, 악마 @다고스 우르#의 미친 하수인일 뿐이다. 반드시 없애야 한다!",
    "expected_field_sha256": "cda6b43bbcaf0f98cee1a09fd9b602e778cb6737144039dc3d282d1ae63caecd"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "2883732256209961529",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "93b912a3cb37bcc8dfc41081b93f4aaa24cb843ed8ffc70a3048deeaea097dd4",
+   "replacement": "그 병은 다른 곳으로 가져가.",
+   "expected_field_sha256": "a172df8af9cb0a9bc5830f7878c08f3553995e4ffba0c40e9cf26d12415a47ce"
   },
   {
    "record_type": "INFO",
@@ -106920,8 +107730,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "0f10442c3f902d82b336c0f77f919d42f6ba4739b0c6409c4f51d6ddb7780cca",
-   "replacement": "@텔바니 가문#의 법관이시군요. 무엇을 도와드릴까요?",
-   "expected_field_sha256": "af8a0831e0f188ff653c47fc526cabf807275aeb123bff4eb79ed52423e26040"
+   "replacement": "@텔바니 가문#의 법률가이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "caad76450b7215381f2fcae8cdd3cf1773dd649da664ed06eb1a77ceca7011c1"
   },
   {
    "record_type": "INFO",
@@ -107379,8 +108189,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "9db2a8553bb8fa52f257c72924fce6c54961bd16d35f2ed4b17e536f031e04ab",
-   "replacement": "@흘라알루 가문#의 법관님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "fbba0e8d5a724c00a94f5f2929fc67687efa5c812913802164be7618b74d1d21"
+   "replacement": "@흘라알루 가문#의 법률가님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "bf915e692b4872b035fc0120f7f3394e62f7da763c22cc95a27ceb5edbbea340"
   },
   {
    "record_type": "INFO",
@@ -107408,6 +108218,15 @@
    "field_sha256": "e984367d6a987c9996f53f5c0f65b00499cc1e665dddf21c76592c5c51a87f77",
    "replacement": "나.... 이해가 안 되는군. 우리 @부탁#을 들어주고도 이제 그 물건들을 갖겠다는 건가? 완수하지 않은 일에 돈을 줄 수는 없어.",
    "expected_field_sha256": "bd535103ba891ed2c661e685c6d5cafa35f0bdac9e5317bf41916eed502deb4b"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "3031825561909416215",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "ad2200a3e33fc80861e0b0900b65c40fd9b367a56babaec91b9c36168cd99004",
+   "replacement": "이 정도면 춥지, 안 그래?",
+   "expected_field_sha256": "7e171c2d3592893a6d11db73a71cd564d6a616e238cda96767bd102f61b8887b"
   },
   {
    "record_type": "INFO",
@@ -108779,6 +109598,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "3094025911844312072",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "ca7028c8c6f681d6d39e6849d788d95e8ca6aa21daeb083b56c2f0c74d5d5a62",
+   "replacement": "자루였다면 실컷 걷어차 줬을 놈이야.",
+   "expected_field_sha256": "cdc1f1d02a28984237c582455c37fc4ab6f7cb5fdda21229b41447d720ef8f6e"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "3094113329262320672",
    "matches": 1,
    "field": "NAME",
@@ -109206,8 +110034,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "43671a819c516a2887ec2ccbdad29d386a91c12443bbbe591826c870f3fa276a",
-   "replacement": "@텔바니 가문#의 주문장인님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "f7261d7c52b31ba8def39cad586aa41fb417f2ed41095a55c70cfca87866f5ea"
+   "replacement": "@텔바니 가문#의 주문공님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "282540d9eaebf9ea089366c53eaf43f4f9ce2af2dfbdb35ee664683054a6f7a8"
   },
   {
    "record_type": "INFO",
@@ -109377,8 +110205,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "d3c848513078c8b54f553097e3ae499d86ce694e4e54b12c3afd0bb68e59a695",
-   "replacement": "아, @외지인#이군. 뭔가 원했나?",
-   "expected_field_sha256": "5b1c5693ea7ee8a695fcdbfe6f0196400afd8bbce1ee870f0efb2db4b99a42c7"
+   "replacement": "아, @외지인#이군. 뭔가 필요한가?",
+   "expected_field_sha256": "5921b26114d916bef83d517765e6bf33590e5488079da234976b69ae82208649"
   },
   {
    "record_type": "INFO",
@@ -109388,6 +110216,15 @@
    "field_sha256": "513ee43db2fbc82abc5b175579489ecb675e38a2f9a4bce881673420bee7be64",
    "replacement": "평안한가, @브레튼#이여.",
    "expected_field_sha256": "ddc780ee37c6db73ab681d36e3a55a6db5386da2aa09fd5c2fb0427e304aae0a"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "3123322479977913489",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "37bbf69f637b93c7eeb3750f9b867b017156700d30be55a53222a9ddedde488e",
+   "replacement": "보아하니 넌 멍청이로군.",
+   "expected_field_sha256": "4f6383c6b9c1edce0eb49ea546a303d30d37376aa9953e27d5de4d1c60f9708b"
   },
   {
    "record_type": "INFO",
@@ -109406,6 +110243,15 @@
    "field_sha256": "d1e964043721b54932767812beac1902de05dad49bc2714a7f3c3b3bb33a82a6",
    "replacement": "@강화 주문#은 주문 효과가 지속되는 동안 @기본 능력치#를 일시적으로 높입니다. 이 종류에서 가장 흔한 @회복마법 주문#은 민첩함, 불굴, 활력, 생명력, 지혜, 만능 재주꾼, 매력, 노토르고의 발, 힘의 샘, @오크#의 힘, 철의 의지입니다.",
    "expected_field_sha256": "8d13bf36b96f5702bbbb1b0b778747864268e7db498690df870a62fcc15cfbf6"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "3124825118504912484",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "4307088a21147c83b5757a7c711b96b2e739a297f6fdb3e6fffb27e5cea97911",
+   "replacement": "이런, 병이 꽤 심하군.",
+   "expected_field_sha256": "d98d07d82c6833b814849f830d527c932f279e3723c69dcd6109f9d6c5703aa0"
   },
   {
    "record_type": "INFO",
@@ -109838,6 +110684,15 @@
    "field_sha256": "5a78d8ed59f00eeb9add371337b5efe21ed83e4344d0d35d89eb44421b8893bd",
    "replacement": "흥미롭군. 글쎄, 그자를 보내 줘도 될 것 같네. 나는 스푸리우스를 아는데, 최고의 병사는 아니었지만 최악도 아니었지. 고향에는 먹여 살릴 가족도 있고. 그래도 그는 군단의 물건을 훔쳤고, 그 죄는 사형에 해당하네. 유감이지만 @결정#은 자네 몫이야, 친구. 어떤 결정을 내리든 지지하겠네.",
    "expected_field_sha256": "5520226faed7fbd133daf910cf62ff3388339d05e63f2cb7a90b22634540c712"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "3143119194786714668",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "11f266e49ce38c2c0d7d611a0e58e6a610753327bb51ee4692d86d1ccbf7941a",
+   "replacement": "무슨 일이냐, 촌놈아?",
+   "expected_field_sha256": "f97931bedc219703f0715087009f9e0b414c7f7f9f19f7d032fc519a311906b5"
   },
   {
    "record_type": "INFO",
@@ -111362,6 +112217,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "3215315351124094705",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "778e3cd5f2c028a6fb3d66cf159ad85cca16a3914e9c625c0d5564c61f10259d",
+   "replacement": "으읍!",
+   "expected_field_sha256": "f690a510ba82dd7f7375b07e5b96fe4d74e60fa970967870968a6a09ae9f8eac"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "3215613152428731487",
    "matches": 1,
    "field": "NAME",
@@ -111575,6 +112439,15 @@
    "field_sha256": "27336d970e62c522a453a8a562256efcbef301de93cad20cdaa1d4b808889932",
    "replacement": "내 @수수수수께끼#에 답해라, 바보야. 그러고 나서 @나와 싸워라#!",
    "expected_field_sha256": "04838aba3b4d35636ad65d6dff127cace784085329112d09628d8c5175e056ac"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "3226012030751624658",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "11805d9ff0a3739714a90a8a6e5f8d88c863d7ce131258b914ff937733b02615",
+   "replacement": "레도란의 가문의 사촌님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "16b4949bb9d182b4897b4b55ce9801d8d74949277b68774993d61167e71a61b6"
   },
   {
    "record_type": "INFO",
@@ -112709,6 +113582,15 @@
    "field_sha256": "a20cfa597994d37594b5ee68425d1e57da708e7293de3fd6f630edeb48ceb628",
    "replacement": "마두라 세란은 안전하다고 들었네.",
    "expected_field_sha256": "cebfcca2b4d6ea5da57b551874f0b21c0a8de88becbbd682f6690e72a4c25c6e"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "3335212272059221724",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "48909e82e5e97c92c22dbb6acec983dd0d591cba728d4683a52e0337249c54c0",
+   "replacement": "편력기사님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "394c01f452e1c93ed32fc9830c214678687d9e21009c63b8c4e140c18f576179"
   },
   {
    "record_type": "INFO",
@@ -114035,15 +114917,6 @@
   },
   {
    "record_type": "INFO",
-   "record_id": "3976190221430311733",
-   "matches": 1,
-   "field": "NAME",
-   "field_sha256": "9e3c7bbf41fcb7fe811734c5ae04f138019623acdb32acb98bbcfd1004906d3d",
-   "replacement": "거래만 잘하면 우리 모두 @이익#을 보지.",
-   "expected_field_sha256": "2360b3f4fc79fee71a6559c95e2dcec82283cd8725daafdc253854bd295e0b16"
-  },
-  {
-   "record_type": "INFO",
    "record_id": "3978185501077313601",
    "matches": 1,
    "field": "NAME",
@@ -114719,6 +115592,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "4411139742345920021",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "ab68341340d6bd43091588074feb39fddbc8de69500f2f44b055a6e95dcd4c49",
+   "replacement": "길드는 우두머리를 알아봅니다.",
+   "expected_field_sha256": "89dfa9a535151d2b74c653a874240f28b6ff7949c5004689bc2dbfe53f19a354"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "4423162371770027453",
    "matches": 1,
    "field": "NAME",
@@ -114779,15 +115661,6 @@
    "field_sha256": "48fdd61c8d73bcb499189da8d777d2806cabd56f40eb46e771db394fe748d57e",
    "replacement": "@흘라알루 가문#은 다른 @종족#들과 평화롭고 조화롭게 살며 @제국#의 성장과 번영을 함께 누리기를 바랍니다.",
    "expected_field_sha256": "7b57ae86f70ba2e42722b8e9b16307a563b26883f0c8373a9b8005c707806eb5"
-  },
-  {
-   "record_type": "INFO",
-   "record_id": "4463205082762519137",
-   "matches": 1,
-   "field": "NAME",
-   "field_sha256": "578d717568d5a8f3cde167db0def7f5de2d36b52416bfab5db39ac1319efa830",
-   "replacement": "정말 @매력#적인 성격이군.",
-   "expected_field_sha256": "1518edc2aee5c85ef26bb440ff23de730e2f5897b53d6a843d209902278425d8"
   },
   {
    "record_type": "INFO",
@@ -115137,8 +116010,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "e3b8f922562e765a8726d02df617fbeabc469c62859e5fc26768902b78f00664",
-   "replacement": "@레도란 가문#의 수행원이시군요. 무엇을 도와드릴까요?",
-   "expected_field_sha256": "4413c80a9e5fdf28a41cb016c97d166db861bbc3e3672fb993deaf7725ab9593"
+   "replacement": "@레도란 가문#의 가신이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "c03a14d4fc0c37fa8f1c4c6a9de5ed3bc71ed588f29c5c0f1872384539de3b3d"
   },
   {
    "record_type": "INFO",
@@ -117221,6 +118094,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "5851159032600231346",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "58263e7b112f7784758474092210aaf89bf086a94ff19cf86ae81d0e2924eeda",
+   "replacement": "돈도 있으면서, 인색한 잡것....",
+   "expected_field_sha256": "3e20d0329c9d13eebae9d5dce6376e570ffbe602f9253c7c581eda5e31592a9b"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "5851227881731623173",
    "matches": 1,
    "field": "NAME",
@@ -118026,8 +118908,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "a75cb768fd8e12a4a593374a870ea3dc978dae4e8cfa650259fd5a880684523d",
-   "replacement": "@텔바니 가문#의 수행원이시군요. 무엇을 도와드릴까요?",
-   "expected_field_sha256": "4c81b4aee745c50afb07a4dfc6b8217dd71bbf37d6c9a6a05acb4cd2e3c70807"
+   "replacement": "@텔바니 가문#의 가신이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "072f2e0c10003649accb87a9523e9f5cad5f70aef64f8f0094d142ca608da8f8"
   },
   {
    "record_type": "INFO",
@@ -118215,8 +119097,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "787f7f70d8379aaac9bf273f4b6d44ce2cbb6d3d98e9b3f6e111acd8bb7992d2",
-   "replacement": "네 가지 @황폐병#은 @재 궤양#, @찬트락스# @황폐#병, @검은 심장# 황폐병, @재의 비탄# 황폐병이다. @황폐병에 걸린 생물#과 접촉하거나 @황폐 폭풍# 속을 돌아다니면 걸린다. @붉은 산#에 오르지 않는다면 황폐 폭풍을 두려워할 필요는 없다. 그곳에 가려면 황폐병에 대한 마법 저항이 필요하다.",
-   "expected_field_sha256": "95251e5b9388e7da458ae4742dba58231ba8448b67e1db27719bfa7beb09d3a4"
+   "replacement": "네 가지 @황폐병#은 @재 궤양#, @찬트락스# @황폐병#, @검은 심장# 황폐병, @재의 비탄# 황폐병이다. @황폐병에 걸린 생물#과 접촉하거나 @황폐 폭풍# 속을 돌아다니면 걸린다. @붉은 산#에 오르지 않는다면 황폐 폭풍을 두려워할 필요는 없다. 그곳에 가려면 황폐병에 대한 마법 저항이 필요하다.",
+   "expected_field_sha256": "edfcee3359da626defc9ced4747a2c144ede23142edd4c755694f247d61f47ea"
   },
   {
    "record_type": "INFO",
@@ -118976,6 +119858,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "6996112071539525271",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "a8ffad9151dce4a32aa6da8096faa65d6cc25a3cea4a942f9f896db19565eefa",
+   "replacement": "군단의 창병이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "72b5d6484f6e02d74fd220a0abd1e6666f7d6cf9348db8b829b0e33880c1fd6e"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "7000244622003629561",
    "matches": 1,
    "field": "NAME",
@@ -119345,6 +120236,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "7261192802258832368",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "20b4496d229ac6b22c9d9435f301de1846bafc60600af0260a1a067bc520ef88",
+   "replacement": "평안과 행운을 비오.",
+   "expected_field_sha256": "e1024bebcd7ca093c0458eea92c1e4351cb6ac3b16f578dd946dd394c8f8e6e4"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "7285264752955921177",
    "matches": 1,
    "field": "NAME",
@@ -119558,6 +120458,15 @@
    "field_sha256": "5cef73261405509303ee264b252be13a0144492252c4ac658d8c0b42c60229c3",
    "replacement": "@노예제 폐지론자#들은 @제국법#을 어기고 @노예들#의 @탈출#을 도우며 @노예제#에 맞섭니다.",
    "expected_field_sha256": "fc2c535288f5563f22d0c0b5ad87febfc9b73a60601a8bc5780cc1677d2e03d2"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "7426306652286916149",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "c770e3084cf086915a112c6b289a57effe11ab0fa4df77a357eea5cd43a131d7",
+   "replacement": "누구와도 어울리고 싶지 않다. 가 버려.",
+   "expected_field_sha256": "bb0bd1d57934ae6077659dcdeed60584e52198dcd329bb5793ae05dd6d182a71"
   },
   {
    "record_type": "INFO",
@@ -120152,6 +121061,15 @@
    "field_sha256": "4e6a1a436fac822e842c06ce7255e64f48e696c0188bf23ed831f07e745e9920",
    "replacement": "@실트 스트라이더#를 타고 @몰라그 마르#에서 @비벡#과 @아스카디안 제도#의 @수란# 마을로 모셔다 드릴 수 있습니다.",
    "expected_field_sha256": "708a6fb33ed964865052093b898396ec8651420f91d6b35e17502f4a3ad856fe"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "7832103221311512038",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "2d8af886640ecb5282d7feab701a96e6399d788cc643fe125d083de17d1ad744",
+   "replacement": "그만하면 됐다, 도둑!",
+   "expected_field_sha256": "4c91ee7f80b8632cb7aa967b2f84184b02420340a3a9409f2028809edc188aad"
   },
   {
    "record_type": "INFO",
@@ -121424,6 +122342,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "8739326233231418746",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "4307088a21147c83b5757a7c711b96b2e739a297f6fdb3e6fffb27e5cea97911",
+   "replacement": "이런, 병이 꽤 심하군.",
+   "expected_field_sha256": "d98d07d82c6833b814849f830d527c932f279e3723c69dcd6109f9d6c5703aa0"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "8740270002906713552",
    "matches": 1,
    "field": "NAME",
@@ -121667,6 +122594,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "8943108071245326454",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "89dc544fb3ab2e136e5436451d659b8c87cbf205f85b7ec6bee2493dae16d2dd",
+   "replacement": "아, 어서 오시오. 무엇을 도와드리겠소?",
+   "expected_field_sha256": "af3412acb5c8dd631c9c0be9e36b5f59d647929fc1c3e8f71e9b44bf238a4ade"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "8959207152222113989",
    "matches": 1,
    "field": "NAME",
@@ -121745,6 +122681,15 @@
    "field_sha256": "aeebc752b7c4b8612dd26b68cb944b205fd58738d459945b2e77a1bfd9e80dce",
    "replacement": "데이드로스 흐렐베수를 처치했다. 흐룬디에게 돌아가 보고해야 한다.",
    "expected_field_sha256": "dd576b3e298ab357666c87dbf0fd60d00296b2751f48fb37d048ed1ca7170fd0"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "8993130123272927893",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "a8f56c6d9e14f3fee3c0067f70cb5b81b19cafcf41b257d141388696817c4f4f",
+   "replacement": "길드의 흑마법사이시군요.",
+   "expected_field_sha256": "405197af969e0640bc0e0bd23612453f546d425d9f5fb776a139522db79c47a9"
   },
   {
    "record_type": "INFO",
@@ -122177,6 +123122,15 @@
    "field_sha256": "e391cd2be14183a5e7fd0e3bcd49d73af332646426f9bd3d8815eea526f4cfe5",
    "replacement": "마법 해제 @물약 제조법#을 가져오는 의뢰를 받았어.",
    "expected_field_sha256": "9798a0bebafe28166e7d0302fe075d77e9fb7c1bfdab294ab506fe2b8c331e2d"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "9287263371457716713",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "e8183bfa062e052b268998de18ee1e716313401cd07579e9d0381c64551a838b",
+   "replacement": "형편이 꽤 괜찮아 보이는군. 무엇을 도와드리겠소?",
+   "expected_field_sha256": "3ad8c3baadf08520234530fb044f077a9769d73ba8df4dc176688022ffdc84fa"
   },
   {
    "record_type": "INFO",
@@ -122616,8 +123570,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "9621f39e7844c9db3e6b1cf36ba0642d61ea9de1e98eb307e522e3287e718519",
-   "replacement": "서둘러, 서둘러! @솔스타임#행 마지막 배요! 다음 배가 오기 전까지는 말이지. 하하하.",
-   "expected_field_sha256": "94e2cd62350963572ba49348745262e25bb2b5f7a05609c0702f4acd93705f93"
+   "replacement": "서둘러, 서둘러! @솔스타임#행 마지막 배다! 다음 배가 오기 전까지는 말이지. 하하하.",
+   "expected_field_sha256": "ac93a432756fdad406332f32b8c4eaab8071d06104fde10c76ef3c2f77664b01"
   },
   {
    "record_type": "INFO",
@@ -122969,6 +123923,15 @@
    "field_sha256": "46207ae68bfaadefdd8584bafdfd760a5baa4305521d5c2af015e09704449bef",
    "replacement": "아, 죄송해요... 전혀 몰랐어요. 산다스는 군단에서 지낸 시절을 늘 정겹게 이야기했답니다. 저만큼이나 그가 몹시 그리우시겠군요. 그렇게 가까운 사이였다면 그를 기억할 만한 @특별한 물건#을 원하시나요? 매각 전에 하나쯤은 내드릴 수 있어요.",
    "expected_field_sha256": "24e42605c1deaeb11cc832a6fe65d6efb78cbfee92447f3dae62a947b89f9005"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "9837232462341613132",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "cee744ac15e65cd3be62a6acacfa189d235b8da9f48b872af3c02248f8367e3f",
+   "replacement": "군단의 챔피언이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "034f9d66e7d9b6c29270c8b7aced8b7a0b0c735222e9deebc58dde8623238f2a"
   },
   {
    "record_type": "INFO",
@@ -123584,6 +124547,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "10189123683035131655",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "93bc010a6d50d98da3cfd8b6637f76cb381b40943d0dec3148975819e04ca1bb",
+   "replacement": "숙련자님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "a773572619758e5413f11f552ffdbdc0907f720fd7d8864c630228d35709d782"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "10190134643227725723",
    "matches": 1,
    "field": "NAME",
@@ -124011,8 +124983,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "4e58c5fee3657d3f51a192159607421f04318353e607966d3ed9c70a9c110e35",
-   "replacement": "@황폐#병에 감염될 위험이 있소. 안으로 들어가시오.",
-   "expected_field_sha256": "baba6db759198af9f48e622fe4dcc0d6f73720a079ebb319c8de854703a25e6f"
+   "replacement": "@황폐병#에 감염될 위험이 있소. 안으로 들어가시오.",
+   "expected_field_sha256": "39dd897ca6cf4ae65de994a35e80ebfe4560756d6ba7e3b37e7c146aafe8c002"
   },
   {
    "record_type": "INFO",
@@ -124463,6 +125435,15 @@
    "field_sha256": "583fdc05ede278ea1e40d67cdffa4026636c28b84a7f933480edb4bba2fa70e9",
    "replacement": "저도 직접 조사하고 싶지만 더 많은 환자가 치료를 받으러 올 경우를 대비해 이곳에 남아야 합니다. 이제 이런 이유가 너무 익숙하게 들리겠지요? 저 대신 조사해 주시겠습니까? 저라면 이 아래의 하수도와 무덤부터 살펴보겠습니다. 쥐들이 그곳에서 와서 @신전# 지하를 통해 올라오는 듯하니까요. 쥐들이 무언가와 접촉하고 있는 게 분명합니다...",
    "expected_field_sha256": "decf7e0559f186b515a2518114c21d95307aaae5c37975b9d32349ca16dbf385"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "10694103881897915755",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "235c94d3faa15cfe0dc24cb69f3131e0e59521aca59e45c4efabb9510a9fca2e",
+   "replacement": "가까이 와서 이름을 밝히게, 선생.",
+   "expected_field_sha256": "658a13f16eadf399afbd34d0465822e33895e41e5e0d7f4ab44b77fb1499a1a1"
   },
   {
    "record_type": "INFO",
@@ -124974,8 +125955,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "dd1244bbcd7500d01e65e57b6de86a727bea8f1f41e16692196d9c7b44ff59e7",
-   "replacement": "@임페리얼#, 그대와는 아무 상관도 맺고 싶지 않소.",
-   "expected_field_sha256": "44c63677bb6b6247e98141e116cc3c8122ef5e03e9ab111e12c93652c6d513b1"
+   "replacement": "@임페리얼#, 그대와는 아무 관계도 맺고 싶지 않소.",
+   "expected_field_sha256": "92a441f40b56efcff84fe7a37c05682d9989925a3ef6cdc1bab5ca6b9ff9f7b4"
   },
   {
    "record_type": "INFO",
@@ -126698,6 +127679,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "12024197422094212445",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "d2b332094b52827d8c72fa3ce9b61caf7e50079502f797202208730e5c533e79",
+   "replacement": "잠깐, 잠깐, 잠깐! 이제 기억났다! '탈의 무희!' 바로 그거야! 그 여자는 탈의 무희로 일했어.",
+   "expected_field_sha256": "96a6bd846cc262230fc52c0ed8f7749d833c4c08d05ef22158fb2f9ca25625bf"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "12038103953100829767",
    "matches": 1,
    "field": "NAME",
@@ -127292,6 +128282,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "12280222401923226056",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "c424548aedf1c706c978b3b1e5880ae7fa52214d6dc3e683ba0de4224ed3d1d4",
+   "replacement": "시체도 그것보다는 나은 옷을 입었겠소.",
+   "expected_field_sha256": "4b5bfb4b7688e7ab6f10e4922655a1d60d8a47d2b1604b281c9a392ad7948d89"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "12294154212096227205",
    "matches": 1,
    "field": "NAME",
@@ -127530,8 +128529,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "43671a819c516a2887ec2ccbdad29d386a91c12443bbbe591826c870f3fa276a",
-   "replacement": "@텔바니 가문#의 주문장인님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "f7261d7c52b31ba8def39cad586aa41fb417f2ed41095a55c70cfca87866f5ea"
+   "replacement": "@텔바니 가문#의 주문공님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "282540d9eaebf9ea089366c53eaf43f4f9ce2af2dfbdb35ee664683054a6f7a8"
   },
   {
    "record_type": "INFO",
@@ -128556,8 +129555,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "c73c828cfd3b2f9187ce39ec87546ed47ec07ed9fa45927a1c207027f97e3b7a",
-   "replacement": "우리 모두에게 @행운#과 전리품을, 검은모자여.",
-   "expected_field_sha256": "ceeb810773d03fa93b3b415a6b711db33ec1edf3750461589a7ca7765a796732"
+   "replacement": "우리 모두에게 @행운#과 전리품을, 검은 모자여.",
+   "expected_field_sha256": "162716b0d3006ae187b314412e921de6fb0d13a1580203f5de193731012ebc55"
   },
   {
    "record_type": "INFO",
@@ -128660,6 +129659,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "13153134241125713271",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "70d46b7567a0d211da1c649e1e8680ce6043e918ea5f8161cfc7ffc8b831d9a0",
+   "replacement": "할 말 있으면 어서 하든가, 아니면 갈 길 가.",
+   "expected_field_sha256": "2abbd4f361a25d2a44bd710bc67a4eadc0b432b4c8ae0547fa37fb80ed77911e"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "13162238831432121284",
    "matches": 1,
    "field": "NAME",
@@ -128682,8 +129690,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "b9bc069dd7f1438b49646ce85e086ffcb4c09cb5cdf5ed68b7cb4c3ff7cfb375",
-   "replacement": "@모락 통#은 지식인을 알아봅니다.",
-   "expected_field_sha256": "4ff2130fb1d60186ced0c24dc653e67923438bac40381b267a9d1380d7d68539"
+   "replacement": "@모락 통#은 깨달은 자를 알아봅니다.",
+   "expected_field_sha256": "d53e32ff1275546c61b021eda417ac60f2ecb87a6ccafb5409a8f3e1688ae0ac"
   },
   {
    "record_type": "INFO",
@@ -128898,8 +129906,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "a75cb768fd8e12a4a593374a870ea3dc978dae4e8cfa650259fd5a880684523d",
-   "replacement": "@텔바니 가문#의 수행원이시군요. 무엇을 도와드릴까요?",
-   "expected_field_sha256": "4c81b4aee745c50afb07a4dfc6b8217dd71bbf37d6c9a6a05acb4cd2e3c70807"
+   "replacement": "@텔바니 가문#의 가신이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "072f2e0c10003649accb87a9523e9f5cad5f70aef64f8f0094d142ca608da8f8"
   },
   {
    "record_type": "INFO",
@@ -129033,8 +130041,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "a75cb768fd8e12a4a593374a870ea3dc978dae4e8cfa650259fd5a880684523d",
-   "replacement": "@텔바니 가문#의 수행원이시군요. 무엇을 도와드릴까요?",
-   "expected_field_sha256": "4c81b4aee745c50afb07a4dfc6b8217dd71bbf37d6c9a6a05acb4cd2e3c70807"
+   "replacement": "@텔바니 가문#의 가신이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "072f2e0c10003649accb87a9523e9f5cad5f70aef64f8f0094d142ca608da8f8"
   },
   {
    "record_type": "INFO",
@@ -129186,8 +130194,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "b751c28623b2af02cf753e5e59e92389f11b38d95f04586eb3f63a3c5c8ecf50",
-   "replacement": "@흘라알루 가문#의 가문 아버지님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "5d68f528b1d1e934c5a47f833847254e55219a62983d5126c5f96b1f1d08d5ad"
+   "replacement": "@흘라알루 가문#의 가문의 아버지님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "29f32ad780d6decfb3790e306a801194b45788785703765ab9fbd9939b03fdd0"
   },
   {
    "record_type": "INFO",
@@ -129548,6 +130556,15 @@
    "field_sha256": "cbb7215390eb0924249daa55f3edd3c0754284fae96a33f33ce8208e4753773f",
    "replacement": "@브레튼#이여, @모운홀드#를 어떻게 생각하십니까?",
    "expected_field_sha256": "f7b5ad1297fe2e87a10e23b5c5428427426ffa8e1e3a1f1227ffd67d89e5c67e"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "13534301071938925050",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "53ac47bc6e303e4bf81112d53f607baa6bd5ff27d407ceb526740d6ef3a53fb1",
+   "replacement": "읍!",
+   "expected_field_sha256": "e697500b9a3a070633f12e4550524cc62e5030ab16fcf76c4a228e9597549e00"
   },
   {
    "record_type": "INFO",
@@ -130613,6 +131630,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "14306244003007918055",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "56f9d08994d82127e897e31b876e1b8127f4e536dc4c8eef2fd3ef6b459c4b63",
+   "replacement": "가까이 와서 이름을 밝히게, 부인.",
+   "expected_field_sha256": "f5f1c17b75b783c923c8fd4a29c9d1ae4da7693cb686e6fcf093e82945a37b75"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "14309261473252130201",
    "matches": 1,
    "field": "NAME",
@@ -130709,6 +131735,15 @@
    "field_sha256": "3873c7f306b2fdc21b96474307b835540783a946f8ebb2c87670556c970e60cb",
    "replacement": "아직 문지기 @임무#를 끝내지 않았네요, %PCRace. 여기서도 술 취한 사람 하나가 보여요. 다시 나가서 저런 말썽꾼이 이곳에 남지 않게 해 주세요.",
    "expected_field_sha256": "6d2dde65cbe03aced72f6050d628a7aa69c8cbe7fc72c9165a136c67a2e917a3"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "14353112241881515505",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "68a88f55edd3453db46e5b35ca3936d8dcb8faacf6302de34161c5de3ce9bd4c",
+   "replacement": "이봐, 이야기 좀 하겠나? 이 동네 사람들만 보다가 그대를 보니 반갑군!",
+   "expected_field_sha256": "89d93fa267570c659f996fb72a11de2630063a47afb191c66317b542cb6d17d7"
   },
   {
    "record_type": "INFO",
@@ -134123,6 +135158,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "16340298701529728510",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "aa8a31b81ef169d1a4283a4ea0fdb44fe2b8f252dc97e000a86a0dea2674c744",
+   "replacement": "흠... 또 오셨군요. 우리 여신을 위해 더 봉사하고 싶으십니까?",
+   "expected_field_sha256": "a3a13338b0f44fdbac24308fe65bcb27ff8daff81b38b043be6a10030809edda"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "16341172421567514744",
    "matches": 1,
    "field": "NAME",
@@ -134417,6 +135461,15 @@
    "field_sha256": "3a8ddc3db766de4bd36949bc48d2c7fcd10fb01625fae924708af6208949155f",
    "replacement": "@고스트펜스#는 @붉은 산#을 둘러싼 마법 장벽입니다. 정착민들은 악마 @다고스 우르#와 그의 짐승 및 하수인들을 붉은 산에 가두려고 이 장벽을 만들었습니다.",
    "expected_field_sha256": "f3ee99aaef9879d0b8a4a5017f22a3b0db41152936f31013ae27339f45c7ad3f"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "16497180782125025269",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "f224a158da541b86f11ddab98f7bd10ddb6a1335f451274d502dc7f75bd55da0",
+   "replacement": "군단병이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "15111001aa9bb28a1b45c847a3cbc979deb61bffc3a4a43f09962bbaea7ee167"
   },
   {
    "record_type": "INFO",
@@ -135896,6 +136949,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "17316236841761713653",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "cedd7210e0bdf684c12b47f12f30a31ddd0bb21205f0c104fe593dd300cfba1e",
+   "replacement": "날씨 좋군, 안 그래?",
+   "expected_field_sha256": "9797c39d732d3e5211a3a84b6440404382761aeafcc213075ab994ae33b7c4b8"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "17319245691500610508",
    "matches": 1,
    "field": "NAME",
@@ -136728,8 +137790,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "89c78a00f13b405950b596632413c3692f5a32844a5eded72d8a6f320e6e5a60",
-   "replacement": "@흘라알루 가문#의 혈족님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "60e98fea70ba6cbb1d000913cbf1dad3ed4855e2000e4a963b166d53a6ca4b43"
+   "replacement": "@흘라알루 가문#의 일족원님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "0f316ac5bec519570dccd1a4347f4ff7f4261252120655f729705fc58eead1a2"
   },
   {
    "record_type": "INFO",
@@ -136820,6 +137882,15 @@
    "field_sha256": "9741f0b60100cfe4d7dedcbf8a5d087eca80f6c2651fc7140a1758f1d74d8201",
    "replacement": "@모로윈드#에는 @세 가지 주요 문화#가 있습니다. @토착 던머 문화#, 즉 가문 @던머# 문화나 다크 엘프 문화라고도 하는 문화와, @애쉬랜더 문화#, @제국 문화#입니다.",
    "expected_field_sha256": "e8a0ae5397d56559e95431a8fc4954593f8737171c457f1cba02be9616a2d087"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "17769284291208720619",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "7014493c7e7855ded3c80b6fc368b5092c0908c07e24f3751a1910f34e217a0b",
+   "replacement": "아아윽!",
+   "expected_field_sha256": "893ae1414bf9cceffd67c49605bf79222f06ca172d242e9ca8760a763b08c6c1"
   },
   {
    "record_type": "INFO",
@@ -137255,6 +138326,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "18040147851622728906",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "c55337851b65d7f68824cebdc8c88bbcc01e87aa33daaa49262c5224802343b7",
+   "replacement": "레도란의 가문의 아버지님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "aac5966f135a7073789aa252c17f36d572bb43cf67f6bfbb430cbd2a2b9c7db1"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "18042315381634817738",
    "matches": 1,
    "field": "NAME",
@@ -137441,6 +138521,15 @@
    "field_sha256": "64c179203808fe9926a05a15c87f9a4dcecdf6acb3e5436a68255a1acb63a936",
    "replacement": "무슨 일로 왔소, @알트머#?",
    "expected_field_sha256": "eadcbae4219f46b75ee9ba5e97462eb4876753f8d4a4c30e7871e58e478018c8"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "18163177382341831648",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "2a3112de4e44d8c8c4ab4877e038574791b33d8f792c33fe50bcf955daf08736",
+   "replacement": "다른 이들에게는 금지되어도 대사제님께는 아닙니다.",
+   "expected_field_sha256": "cdb14ec3c09eb40b574abe914185d83ebb92030ef5bc9d40c4ed1329fbe267d1"
   },
   {
    "record_type": "INFO",
@@ -138393,8 +139482,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "786aaacf857cc301b6a6713ff00bc7b6aa67ec41e09239fc4812b7f9099a1db9",
-   "replacement": "무슨 일이오, @보스머#?",
-   "expected_field_sha256": "53897b90f8c55b7532534e9aaa35f373cc8208405b2bfbe1d6a2d6d8a0fee39a"
+   "replacement": "무슨 일이지, @보스머#?",
+   "expected_field_sha256": "d2a52040291b278c08ed63d9d26eee21fa822094f5bddbf093f06c1d6b476d40"
   },
   {
    "record_type": "INFO",
@@ -139109,6 +140198,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "19181104981407518488",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "3e507f3555150b720a5af835b39343973628f11b236a21110d9a77801bb67b8c",
+   "replacement": "당신만을 위해 특별히 모시겠소. 값은 늘 그렇듯 싸게 받지.",
+   "expected_field_sha256": "ad8936339b46a4ff22007dba870728ac8dac4df7be796e6a688604bb6fd63076"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "19182271931778711031",
    "matches": 1,
    "field": "NAME",
@@ -139487,6 +140585,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "19410270613141622317",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "11f266e49ce38c2c0d7d611a0e58e6a610753327bb51ee4692d86d1ccbf7941a",
+   "replacement": "무슨 일이냐, 촌놈아?",
+   "expected_field_sha256": "f97931bedc219703f0715087009f9e0b414c7f7f9f19f7d032fc519a311906b5"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "19412122383160624641",
    "matches": 1,
    "field": "NAME",
@@ -139545,8 +140652,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "4a5b56eca4e18295b887ced2eb63178865f8334b369b5b1653f689f0cb866dac",
-   "replacement": "@레도란 가문#의 혈족님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "ee1c771b68916f63fd9f3adf2fbc45a399dab64267f6f6913499577589a23daa"
+   "replacement": "@레도란 가문#의 일족원님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "ede9731531af7714d81c13abec6f1a91f167a2f1bc81805ec59924b8425bfb51"
   },
   {
    "record_type": "INFO",
@@ -139811,6 +140918,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "19662154761063519037",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "53ac47bc6e303e4bf81112d53f607baa6bd5ff27d407ceb526740d6ef3a53fb1",
+   "replacement": "읍!",
+   "expected_field_sha256": "e697500b9a3a070633f12e4550524cc62e5030ab16fcf76c4a228e9597549e00"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "19662212742792024698",
    "matches": 1,
    "field": "NAME",
@@ -139982,6 +141098,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "19756124641253130884",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "14f98439d537114e241b357ae2e7bd818244e3d84c1c7a953f4ff9356e6a9eae",
+   "replacement": "윅위트를 부드러워질 때까지 불리고, 마시윌로를 넣고...",
+   "expected_field_sha256": "64c6675c05f72fa65dab45f65be21199be34946b5dcef7f363fb0b707dd53d3d"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "19771277851185531307",
    "matches": 1,
    "field": "NAME",
@@ -140022,8 +141147,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "f630cac6c0255a9a89162679561bd0f7c025187d7550a32d65987431468670ab",
-   "replacement": "@텔바니 가문#의 대마도사님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "d2cab69df621cc330075314f5a49990805c9284f32da8da8a47e753aebcd4730"
+   "replacement": "@텔바니 가문#의 대마법사님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "1060517f151b0a61ca7e71d555d9938c3a908949eeee457a25ba97bf9e42254a"
   },
   {
    "record_type": "INFO",
@@ -140175,8 +141300,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "2458e44dfd2a9247b70aead299fe1daf3bc7a9ff242dde04d4a10bd987121a45",
-   "replacement": "@질문#에 오래 참아 주는 성격이 아니야, @외지인#.",
-   "expected_field_sha256": "49055a584ca9e17575d0280e7fb8dfa6dfa561a5bd4340283c9ca0e0682154c7"
+   "replacement": "난 @질문# 받아 줄 인내심이 별로 없어, @외지인#.",
+   "expected_field_sha256": "2ff2b54b59b821f791deb449ab3006df6a0b6addf6153c8d615f58943006485c"
   },
   {
    "record_type": "INFO",
@@ -140517,8 +141642,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "de9b69cede1478ce519abafecf5b76d106385ca17c0575f137b9901301c696ba",
-   "replacement": "@보스머#, 그대와는 아무 상관도 맺고 싶지 않소.",
-   "expected_field_sha256": "584afb5a34599d1c447ae0a6e86bfb96fd6a20d3c9b4182f08be0d54dd607c82"
+   "replacement": "@보스머#, 그대와는 아무 관계도 맺고 싶지 않소.",
+   "expected_field_sha256": "e247ed165b411a2c50940d597e83f9c56b9eba46bdaa028c6298a624f553b84d"
   },
   {
    "record_type": "INFO",
@@ -140600,6 +141725,15 @@
    "field_sha256": "d0dbb634dbfef25d21e501c71550df264d25e3194573a387a9fb0ee04967d929",
    "replacement": "그들에게 법이 있긴 한가? 알아보기 어렵군. 하지만 @스칼#에는 엄격한 법이 있어. @필요한 것#은 제공받을 테니 남의 것을 훔치지 말 것. 형제를 공격하지 말되 필요하다면 자신을 방어할 것. 스칼이 이런 법을 어기면 엄한 벌을 받네. 스칼 태생이 아닌 자의 처벌은 언제나 죽음이지.",
    "expected_field_sha256": "1a1ee56ca1666947d624426c3c161d66f33ed930823859ebdd9661930caa5c0a"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "20124105182675330040",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "37bbf69f637b93c7eeb3750f9b867b017156700d30be55a53222a9ddedde488e",
+   "replacement": "보아하니 넌 멍청이로군.",
+   "expected_field_sha256": "4f6383c6b9c1edce0eb49ea546a303d30d37376aa9953e27d5de4d1c60f9708b"
   },
   {
    "record_type": "INFO",
@@ -141485,6 +142619,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "20657158062152232275",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "3bca013e54ba334deaf4891f8a1f8af347dfe23ad79f80837e366f54eb5f4867",
+   "replacement": "너한테 쓸 시간 없어, @카짓#.",
+   "expected_field_sha256": "0b3cba80daa202987312a6890b4e10351f2939390479ff009634f6bb07d0681a"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "20670202871169830290",
    "matches": 1,
    "field": "NAME",
@@ -141719,12 +142862,21 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "20803233423172627442",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "ad2200a3e33fc80861e0b0900b65c40fd9b367a56babaec91b9c36168cd99004",
+   "replacement": "이 정도면 춥지, 안 그래?",
+   "expected_field_sha256": "7e171c2d3592893a6d11db73a71cd564d6a616e238cda96767bd102f61b8887b"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "20807118542539915147",
    "matches": 1,
    "field": "NAME",
    "field_sha256": "b0c635dfd0a2b54232f6998f5edae1720191e0211ccd985b7f76acccf9042d13",
-   "replacement": "@던머#, 그대와는 아무 상관도 맺고 싶지 않소.",
-   "expected_field_sha256": "90d2cbf36cb4195deac115b8dbda964f4fe781e0a9f4d44dcb5a240b9f1f2c14"
+   "replacement": "@던머#, 그대와는 아무 관계도 맺고 싶지 않소.",
+   "expected_field_sha256": "c0b18063433d35b14c29440f68f3122243099364168909e6efafee3e5030d984"
   },
   {
    "record_type": "INFO",
@@ -142461,8 +143613,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "8ba2a4376b43ec899c90cf0fee314318bb8311ed462413312f90403e69f04f38",
-   "replacement": "@흘라알루 가문#의 가문 형제님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "c46b83b354ef7ea41636fb9609fc533a28d048d441e98d2a7e50f2133a20e641"
+   "replacement": "@흘라알루 가문#의 가문의 형제님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "1942ab9a5af0d255ebb963fa742e412893511258beb4b81029d54b852ef8d8b9"
   },
   {
    "record_type": "INFO",
@@ -142673,6 +143825,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "21433278452848329161",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "a8ffad9151dce4a32aa6da8096faa65d6cc25a3cea4a942f9f896db19565eefa",
+   "replacement": "군단의 창병이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "72b5d6484f6e02d74fd220a0abd1e6666f7d6cf9348db8b829b0e33880c1fd6e"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "21434102942741216664",
    "matches": 1,
    "field": "NAME",
@@ -142758,8 +143919,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "3880ffafcc1faee1b272bf32cce14c4cd0f8b1fa2ae7b2e8cdcce647be5b5770",
-   "replacement": "@황폐#병은 피하는 게 상책이야. 병을 가져오니까.",
-   "expected_field_sha256": "da925ff6970eefd4fd25fce67863adf401fd199b640e405a4a95c0cd2a5f66dd"
+   "replacement": "@황폐병#은 피하는 게 상책이야. 병을 가져오니까.",
+   "expected_field_sha256": "092e1133baf589f2c5316b51a81f6178428ec4229127636c5d1caf5af1ebc329"
   },
   {
    "record_type": "INFO",
@@ -142961,6 +144122,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "21551189651219330202",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "96f0a2af12f830cc34e8daff7c158a1368c0f046eb6c33e037bf3d0e20d059b6",
+   "replacement": "이야기 좀 하겠나? 이 동네 사람들만 보다가 그대를 보니 반갑군!",
+   "expected_field_sha256": "32f75a500b66145fd89f68df9005aab43cf8e28179f9c67db203ac7964e3bcd4"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "21553316292731128460",
    "matches": 1,
    "field": "NAME",
@@ -143021,6 +144191,15 @@
    "field_sha256": "98e62620cdcc542af0005bea05026a939f3def390c06114d2547e2f18b056f3d",
    "replacement": "아직 @결정#하지 않았다니 무슨 뜻인가? 결정도 하지 않았으면서 왜 나와 이 이야기를 하는 건가?",
    "expected_field_sha256": "1e17926a2cb3e56bcf157f99a1ce0ab2a9e6b809699b8a55cd39f5b7f8510abe"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "21598135611772914330",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "81340db0549cd0da0ae2abeee41714b42b1252fdbe51d1aa596625762c1110e2",
+   "replacement": "큰 영광을 베풀어 주시는군요, 수장님.",
+   "expected_field_sha256": "870b09a43864ba63f59600fe9ed7e2efed164736978c209a426b4c9718d930e7"
   },
   {
    "record_type": "INFO",
@@ -143766,8 +144945,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "fab236ca5edcda74094bf61b8444d48286b8a25630d665395d71d0c8ba7a93cf",
-   "replacement": "@레도란 가문#의 법관이시군요. 무엇을 도와드릴까요?",
-   "expected_field_sha256": "f78d53c6db0bbe6be5a87b70ca906a081448070d2d8cc264971a094a83a2c823"
+   "replacement": "@레도란 가문#의 법률가이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "7425c58e858e5895a252badfea3b24a3db867e7622a343bfef78b860125d21f2"
   },
   {
    "record_type": "INFO",
@@ -143910,8 +145089,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "4a5b56eca4e18295b887ced2eb63178865f8334b369b5b1653f689f0cb866dac",
-   "replacement": "@레도란 가문#의 혈족님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "ee1c771b68916f63fd9f3adf2fbc45a399dab64267f6f6913499577589a23daa"
+   "replacement": "@레도란 가문#의 일족원님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "ede9731531af7714d81c13abec6f1a91f167a2f1bc81805ec59924b8425bfb51"
   },
   {
    "record_type": "INFO",
@@ -144837,8 +146016,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "008633bbabddd6ea2e97a88bcfc34b191885bdb3f5be3e335ff0bc92102c4f18",
-   "replacement": "@전사 길드#의 용사님, 만나 뵙게 되어 영광입니다.",
-   "expected_field_sha256": "c951a55ae2bf1fa3863a0d070c5ca5b8307441edc82dfc90bb34d2b92ddd0821"
+   "replacement": "@전사 길드#의 챔피언님, 만나 뵙게 되어 영광입니다.",
+   "expected_field_sha256": "cf58f7b0b4da33a28fe6c6817fadfa58129ce579b209d13168167a0f17fbdd16"
   },
   {
    "record_type": "INFO",
@@ -146471,6 +147650,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "23669238792324927139",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "4589cca5fa8f8caa0a855d1882a9f23ebbe1d9c0bc6b05f5c1f4c65be204d84e",
+   "replacement": "견습생님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "b29f657c8cd18bebd5f176acf5043256ec47a838663fd549bb1a8fbc1f508e1a"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "23682213221278725710",
    "matches": 1,
    "field": "NAME",
@@ -146547,8 +147735,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "c228ac86ea729794b1019ceb23f120183de060341d001d3bf129707f68908dab",
-   "replacement": "@흘라알루 가문#의 수행원이시군요. 무엇을 도와드릴까요?",
-   "expected_field_sha256": "66f9db3796a99213004bbd5303699a7449f51586bbec478722f0b2d35f44cc14"
+   "replacement": "@흘라알루 가문#의 가신이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "485a95d4c36007a4f09fa8fc3d1b2ba7f649e4a2fe15b428eb649f0266e6757e"
   },
   {
    "record_type": "INFO",
@@ -146957,6 +148145,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "24002198032001411695",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "a76ea3b4b038347fdc770a516da28f74352cee8b926913851129c5900b2ee04b",
+   "replacement": "제가 할 수 있는 일이 있다면 기꺼이 돕겠습니다.",
+   "expected_field_sha256": "f764a6ccd1ac2b8fbeab251e3584385ab9860db24fc9a3cbb549ebd18c1f9787"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "24012156903174214081",
    "matches": 1,
    "field": "NAME",
@@ -147069,8 +148266,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "43671a819c516a2887ec2ccbdad29d386a91c12443bbbe591826c870f3fa276a",
-   "replacement": "@텔바니 가문#의 주문장인님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "f7261d7c52b31ba8def39cad586aa41fb417f2ed41095a55c70cfca87866f5ea"
+   "replacement": "@텔바니 가문#의 주문공님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "282540d9eaebf9ea089366c53eaf43f4f9ce2af2dfbdb35ee664683054a6f7a8"
   },
   {
    "record_type": "INFO",
@@ -147096,8 +148293,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "0f10442c3f902d82b336c0f77f919d42f6ba4739b0c6409c4f51d6ddb7780cca",
-   "replacement": "@텔바니 가문#의 법관이시군요. 무엇을 도와드릴까요?",
-   "expected_field_sha256": "af8a0831e0f188ff653c47fc526cabf807275aeb123bff4eb79ed52423e26040"
+   "replacement": "@텔바니 가문#의 법률가이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "caad76450b7215381f2fcae8cdd3cf1773dd649da664ed06eb1a77ceca7011c1"
   },
   {
    "record_type": "INFO",
@@ -147776,6 +148973,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "24524271201166732754",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "3e507f3555150b720a5af835b39343973628f11b236a21110d9a77801bb67b8c",
+   "replacement": "당신만을 위해 특별히 모시겠소. 값은 늘 그렇듯 싸게 받지.",
+   "expected_field_sha256": "ad8936339b46a4ff22007dba870728ac8dac4df7be796e6a688604bb6fd63076"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "24525250961434625896",
    "matches": 1,
    "field": "NAME",
@@ -147926,6 +149132,15 @@
    "field_sha256": "68e51fdab3cb8215077937aff0e9664c604f3e761360caa9eac307dbe1b68ee1",
    "replacement": "대체 무슨 일이 그리 중요해서 제 연구를 방해합니까? @마법사 길드#의 @임무#가 꼭 필요하다면, 하나쯤 생각해 낼 수는 있겠군요.",
    "expected_field_sha256": "d03661d68a9e6556de663d5d0f3d7cfe4a16d3857e4ba6919febd6e0ef6cb01c"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "24660224501188214673",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "0146b0d5e4fdc68ad2fad8f56e8a72bace22d03aaf1380cc57703cd61104561a",
+   "replacement": "쭈글쭈글한 늙은 마녀 같으니...",
+   "expected_field_sha256": "6416a92bc37c8833c4508420ba618b2cb532d6642675254292518eac4e6dd9c3"
   },
   {
    "record_type": "INFO",
@@ -148559,6 +149774,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "24963298772047518156",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "e80f6da9b7f551dca2457804296927e96b32ba0ad04d168f795e7889b5621ac9",
+   "replacement": "자, 어서 말해 봐.",
+   "expected_field_sha256": "0d4155dc4fd9d56b0fb87ba605957cc9f3e16e16fd27169a6dfa8b3dde978d0a"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "24980120793029623370",
    "matches": 1,
    "field": "NAME",
@@ -148626,8 +149850,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "4597eb66ed5d331f807da9bdf5c558e3c29365e6a90b8138a2d946abe8ca3ffc",
-   "replacement": "@황폐#병에 걸렸군. 최근에 큰 섬에서 건너왔나 보군, %PCRace. 어서 치료해. 이 근처에 그런 병은 필요 없어.",
-   "expected_field_sha256": "761c363a7e49d664101e5dd26426831efd0324391a025c0447e1c579d1fea2e7"
+   "replacement": "@황폐병#에 걸렸군. 최근에 큰 섬에서 건너왔나 보군, %PCRace. 어서 치료해. 이 근처에 그런 병은 필요 없어.",
+   "expected_field_sha256": "c504007e3b640bc23ab1217f1050b04a85fae8d1a2aeaf9191d3a9ccad3020d5"
   },
   {
    "record_type": "INFO",
@@ -151088,6 +152312,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "26559104522410122767",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "a76ea3b4b038347fdc770a516da28f74352cee8b926913851129c5900b2ee04b",
+   "replacement": "제가 할 수 있는 일이 있다면 기꺼이 돕겠습니다.",
+   "expected_field_sha256": "f764a6ccd1ac2b8fbeab251e3584385ab9860db24fc9a3cbb549ebd18c1f9787"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "26560251211023025681",
    "matches": 1,
    "field": "NAME",
@@ -151479,8 +152712,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "2b8b055b54276da8b9f646b630c0e93740507a6368af90731c14563ee33aaf47",
-   "replacement": "@전사 길드#의 방어자님, 힘과 @이익#이 함께하기를.",
-   "expected_field_sha256": "3cd5c975d22a1558062184ba25ca0b3096ea729444164d6eeaf2157e62e50851"
+   "replacement": "@전사 길드#의 방어자님, 힘과 이익이 함께하기를.",
+   "expected_field_sha256": "a1d5597828e173787f1c160d6722e0fff7712ef17a1990d5e126ac6c14eb891a"
   },
   {
    "record_type": "INFO",
@@ -151526,6 +152759,15 @@
    "field_sha256": "787f5b47ba9fb095b417903416244a8c4d7c5df896b1b81145020798664c9cd4",
    "replacement": "%Name은 당신이 %faction 소속이 아니라면 도울 수 없습니다.",
    "expected_field_sha256": "533996d4c8b46e1558364829f3397ee1ed6b55b60bafc5157f59b9d0ce159f9a"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "26832144171227027804",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "c424548aedf1c706c978b3b1e5880ae7fa52214d6dc3e683ba0de4224ed3d1d4",
+   "replacement": "시체도 그것보다는 나은 옷을 입었겠소.",
+   "expected_field_sha256": "4b5bfb4b7688e7ab6f10e4922655a1d60d8a47d2b1604b281c9a392ad7948d89"
   },
   {
    "record_type": "INFO",
@@ -152105,6 +153347,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "27100297661450515589",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "465af3792c03e6419a1e8294539a859be03044b1aa7f68567a88e11fdc14f935",
+   "replacement": "그 쥐는 이제 독 안에 들었어.",
+   "expected_field_sha256": "ceac8314deb2bca225010634133bd79aca528365284a26c0133d403c51ebacb5"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "27101143141889325454",
    "matches": 1,
    "field": "NAME",
@@ -152330,6 +153581,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "27234130792064525929",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "c55337851b65d7f68824cebdc8c88bbcc01e87aa33daaa49262c5224802343b7",
+   "replacement": "레도란의 가문의 아버지님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "aac5966f135a7073789aa252c17f36d572bb43cf67f6bfbb430cbd2a2b9c7db1"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "27235134232183216738",
    "matches": 1,
    "field": "NAME",
@@ -152345,6 +153605,15 @@
    "field_sha256": "5fdc679d00fbf0888ad0b10200da5ea9b0e11136d113e527f0d5e4cc81b3d3af",
    "replacement": "그 @아르고니안#을 처리하셨습니까?",
    "expected_field_sha256": "75f1ca1b00ee0bddcd1d8a4cbf7067df6d035de33b75698adabbde9d8e439eb3"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "27235242371964131709",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "4843c5d44d6ed7dae1b88b4b4cb0c00692ec403c165d610ab556d6b8432b521e",
+   "replacement": "진정 영광이오. 무엇을 도와드리겠소?",
+   "expected_field_sha256": "e3724cb282e2030dfd2a03f171fe1352cd5dda71e7eb363d70c4788ccf929ae6"
   },
   {
    "record_type": "INFO",
@@ -152615,6 +153884,15 @@
    "field_sha256": "4d87fe29b6e6560034b70bdd002797c1c59df40e60097a8c3678c176e2bb2898",
    "replacement": "아, 미안합니다. @신전#의 네릴레가 물약을 들려 사람을 보내겠다고 했거든요. 당신이라고 지레짐작했나 봅니다. 찾아오는 사람이 별로 없어서요.",
    "expected_field_sha256": "ed86af5b88081ca4c51edf4a3777b3ae6afa87ec184574df3eaaa5be2fdf6fe5"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "27429115611453132542",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "49f90b85fc98e1b809ec054da70fb3e654822b06956c3cce495e6d5e48fbd55b",
+   "replacement": "하급 기사님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "a3fdfe5f0d977b6758ccd371454c51c27373479a3ad73b9dc4be71642b7a0dda"
   },
   {
    "record_type": "INFO",
@@ -153225,8 +154503,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "f630cac6c0255a9a89162679561bd0f7c025187d7550a32d65987431468670ab",
-   "replacement": "@텔바니 가문#의 대마도사님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "d2cab69df621cc330075314f5a49990805c9284f32da8da8a47e753aebcd4730"
+   "replacement": "@텔바니 가문#의 대마법사님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "1060517f151b0a61ca7e71d555d9938c3a908949eeee457a25ba97bf9e42254a"
   },
   {
    "record_type": "INFO",
@@ -153626,6 +154904,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "27987103772931729052",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "3f1b6d832b6c3c41936d972aaddd3d57efd02e68b8057294d128f9771430429d",
+   "replacement": "군단의 요원이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "0844905f72d22c88030cc98feac8f8c4345c01c0883edde2bb1adf8294454eb1"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "27987278011434510303",
    "matches": 1,
    "field": "NAME",
@@ -153774,8 +155061,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "c2b4a13c7b18c310de788ae3cf0491802f8a993fd27116e34c4e252d1e66f12b",
-   "replacement": "위안은 베풀고 @정의#는 거두는 법입니다, 사목관님.",
-   "expected_field_sha256": "8a963cca9cf527dac1ffa54a315262ca3948b8006c8c1f1e5abf460d7c245150"
+   "replacement": "위안은 베풀고 @정의#는 거두는 법입니다, 사제님.",
+   "expected_field_sha256": "b627f39691378a984eeafc7e90945b0f06dd21d40716f58c7b7bb5e5ceca448d"
   },
   {
    "record_type": "INFO",
@@ -155156,6 +156443,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "28887278212706032744",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "1f9f00bffe3171e4302a333299d03947b009b72a857511215679317d0844fd34",
+   "replacement": "레도란의 가문의 형제님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "2811ea6ea9301f3e925d159aabc8342f39e9836f5a2954b75c1a226d51b07302"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "28891211742914124383",
    "matches": 1,
    "field": "NAME",
@@ -155430,8 +156726,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "eec33ec877fba81203d7fdf3fcb0afcedf1862790d8a50a2cc54ed7674eb7744",
-   "replacement": "@흘라알루 가문#의 가문 사촌님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "a62ebb5d0f9c3881c8d03f0bed37a409974b18e946e166611237c7dd21c5c1b2"
+   "replacement": "@흘라알루 가문#의 가문의 사촌님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "b0549f583b0706f120575a9e1bb4f37925e8f63c7e7f12c3f889189b2601b582"
   },
   {
    "record_type": "INFO",
@@ -156272,6 +157568,15 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "29689312641009010913",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "11805d9ff0a3739714a90a8a6e5f8d88c863d7ce131258b914ff937733b02615",
+   "replacement": "레도란의 가문의 사촌님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "16b4949bb9d182b4897b4b55ce9801d8d74949277b68774993d61167e71a61b6"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "29691247171687613591",
    "matches": 1,
    "field": "NAME",
@@ -157059,8 +158364,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "c2b4a13c7b18c310de788ae3cf0491802f8a993fd27116e34c4e252d1e66f12b",
-   "replacement": "위안은 베풀고 @정의#는 거두는 법입니다, 사목관님.",
-   "expected_field_sha256": "8a963cca9cf527dac1ffa54a315262ca3948b8006c8c1f1e5abf460d7c245150"
+   "replacement": "위안은 베풀고 @정의#는 거두는 법입니다, 사제님.",
+   "expected_field_sha256": "b627f39691378a984eeafc7e90945b0f06dd21d40716f58c7b7bb5e5ceca448d"
   },
   {
    "record_type": "INFO",
@@ -157343,12 +158648,21 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "30319157432757325887",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "0f1a38ed8b00c567fd0f9171f7f3e503e96ee95fa6ae5267ac716db1b4aa211b",
+   "replacement": "안녕하십니까. 반갑습니다.",
+   "expected_field_sha256": "ab533fae1735ace7296e926c0a55267f8d593be5ebdfea3f7a86f3d0b884dac5"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "30320175712653028141",
    "matches": 1,
    "field": "NAME",
    "field_sha256": "192002e646b1911813487a1bbfc374a48c50f6fee9d708d2f08ef5c67250999f",
-   "replacement": "@텔바니 가문#의 마도사님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "3ebf2754f4b0c72a3c3862da5ba718983e577d6a7f718ff8dab200247adb3cc8"
+   "replacement": "@텔바니 가문#의 마지스터님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "683dae74f027746d8246a482a123dfeb82784da974fcf454065a79bbfe136864"
   },
   {
    "record_type": "INFO",
@@ -158675,12 +159989,30 @@
   },
   {
    "record_type": "INFO",
+   "record_id": "31180275861223512367",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "db871a5764214de97cd31ecc5531713b3a092a5a4e36ab84451e128dd77d3753",
+   "replacement": "군단의 신병이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "2e9111f4b3824d572e1b18c945edc78fbf7f7b70251aace8323d2f8882acff92"
+  },
+  {
+   "record_type": "INFO",
    "record_id": "31196115712516019343",
    "matches": 1,
    "field": "NAME",
    "field_sha256": "83ecb9a0af33e18055cb79dfba733f294d214fad038dfc60188e1a7dc2ecf31a",
    "replacement": "그런 자들은 여기서 환영받지 못한다. @벌꿀주#를 좋아하는 건 사실이지만, @광전사들#은 @시르스크#의 @규칙#도 족장의 말도 존중하지 않는다. 반쯤 벗은 채 추위에 미쳐 날뛰며 길을 가로막는 자는 누구든 죽인다. 목숨이 아깝다면 가까이하지 마라.",
    "expected_field_sha256": "b6a2ed947c2367be74badadd9e66ae9c1960c8c69036c25b08ef103785cdba44"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "31198240752900117401",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "a8045b75ec38dfe720d163174c1fe32083ef87704df455f74596ab371f2dc7bb",
+   "replacement": "말이야 쉽지.",
+   "expected_field_sha256": "64ae28c212d51eb90cc694d61bade482a2dc08012cd59cb1647886c6aa364916"
   },
   {
    "record_type": "INFO",
@@ -158724,8 +160056,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "b751c28623b2af02cf753e5e59e92389f11b38d95f04586eb3f63a3c5c8ecf50",
-   "replacement": "@흘라알루 가문#의 가문 아버지님, 무엇을 도와드릴까요?",
-   "expected_field_sha256": "5d68f528b1d1e934c5a47f833847254e55219a62983d5126c5f96b1f1d08d5ad"
+   "replacement": "@흘라알루 가문#의 가문의 아버지님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "29f32ad780d6decfb3790e306a801194b45788785703765ab9fbd9939b03fdd0"
   },
   {
    "record_type": "INFO",
@@ -158796,8 +160128,8 @@
    "matches": 1,
    "field": "NAME",
    "field_sha256": "0f10442c3f902d82b336c0f77f919d42f6ba4739b0c6409c4f51d6ddb7780cca",
-   "replacement": "@텔바니 가문#의 법관이시군요. 무엇을 도와드릴까요?",
-   "expected_field_sha256": "af8a0831e0f188ff653c47fc526cabf807275aeb123bff4eb79ed52423e26040"
+   "replacement": "@텔바니 가문#의 법률가이시군요. 무엇을 도와드릴까요?",
+   "expected_field_sha256": "caad76450b7215381f2fcae8cdd3cf1773dd649da664ed06eb1a77ceca7011c1"
   },
   {
    "record_type": "INFO",
@@ -159284,6 +160616,15 @@
    "field_sha256": "c9229f4c06350dc10dbd47ad09202e3ac8266214c25c4085889c1adea3b06af9",
    "replacement": "아, 이거. 사실 이건 친구에게 줄 물건이었는데... 됐어. 돌려줘서 고마워. 누구 물건인지 네가 신경 쓸 리 없다고 트시야는 생각해. 사실, 이걸 가져가. 에르닐이 이 물건들을 트시야에게 가져오면 주려고 했던 거야.",
    "expected_field_sha256": "e21e5cefe520660ad57b24b6ff699326047d181b669f5508e58e141cfd3ca0dd"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "31462266102592411128",
+   "matches": 1,
+   "field": "NAME",
+   "field_sha256": "1f9f00bffe3171e4302a333299d03947b009b72a857511215679317d0844fd34",
+   "replacement": "레도란의 가문의 형제님, 무엇을 도와드릴까요?",
+   "expected_field_sha256": "2811ea6ea9301f3e925d159aabc8342f39e9836f5a2954b75c1a226d51b07302"
   },
   {
    "record_type": "INFO",
@@ -165060,5 +166401,5 @@
    ]
   }
  },
- "expected_esp_sha256": "5af16aabfe808005f31f0cb0929ea8a4bac539cdcb1f33a86fcfba134fd9f2eb"
+ "expected_esp_sha256": "e20bd53b7baca2247aa4ce922a24ea153252075ecdcc1487288e91d942c07e6b"
 }

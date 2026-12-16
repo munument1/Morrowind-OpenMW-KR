@@ -1,116 +1,110 @@
-name: Publish Windows KR13.2.3 item fix to Nexus
-
+name: Publish verified KR13.2.8 and PFP kr1.5 to existing Nexus groups
 on:
   workflow_dispatch:
     inputs:
       dry_run:
-        description: Verify the release asset and Nexus file group without uploading
+        description: Verify both exact archives and both existing groups with no writes
         type: boolean
         default: true
-
 permissions:
   contents: read
 concurrency:
   group: nexus-publish
   cancel-in-progress: false
-
 jobs:
   publish:
     runs-on: ubuntu-24.04
     timeout-minutes: 12
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - asset: Morrowind-Korean-OpenMW-0.51.0-KR13.2.3-Full.zip
-            sha256: a19d19fb7dd85ef490b33034441caeba6f0d9b1c79c204717354ba5b5f49e853
-            bytes: 14542847
-            version: 0.51.0-KR13.2.3
-            mod: 60496
-            uid: '429496790096'
-            group: '8110335'
-            display: OpenMW Windows KR13.2.3
-            description: '키틴 소검과 평범한 신발의 한국어 이름을 복구했습니다. PFP 사용 시 한국어판 5.0.7-kr1.4를 함께 사용하세요.'
     env:
-      RELEASE_ASSET: ${{ matrix.asset }}
-      RELEASE_SHA: ${{ matrix.sha256 }}
-      RELEASE_BYTES: ${{ matrix.bytes }}
-      NEXUS_MOD: ${{ matrix.mod }}
-      NEXUS_UID: ${{ matrix.uid }}
-      NEXUS_GROUP: ${{ matrix.group }}
-      NEXUS_VERSION: ${{ matrix.version }}
+      PLAN: >-
+        [{"asset":"Morrowind-Korean-OpenMW-0.51.0-KR13.2.8-Full.zip","sha256":"e37cd01d15527966d8474dc9ce4bd7e6372ab72b95868d819da0c76c11a37215","bytes":14340315,"mod_id":60496,"uid":"429496790096","group":"8110335","version":"0.51.0-KR13.2.8","display":"OpenMW Windows KR13.2.8","desc":"메인 퀘스트와 일반 대사, 책 632종, 셀 이름과 일지를 전체 검수했습니다. 실제 게임에서는 아직 확인하지 않았습니다."},{"asset":"PFP_5.0.7-kr1.5_OpenMW-KR13.2.3.zip","sha256":"4bb8855f857308cbc04255b1fe99ba9d4f332912dc9930a3f99bfa4b10b94d4d","bytes":1774677,"mod_id":60826,"uid":"429496790426","group":"8280147","version":"5.0.7-kr1.5","display":"PFP Korean 5.0.7-kr1.5","desc":"드웨머 애니먼큘라이 토픽과 PFP 인사말 링크 9건을 복구했습니다. 파일 이름은 KR13.2.3용이지만 KR13.2.8과 함께 사용 가능합니다. 실제 게임에서는 아직 확인하지 않았습니다."}]
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Download and verify the release archive
+      - name: Download and validate pinned stable GitHub assets
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release download openmw-0.51.0-kr13.2.3 --repo "$GITHUB_REPOSITORY" --pattern "$RELEASE_ASSET"
-          echo "$RELEASE_SHA  $RELEASE_ASSET" | sha256sum --check
-          test "$(stat -c %s "$RELEASE_ASSET")" = "$RELEASE_BYTES"
-          python3 -m zipfile --test "$RELEASE_ASSET"
-      - name: Verify existing Nexus target and skip already-uploaded versions
+          gh release download openmw-0.51.0-kr13.2.8 --repo "$GITHUB_REPOSITORY" --pattern '*.zip' --pattern '*.zip.sha256' --dir release-assets
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib, zipfile
+          for row in json.loads(os.environ['PLAN']):
+              path = pathlib.Path('release-assets') / row['asset']
+              assert path.stat().st_size == row['bytes']
+              assert hashlib.sha256(path.read_bytes()).hexdigest() == row['sha256']
+              assert path.with_suffix('.zip.sha256').read_text(encoding='utf-8-sig').split() == [row['sha256'], row['asset']]
+              with zipfile.ZipFile(path) as z:
+                  assert z.namelist() and z.testzip() is None
+              print('SOURCE_VERIFIED', row['asset'], row['sha256'])
+          PY
+      - name: Verify both owners and exact groups before any upload
         id: gate
         env:
           NEXUS_KEY: ${{ secrets.NEXUSMODS_API_KEY }}
           PYTHONPATH: packaging/korean/tooling
         run: |
           python3 - <<'PY'
-          import os
-          from pathlib import Path
-          from publish_issue71_nexus import target, readback, write
-          env = os.environ
-          row = dict(asset=env['RELEASE_ASSET'], sha256=env['RELEASE_SHA'], bytes=int(env['RELEASE_BYTES']),
-                     mod_id=int(env['NEXUS_MOD']), uid=env['NEXUS_UID'], group=env['NEXUS_GROUP'],
-                     version=env['NEXUS_VERSION'])
-          existing = target(row)
-          if existing:
-              readback(row)
-          write(Path('nexus-target.json'), row)
-          with open(env['GITHUB_OUTPUT'], 'a') as output:
-              output.write(f"upload={str(not existing).lower()}\n")
+          import json, os
+          from publish_issue71_nexus import target, readback
+          out = []
+          for i, row in enumerate(json.loads(os.environ['PLAN'])):
+              existing = target(row)
+              if existing:
+                  readback(row)
+              out.append(f"upload_{i}={str(not existing).lower()}\n")
+              print('NEXUS_TARGET_VERIFIED', row['mod_id'], row['group'], row['version'], 'PREEXISTING', bool(existing))
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.writelines(out)
           PY
-      - name: Upload verified archive to Nexus
-        if: ${{ !inputs.dry_run && steps.gate.outputs.upload == 'true' }}
+      - name: Upload verified Nexus version for 60496
+        if: ${{ !inputs.dry_run && steps.gate.outputs.upload_0 == 'true' }}
         uses: Nexus-Mods/upload-action@c96019556046053aa26044b44396cd38929daf23
         with:
           api_key: ${{ secrets.NEXUSMODS_API_KEY }}
-          file_id: ${{ matrix.group }}
-          filename: ${{ matrix.asset }}
-          version: ${{ matrix.version }}
-          display_name: ${{ matrix.display }}
-          description: ${{ matrix.description }}
+          file_id: '8110335'
+          filename: 'release-assets/Morrowind-Korean-OpenMW-0.51.0-KR13.2.8-Full.zip'
+          version: '0.51.0-KR13.2.8'
+          display_name: 'OpenMW Windows KR13.2.8'
+          description: '메인 퀘스트와 일반 대사, 책 632종, 셀 이름과 일지를 전체 검수했습니다. 실제 게임에서는 아직 확인하지 않았습니다. GitHub: https://github.com/munument1/Morrowind-OpenMW-KR/releases/tag/openmw-0.51.0-kr13.2.8'
           category: main
           archive_existing_version: false
           primary_mod_manager_download: true
           update_mod_version: true
           allow_mod_manager_download: true
-      - name: Confirm uploaded version, group, and size
+      - name: Upload verified Nexus version for 60826
+        if: ${{ !inputs.dry_run && steps.gate.outputs.upload_1 == 'true' }}
+        uses: Nexus-Mods/upload-action@c96019556046053aa26044b44396cd38929daf23
+        with:
+          api_key: ${{ secrets.NEXUSMODS_API_KEY }}
+          file_id: '8280147'
+          filename: 'release-assets/PFP_5.0.7-kr1.5_OpenMW-KR13.2.3.zip'
+          version: '5.0.7-kr1.5'
+          display_name: 'PFP Korean 5.0.7-kr1.5'
+          description: '드웨머 애니먼큘라이 토픽과 PFP 인사말 링크 9건을 복구했습니다. 파일 이름은 KR13.2.3용이지만 KR13.2.8과 함께 사용 가능합니다. 실제 게임에서는 아직 확인하지 않았습니다. GitHub: https://github.com/munument1/Morrowind-OpenMW-KR/releases/tag/openmw-0.51.0-kr13.2.8'
+          category: main
+          archive_existing_version: false
+          primary_mod_manager_download: true
+          update_mod_version: true
+          allow_mod_manager_download: true
+      - name: Read back both exact public file versions
         if: ${{ !inputs.dry_run }}
         env:
           NEXUS_KEY: ${{ secrets.NEXUSMODS_API_KEY }}
           PYTHONPATH: packaging/korean/tooling
         run: |
           python3 - <<'PY'
-          import json, time
-          from pathlib import Path
-          from publish_issue71_nexus import readback, write
-          row = json.loads(Path('nexus-target.json').read_text())
-          for attempt in range(12):
-              try:
-                  record = readback(row)
-                  write(Path('nexus-receipt.json'), record)
-                  print(json.dumps(record, ensure_ascii=False))
-                  break
-              except ValueError:
-                  if attempt == 11:
-                      raise
-                  time.sleep(5)
+          import json, os, time
+          from publish_issue71_nexus import readback
+          for row in json.loads(os.environ['PLAN']):
+              for attempt in range(12):
+                  try:
+                      receipt = readback(row)
+                  except ValueError:
+                      if attempt == 11:
+                          raise
+                      time.sleep(5)
+                  else:
+                      print('NEXUS_PUBLICATION', json.dumps(receipt, ensure_ascii=False))
+                      break
           PY
-      - uses: actions/upload-artifact@v4
-        if: ${{ !inputs.dry_run }}
-        with:
-          name: Nexus-KR1323-${{ matrix.mod }}
-          path: nexus-receipt.json

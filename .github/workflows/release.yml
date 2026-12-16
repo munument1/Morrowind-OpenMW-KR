@@ -9,6 +9,7 @@ on:
         - '!openmw-0.51.0-kr13'
         - '!openmw-0.51.0-kr13.2.2'
         - '!openmw-0.51.0-kr13.2.3'
+        - '!openmw-0.51.0-kr13.2.8'
 
 jobs:
   Windows:

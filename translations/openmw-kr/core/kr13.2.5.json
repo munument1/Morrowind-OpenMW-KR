@@ -1,0 +1,164 @@
+{
+ "source_zip_sha256": "6c76e931070b7d27ff5f63c4b6c404b1c37e0502aeead8913364ecbfced04534",
+ "source_esp_sha256": "a5954e1a5c24e35978e2df792800736471a9fcc3dd1eaa6702456fd5fe0ef3b7",
+ "masters": {
+  "Morrowind.esm": "5c3c8c2cbd20e25901b59b3ece33d36b7ef0e3d60ad8d11828bcc61a5ead1647",
+  "Tribunal.esm": "2ace511f23cc2a9ddd5f3aa59c7919789b9378cf4b17c8ae3375dd6b782f3f2b"
+ },
+ "records": [
+  {
+   "record_type": "REGN",
+   "record_id": "ascadian isles region",
+   "master": "Morrowind.esm",
+   "korean": "아스카디안 제도 지역",
+   "source_record_sha256": "f09bea93e457c68fd5645754824d03b60423945a8095d13777e81f17418cfa7d",
+   "source_fnam_sha256": "80f0b3194a55e89571ae3ec52475a94dd0933ca7b23aa69f5fe8ac962685490e",
+   "expected_record_sha256": "ee5824046f8bf7756881e50718b514f73ac4bfee7c5c197d4d82e2b22f6ca629"
+  },
+  {
+   "record_type": "REGN",
+   "record_id": "ashlands region",
+   "master": "Morrowind.esm",
+   "korean": "애쉬랜드 지역",
+   "source_record_sha256": "85345390c190787dd0f2e4c2b0b0480054ab770baac0a4500b4a9d0c43aacbec",
+   "source_fnam_sha256": "b35811bdabfcb9ad35f4d5150484ca4e9db7bdf26656a02d7ac8050d11a77038",
+   "expected_record_sha256": "b131bd1b421cefdf8af3a1361656af8433be8df578f8de9c1f3f469b16712004"
+  },
+  {
+   "record_type": "REGN",
+   "record_id": "bitter coast region",
+   "master": "Morrowind.esm",
+   "korean": "비터 코스트 지역",
+   "source_record_sha256": "ebc2a7bea7a1bd352679f1fa811044a4b6320546b669e30fbb6c0d0b6bbc37a4",
+   "source_fnam_sha256": "e1ba1ade11917bb91c4adadf3e20fbca4faaaee236337c14fd3c362adf740797",
+   "expected_record_sha256": "ce0d6d8132491af4751b1b52641bb2764ed5dec4efa0d72456be6287f92cd4e8"
+  },
+  {
+   "record_type": "REGN",
+   "record_id": "west gash region",
+   "master": "Morrowind.esm",
+   "korean": "웨스트 개시 지역",
+   "source_record_sha256": "3ddca0fb018afe8b275be322cf04c1bbb0e284f4e1dd42adba6ac3938e80e876",
+   "source_fnam_sha256": "3c84750205141e860c976981294be44d428190e9ebcc6bd4debf9cbaa6eb4c45",
+   "expected_record_sha256": "feb63b12f3bb951978dfbc4309f8dbe6d020ff1988b62f31259bce934c58c6b8"
+  },
+  {
+   "record_type": "CREA",
+   "record_id": "mudcrab",
+   "master": "Morrowind.esm",
+   "korean": "진흙게",
+   "source_record_sha256": "db21988cef4d3ebebf34d865b23104dfb4e2cc5e23b8d76616d01f7e5e78f7d8",
+   "source_fnam_sha256": "605bc97a4c65fc550583999cfc1b2b2f6caec376227bc3b2de5d05d3935fdb9e",
+   "expected_record_sha256": "1b4cb652acb2ce15f7fdaef516fdff41039732ebd52fadf0a480a8779c12a8a5"
+  },
+  {
+   "record_type": "CREA",
+   "record_id": "kwama forager",
+   "master": "Morrowind.esm",
+   "korean": "크와마 채집꾼",
+   "source_record_sha256": "ab29685dd109ec778d6351c4f360d7115ce207d38d59e1032026ddabdf7eb919",
+   "source_fnam_sha256": "1df6ec889070dba77a1ef0aeb0290436d33bc18314dadcdfd0185a343c1d1950",
+   "expected_record_sha256": "21e80d3900fab615819022bddc19c381895624317dd9a5bd70e569fa1b890cec"
+  },
+  {
+   "record_type": "CLOT",
+   "record_id": "common_pants_01",
+   "master": "Morrowind.esm",
+   "korean": "평범한 바지",
+   "source_record_sha256": "d80ba4bd0dc394aa1d95697eef02f719931cb5eac3b4d9a7de5048e57d1035d7",
+   "source_fnam_sha256": "6b5b2784d0d19f8a093609e74376958f8f650692e8d24af446f36b8625476c63",
+   "expected_record_sha256": "184679ad0745f1833536fc7d6378f5b422a72a9274abb582b43c40f378cf9051"
+  },
+  {
+   "record_type": "CLOT",
+   "record_id": "common_shirt_01",
+   "master": "Morrowind.esm",
+   "korean": "평범한 셔츠",
+   "source_record_sha256": "1d39b2f35fe2a94ff090b14e7e49c5870e3b31d0ca2dffcda4e62d5bfc4bbd30",
+   "source_fnam_sha256": "546a912adbe8c6e2a1d835c95ca7351b4efcbd7779762e985faa4d0a5c560705",
+   "expected_record_sha256": "6c6d6a55949550019144477bd3c9cda5edd536cb87c74972b7aa7e24716c9ecc"
+  },
+  {
+   "record_type": "WEAP",
+   "record_id": "iron sparksword",
+   "master": "Morrowind.esm",
+   "korean": "철제 전격 검",
+   "source_record_sha256": "abf7dc20184ffcf021292aa14f2b4388d60d5da3b5de96c502060ddfcc4969d1",
+   "source_fnam_sha256": "5e04f44b699671646040b607d12932cdf9bb0766520571dc216a94d0bf553b93",
+   "expected_record_sha256": "209054725320e585c58daef90229e24279fd7ad46551efd8502b30642b7bf89a"
+  },
+  {
+   "record_type": "SPEL",
+   "record_id": "fire bite",
+   "master": "Morrowind.esm",
+   "korean": "화염 물기",
+   "source_record_sha256": "06ac37918bd18178ff7e61a4e1426845c9516d0074e18e9c032d1dfef9ed7676",
+   "source_fnam_sha256": "5e7cd4c8381cfeb10183c66f748ddb057a5054f2a68016a61bc9252b9929fa11",
+   "expected_record_sha256": "4d297d00c4b3107df27249d658f85c2cad4faafaaed1881c4ec86feba0d232b7"
+  },
+  {
+   "record_type": "SPEL",
+   "record_id": "hearth heal",
+   "master": "Morrowind.esm",
+   "korean": "화롯가 치유",
+   "source_record_sha256": "98e69fe22717a90bbcd595ad54daf8155982dac047f1779c7e1962d3cc488554",
+   "source_fnam_sha256": "8a6a74e3c22197b42654df2855b09d2103b685b4239a6be4d000fc93e5e15cff",
+   "expected_record_sha256": "d0fa5d51e9a4721cfa904c8fade59e84e9b98d3293b51391ec2ca0f54a95c51f"
+  },
+  {
+   "record_type": "ACTI",
+   "record_id": "a_light_dw_neon",
+   "master": "Tribunal.esm",
+   "korean": "이상한 드웨머 조명",
+   "source_record_sha256": "ef6c0a5a3b0bc4a2953cd17df5c154e0739ffc44f4892c007596eea4abf185d0",
+   "source_fnam_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+   "expected_record_sha256": "7332fa020124dea5e4431a381a3dd6d886c24508a1d59453e24677712f5bc36e"
+  },
+  {
+   "record_type": "ACTI",
+   "record_id": "furn_dwrv_beltdrive",
+   "master": "Tribunal.esm",
+   "korean": "이상한 증기 장치",
+   "source_record_sha256": "3bbc6270accc3a516a3c3734d2a76f8096307247cd176daca075bb910f86fed2",
+   "source_fnam_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+   "expected_record_sha256": "3a4c68caffb942e45f7ba753d3b37b9896087cedcace01ddf098baf53c191475"
+  },
+  {
+   "record_type": "ACTI",
+   "record_id": "furn_dwrv_dynamo",
+   "master": "Tribunal.esm",
+   "korean": "이상한 기계 장치",
+   "source_record_sha256": "b0d41459f08e5db0be19d6790c3d776056bb7ff6893c6e9513c91ab5a8b607ed",
+   "source_fnam_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+   "expected_record_sha256": "456d5cc23b6735c9105defe47f1f271a6538d8a511d500e51494851c350ae29b"
+  },
+  {
+   "record_type": "ACTI",
+   "record_id": "furn_dwrv_fitting40",
+   "master": "Tribunal.esm",
+   "korean": "새는 파이프 이음새",
+   "source_record_sha256": "3315529d1cbdb526910d20f33ac678537752c8ccf203e2012cdd6bfebf32545b",
+   "source_fnam_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+   "expected_record_sha256": "0056f6d859ef615e886a2caf0737e50ce7890cb7a4a3cc85036e9cd6953c8ccd"
+  },
+  {
+   "record_type": "ACTI",
+   "record_id": "furn_dwrv_steam_00",
+   "master": "Tribunal.esm",
+   "korean": "이상한 증기 기계",
+   "source_record_sha256": "27ad36621dec73d1c426c98773bc50120007ccb834ad51c92b7a2fad16a3b990",
+   "source_fnam_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+   "expected_record_sha256": "dcedd94001051fedfe642b94e4ec0adec5a1a96a141c5f537e04038b02df4f35"
+  },
+  {
+   "record_type": "ACTI",
+   "record_id": "furn_dwrv_tranny00",
+   "master": "Tribunal.esm",
+   "korean": "수수께끼의 드웨머 장치",
+   "source_record_sha256": "e704aca75aef9ab0cbc6e730bb472d7e2fe1806f7c719518a8453d8a73aae8c1",
+   "source_fnam_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+   "expected_record_sha256": "747fc8c9c0e4e91ee69a66fcc02e05194fc5344cf551c26fa04ca360b8792730"
+  }
+ ],
+ "expected_esp_sha256": "7eed6573b09d366c134d20df74337c9be867586e8065cbeaaf1c746706b4ad76"
+}

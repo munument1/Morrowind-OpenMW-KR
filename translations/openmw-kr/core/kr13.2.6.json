@@ -1,0 +1,698 @@
+{
+ "description": "KR13.2.6: missing vanilla script subtitles, remaining topic links, 말/은 over-linking, one dialogue choice. No English text stored; replaced strings are pinned by SHA-256.",
+ "source_zip_sha256": "723ff4d378673af314e3d171ea1bb10e187a8e82bbd6226bf788510ca9512677",
+ "source_esp_sha256": "7eed6573b09d366c134d20df74337c9be867586e8065cbeaaf1c746706b4ad76",
+ "masters": {
+  "Morrowind.esm": "5c3c8c2cbd20e25901b59b3ece33d36b7ef0e3d60ad8d11828bcc61a5ead1647",
+  "Tribunal.esm": "2ace511f23cc2a9ddd5f3aa59c7919789b9378cf4b17c8ae3375dd6b782f3f2b",
+  "Bloodmoon.esm": "bd27090d0e6ad4c1bf1abc83f1a2dac56fcc82cae7bfe8263c413fb301801357"
+ },
+ "scripts": [
+  {
+   "record_type": "SCPT",
+   "record_id": "bill_synette_jeline",
+   "master": "Morrowind.esm",
+   "source_record_sha256": "1e416d1e9ea77753c55fc96496e249c30f539d7ae2edb4bf8f0ce03792e7251c",
+   "says": [
+    {
+     "index": 5,
+     "source_sha256": "b6f55dde5bb0909d7d3409f79fcd763af659786f64db3685edb2061cdb03d6ef",
+     "korean": "선행은 벌을 받기 마련이지, 이방인."
+    }
+   ],
+   "expected_record_sha256": "43b3cb5969b2599792cb08f62d0686056bd7048ba615fdbbd10048503af9463d"
+  },
+  {
+   "record_type": "SCPT",
+   "record_id": "dagothtaunt_1",
+   "master": "Morrowind.esm",
+   "source_record_sha256": "78f43cab5862f03b9846a34974fbcd4cd0003e1f3d8d2e5d7464c01480fed529",
+   "says": [
+    {
+     "index": 2,
+     "source_sha256": "679c1877ee77c0c2879c777654de947dbace601bb7380741816389e11355d563",
+     "korean": "오라, 네레바르. 친구든 배신자든, 오라. 와서 심장과 아쿨라칸을 보라. 그리고 레이스가드를 가져오라... 내게 필요하다."
+    }
+   ],
+   "expected_record_sha256": "b14d37bc949261680df1c7e0537e47ca386b9adda646c77a70ee8c0da9b531ca"
+  },
+  {
+   "record_type": "SCPT",
+   "record_id": "dagothtaunt_2",
+   "master": "Morrowind.esm",
+   "source_record_sha256": "12be901c72a494adcbb964652109c92d004636fb3eced0f8346dd251c95050a8",
+   "says": [
+    {
+     "index": 2,
+     "source_sha256": "272369789ecfb4c4de07d2717758f467a3ee56b322784f5868403a8ed6afe987",
+     "korean": "심장의 방으로 오라. 그곳에서 기다리겠다. 아득한 옛날 우리가 마지막으로 만났던 그곳에서."
+    }
+   ],
+   "expected_record_sha256": "0c9c309d5ef5590cea2ac78105cec1284dd490b069bf3fabd1c4893445da0170"
+  },
+  {
+   "record_type": "SCPT",
+   "record_id": "dagothtaunt_3",
+   "master": "Morrowind.esm",
+   "source_record_sha256": "4cd1c6526fb32d187804b83d6fbe452bc6a6b727563e1a4e410d6adba134e0c4",
+   "says": [
+    {
+     "index": 2,
+     "source_sha256": "1e868f392a8a5038dd9d6f452525a86d27e238b71e7aae43824e244e75f6a1d1",
+     "korean": "불과 전쟁을 뚫고 내게 오라. 너를 환영한다."
+    }
+   ],
+   "expected_record_sha256": "6cec76913f292fc919b55de500f3355deed3c2a9e145b3ae8fa4cb6863b489c3"
+  },
+  {
+   "record_type": "SCPT",
+   "record_id": "dagothtaunt_4",
+   "master": "Morrowind.esm",
+   "source_record_sha256": "fcd9769c4ab73eff42dc321efaab8d56b5254ba331c8ea4dd0dc3c7b962a7dd5",
+   "says": [
+    {
+     "index": 2,
+     "source_sha256": "473e42745c2efe8caca3eab0fabee6420f170ed17a6c7feaf03c4f1a50d01804",
+     "korean": "어서 오라, 달과 별이여. 너를 위한 자리를 마련해 두었다."
+    }
+   ],
+   "expected_record_sha256": "3b64267064a0711314e4aacd3892464d6ddb21ab95262abf8ccc234718af5ad3"
+  },
+  {
+   "record_type": "SCPT",
+   "record_id": "dagothtaunt_5",
+   "master": "Morrowind.esm",
+   "source_record_sha256": "9919e3983b57dd1a1e5104aa0ec173e608b5554ba624c6f171858036c94c1aba",
+   "says": [
+    {
+     "index": 2,
+     "source_sha256": "28cdb3122635da24d3a3a1fae3a22550e83a0891f7b06cac4f8fd00f13d6d0c2",
+     "korean": "오라. 레이스가드를 심장의 방으로 가져오라. 함께 저주받은 거짓 신들을 풀어 주자."
+    }
+   ],
+   "expected_record_sha256": "f15eb888a6706db850f7c2ab002445c964da52cd32a855b6ae32a13e4d193127"
+  },
+  {
+   "record_type": "SCPT",
+   "record_id": "dagothtaunt_6",
+   "master": "Morrowind.esm",
+   "source_record_sha256": "ce50abbff3eb8abc2d841b5b95e9d46e7319b134cdc94921ea649d203eb18df3",
+   "says": [
+    {
+     "index": 2,
+     "source_sha256": "97fe5b24491efae4a6c960f87fe191bcef1a1525fa79b35d73530ef4d8bd2db7",
+     "korean": "어서 오라, 네레바르. 우리는 함께 율법과 대지를 대변하여, 제국의 잡종 개들을 모로윈드에서 몰아낼 것이다."
+    }
+   ],
+   "expected_record_sha256": "cafff0fea57bd9836a1b4bb61c3ffc132d8f6ed6d9f25d6efc64d1655935533c"
+  },
+  {
+   "record_type": "SCPT",
+   "record_id": "dagothtaunt_7",
+   "master": "Morrowind.esm",
+   "source_record_sha256": "17537d475fa36a18c7850057a4537fdf7337331a63f5c41e1126f5e26c9a71bf",
+   "says": [
+    {
+     "index": 2,
+     "source_sha256": "c0411499ade194805d78a806edab6f440dfc9d63ab31d6e6f55652099109602a",
+     "korean": "이것이 제6가문과 애도받지 못한 부족을 기리는 방식인가? 숨어서 오지 말고 당당히 내게 오라."
+    }
+   ],
+   "expected_record_sha256": "a501d874f32ce1a42ab5b6a33738211177379e40a999dab76c400d85820d968c"
+  },
+  {
+   "record_type": "SCPT",
+   "record_id": "dagothurcreature1",
+   "master": "Bloodmoon.esm",
+   "source_record_sha256": "1050223bfbc956de84e3c43afe2b2977c951c4b386d80aadaf13f17bd54a2232",
+   "says": [
+    {
+     "index": 4,
+     "source_sha256": "980aaff19dd4be8457c0fc9290719d8a94cfb758b26e67b7358b70af0c2b55e4",
+     "korean": "어서 오라, 달과 별이여. 운명이 만들어지는 이곳에."
+    },
+    {
+     "index": 6,
+     "source_sha256": "f6ded01cde3d10078edc2ed8b3f6debd0a867c7a3be1157707358153f3683178",
+     "korean": "다고스 우르가 너를 환영한다, 네레바르, 나의 오랜 친구여. 그런데 운명이 만들어지는 이곳에 어찌 아무 준비 없이 왔느냐?"
+    }
+   ],
+   "expected_record_sha256": "d91904eab4601753462471f193acf51cc96c3bff48e73aa0efb2612f8042c65d"
+  },
+  {
+   "record_type": "SCPT",
+   "record_id": "dagothurcreature2",
+   "master": "Morrowind.esm",
+   "source_record_sha256": "199afbb9ee7f6f0ab17e97ccd42cee7d4acea2b206e594513b072720d5fc90d9",
+   "says": [
+    {
+     "index": 1,
+     "source_sha256": "26a4431bf0a2201acaa9a1587f1456e49d1b5ce0ad855391451dc1e3ba6192cc",
+     "korean": "어리석기도 하구나. 나는 신이다. 신을 어떻게 죽이겠다는 것이냐? 얼마나 장대하고 도취된 순진함인가. 어찌 그리 순진할 수 있느냐? 도망칠 곳은 없다. 이곳에서는 귀환도 개입도 통하지 않는다. 오라. 무기를 내려놓아라. 아직 내 자비를 구하기에 늦지 않았다."
+    }
+   ],
+   "expected_record_sha256": "a7c77ccd8b911f1f461334eb1ed29cd60d6288cdd7db2535396a77c56cd3ca43"
+  },
+  {
+   "record_type": "SCPT",
+   "record_id": "fallingscript",
+   "master": "Morrowind.esm",
+   "source_record_sha256": "c9a5534e631d9e702237700b134f4e2d76e10696aaad455f828432d1f046b515",
+   "says": [
+    {
+     "index": 3,
+     "source_sha256": "b9a595df3d21774f9f08d92b352592ea7be72cee17e5b393949e4c62410f7758",
+     "korean": "으아아아아아아아아아아악!!!!!"
+    },
+    {
+     "index": 14,
+     "source_sha256": "403549d93811344ff8f667f1a7bbf48129af99eed1a288922cab003d9dbb9d45",
+     "korean": "아아아아아아아아악!!!!!!"
+    }
+   ],
+   "expected_record_sha256": "9b6180f5fb6df76b32557119e97745ea21a0ca4f653a8aa0601abfe2960126bd"
+  },
+  {
+   "record_type": "SCPT",
+   "record_id": "barassscript",
+   "master": "Tribunal.esm",
+   "source_record_sha256": "78504710e805cdce3eca23a837f77ca4c4605e1d546cbc376deddd2f225718d9",
+   "says": [
+    {
+     "index": 9,
+     "source_sha256": "4fc85e39c6b66dadba8f87ecc3d2acc371967061a98ac2dba59758c3d3ae0186",
+     "korean": "...여기 어딘가에 있을 텐데..."
+    },
+    {
+     "index": 11,
+     "source_sha256": "4610c6f57c37f5dc60acc495386d9705b552f216c137c4930179b3be7c2447b5",
+     "korean": "...태후의 방에서 그가 말했잖아..."
+    },
+    {
+     "index": 13,
+     "source_sha256": "68a9fe2e4733521f1e06529cd836af30d75458d5f6710308ff495f985bed5e33",
+     "korean": "...칸막이 뒤에..."
+    }
+   ],
+   "expected_record_sha256": "f790659ee9e106d8d35cb24aedba24ddfd8154e3c4bb367c6342ed832dcd221e"
+  }
+ ],
+ "cases": [
+  {
+   "record_type": "INFO",
+   "record_id": "2363974602738031516",
+   "field": "NAME",
+   "replacement": "바덴펠 원주민들이 이름으로 아는 다고스 우르의 괴물 종복들입니다. @코프러스 짐승에#는 코프러스 추적자와 절름발이 코프러스가 있습니다. 다고스의 하급 추종자에는 재의 노예와 재의 좀비가 있습니다. 다고스 우르의 종복 가운데 가장 강력하고 두려운 존재는 재의 구울, 승천한 잠든 자, 재의 뱀파이어입니다.",
+   "field_sha256": "f38e10333dad6f6abc712ff4a5821e8e85c152e828b2536237cb7152fda0ffff",
+   "expected_field_sha256": "67b1ea29c02fa85527ff73735183ea6b1c846505ed64b5e3338be6aac4625be1"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "297827496882022317",
+   "field": "NAME",
+   "replacement": "동제국 회사는 황제가 인가하고 황제가 @임명한 이사회가 경영하는# 독점 무역 기업입니다. 회사는 플린, @에보니 원석#, @글래스 원석#, 드웨머 유물 같은 특정 상품을 독점적으로 거래할 권한을 지니며, 크와마 알, 마시메로 펄프, 솔트라이스, 텔바니 벌레 사향 같은 일반 및 이국 상품의 수출입에서도 유리한 관세와 규정을 적용받습니다.",
+   "field_sha256": "c77d3814bb6df65a72ad34e108aba49a37f0aaf5b4efb6ed0439146c66c2776a",
+   "expected_field_sha256": "68810d3a46c775745921afb90b9275b3f5fa9152b1ab81d2d4f3fd3615efe824"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "9095164821621212302",
+   "field": "NAME",
+   "replacement": "알 광산에서 @일#하라고요? 몇 달 만에 들은 말 중 최고군요. 슈르단-라플라이가 어디 있는지 압니다. 그곳에서 만나죠. 돈을 헛쓰지 않았다는 걸 증명하겠습니다.",
+   "field_sha256": "ac8a7301a53fdbf8551d1649b30c4ea4ca1c051da879dd7d2f6ef10ec1d769e2",
+   "expected_field_sha256": "32251dc59bd903c4656e5966e942b4a2b73718e21553e83bba41e27406c62c7c"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "145954890561910778",
+   "field": "NAME",
+   "replacement": "바늘귀는 바람의 이빨 사이에 있고\r\n동굴의 입은 진주의 껍질 안에 있으며\r\n@꿈은 문이고# @별은 열쇠다#",
+   "field_sha256": "459371699d5e0f5f205a2074d9f703a3da8b5f4ba4d30f255184959ee4ae1d8d",
+   "expected_field_sha256": "56f61b365b5511513e2d405df77f521729ada45cdd42818728b11c01574a5efe"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "23499284311320161",
+   "field": "NAME",
+   "replacement": "오디네이터들이 우리에게 사냥 대결을 걸어왔다. 그들은 코프루스 짐승의 가죽을 가져오겠다고 장담했지. 우리는 @드웨머# 센추리온의 고철을 가져와 그보다 한 수 위임을 보여 줄 거다. 이 근처에서 내가 아는 드웨머 유적은 북쪽의 @아르크응탄드#뿐이다. 하지만 도적들이 점거했다는 소문이 있다.",
+   "field_sha256": "14f9cd9231a758bb0c3cc513e6a846998b7906b5b303160d1e534633bd9873a8",
+   "expected_field_sha256": "17b0c3709d30340f257954ffe2ee280fd58b1003a4a19a9168f8975c3e7aa153"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "22466138011353127518",
+   "field": "NAME",
+   "replacement": "흠. 그래서 뱀파이어 칼바리오를 죽였다고요? 에헴. 좋습니다. 당신을 @자이나브의 네레바린#으로 기꺼이 인정하겠습니다. 하지만... 아쉬칸에게 영예를 청하는 자는 존경의 표시로 아쉬칸에게 후한 선물을 바치는 것이 관례입니다. 당신은 외지인이라 우리 관습을 모르니, 내가 받고 싶은 선물을 직접 말해 주는 큰 @호의#를 베풀죠. 고귀한 텔바니 신부입니다. 예쁘고, 통통하며, 내게 많은 아들을 낳아 줄 만큼 엉덩이가 큰 여자요.",
+   "field_sha256": "6873d66053eefc5f3458cd8d6e17397c6199c1c22107a6e439193dcbfb43c8c4",
+   "expected_field_sha256": "8e8ab90d4de412cc545b117a00fdb18eb88aa11f546de74fbd4c5930d76ce43d"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "183689411791916645",
+   "field": "NAME",
+   "replacement": "당신의 증거를 살펴보고 이야기를 듣겠습니다. 내가 만족한다면 관습과 예언에 따라 당신을 @아헤무사의 네레바린#으로 선포하겠습니다. 하지만 대가가 있습니다. 아헤무사에게는 안전한 곳이 @필요#하며, 당신이 그곳을 마련해야 합니다.",
+   "field_sha256": "3d63fda552317774587cc1056b53620114844851560d5ca0720aaca80db743a4",
+   "expected_field_sha256": "0be1bd0fccbf708eed02d883476f5346a514c935fad4507bb5650405f8504005"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "3136811167184502515",
+   "field": "NAME",
+   "replacement": "애쉬랜더는 모로윈드 황무지를 떠도는 유목민 던머 야만인들입니다. 작고 이동 가능한 오두막으로 이루어진 야영지에서 살며, 구아를 기르고 야생동물을 사냥해 고기와 가죽을 얻습니다. 전통적으로 애쉬랜더는 전리품과 @노예를# 얻기 위해 정착지와 다른 부족을 습격할 권리가 있다고 주장합니다. 애쉬랜더는 @선조를# 숭배하며, 지혜로운 @여인들의# 신비한 지혜와 예언을 조언으로 삼는 아쉬칸 전쟁 족장들이 이끕니다. 그들을 방문할 계획이라면 애쉬랜더의 관습을 조금 알아 두는 것이 좋습니다.",
+   "field_sha256": "16cbab1321be77a81efa6b5ded7ba741ad0fecceb6dec18904a8379e6cca0700",
+   "expected_field_sha256": "7d857cfa58906d41f5f559de4697556582ebd6f26afdfd5a8d2ba0bcfe3abcfe"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "479716640537731739",
+   "field": "NAME",
+   "replacement": "고스트펜스는 붉은 산을 완전히 둘러싼 마법 장벽입니다. 이 장벽은 황폐 폭풍과 @황폐병에 걸린 괴물들이# 바덴펠 전역으로 퍼지는 것을 막습니다.",
+   "field_sha256": "cd738583062909714066dc6858a8a24a3a4a5dabe3c9af577e7fc26720a21cd4",
+   "expected_field_sha256": "968eb86910db5eba8d4f1e26e5bd995df9be52a458369156a204814e01df16fc"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "12791140281371114270",
+   "field": "NAME",
+   "replacement": "고스트펜스는 붉은 산을 완전히 둘러싼 마법 장벽입니다. 이 장벽은 황폐 폭풍과 @황폐병에 걸린 괴물들이# 바덴펠 전역으로 퍼지는 것을 막습니다.",
+   "field_sha256": "cd738583062909714066dc6858a8a24a3a4a5dabe3c9af577e7fc26720a21cd4",
+   "expected_field_sha256": "968eb86910db5eba8d4f1e26e5bd995df9be52a458369156a204814e01df16fc"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "2406622006460811801",
+   "field": "NAME",
+   "replacement": "나는 광부다. 보통 바덴펠에서 광부라 하면 @알 광부를 뜻하지.# 스크립 육포와 스크립 젤리, 크와마 알과 크와마 큐틀은 바덴펠 경제의 기반이다. 물론 광산에서 캐내는 자원 중에는 @에보니 원석#, @유리 원석#, @드루그# 왁스, 데이드라 가죽, 데이드라 심장, 다이아몬드, 재 소금 같은 더 값진 것들도 있고, 그것도 좋은 @일#이다. 하지만 모로윈드 사람들을 먹여 살리고 제국 전역에서 돈을 벌어 오는 건 알 광부들이다.",
+   "field_sha256": "2c185685cc1d05404cc36e59155381d36a4a798a8ed604006cc092074aada18e",
+   "expected_field_sha256": "cde3c89290ba8f8f835429466faee07e0d3bd308004675bdf0f89f90074cc9fd"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "256041812384511341",
+   "field": "NAME",
+   "replacement": "황제의 명령대로 네레바린 예언을 계속 추적해. 먼저 @지혜와 정의의 전당으로# 가서 메라 밀로의 도움을 받아 잃어버린 예언을 찾아. 그녀는 감시받고 있어. 무슨 일이 생겼다면 @개인 숙소를# 찾아가. '아마야'라는 암호로 전언을 남겨 뒀을 거야. 그런 다음 잃어버린 예언을 니바니 메사에게 가져가. 그 뒤로는 그녀의 지시와 예언을 따라야 해. 행운을 빈다.",
+   "field_sha256": "529654e1895e2e928fde880f408566f187e20528c1993d1da78a69c0628448aa",
+   "expected_field_sha256": "b072bf858e4731537379178798e2a65954e70ef68f01254a68b7753375d2ce89"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "16765227591265824402",
+   "field": "NAME",
+   "replacement": "이에나스 사란다스라는 자를 찾고 있어. 잘 어울리는 고급 반지 두 개를 팔았는데, 하나에는 가공하지 않은 @에보니 원석#이, 다른 하나에는 가공하지 않은 @글래스 원석이# 박혀 있지. 그런데 아직 @남은 대금# 150드레이크를 치르지 않았어. 사란다스를 찾아 에보니 반지와 글래스 반지를 되찾아 오거나, 연체된 150드레이크를 받아 오면 50금화를 주겠어.",
+   "field_sha256": "4fe5605d1b060d155f2f373d89c3a77f13e010e085fdf24ca149e426aca6c536",
+   "expected_field_sha256": "d65d26c3d18efa7249e28eba0ab1bedc0326825e2d1c186adbcce4aec30411dd"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "31523315014305168",
+   "field": "NAME",
+   "replacement": "흘라알루 가문은 물론 칼데라 개발권을 받아 에보니 광산을 직접 운영하고 싶었지. 하지만 결과가 아주 나쁘지는 @않았어. 제국# @칼데라 광업 회사가# 자금을 대고 @일#을 하며, 우리는 비리와 @뇌물로 알짜를 떼어# 먹고 있으니까. 레도란이 화난 것도 무리는 아니야. 그리고 그들이 화나면 위험하지.",
+   "field_sha256": "f31dfbd2488ca1805cab21645adb1cce98fba24c5e01259fcea7970423fc2b15",
+   "expected_field_sha256": "8e9bc88466657fab1e0addc15629bf148700dbcefebb9c954c7cd62db3e3eb2f"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "263468789105227174",
+   "field": "NAME",
+   "replacement": "네가 @글래스 원석과# 내 @일#삯을 내면 내가 맞춤 글래스 갑옷을 만들어 주지. 갑옷 재료와 @가격 목록은# 이미 받았잖아. 어떤 부위에 관심이 있지?",
+   "field_sha256": "3d6ce19251eb94809b19d9805c23f20a497479725cf38e43f08880968046e39b",
+   "expected_field_sha256": "cbb728774c95014451833c2b466d3cce647a36b454b440ea4a3ca2775d7c2fb6"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1753110833182108840",
+   "field": "NAME",
+   "replacement": "네가 @글래스 원석과# 내 @일#삯을 내면 내가 맞춤 글래스 갑옷을 만들어 주지. 자, 갑옷 @재료와 가격 목록#을 인쇄해 뒀어. 살펴보고 관심이 있으면서 글래스 원석과 금화도 갖췄다면 다시 말해. 주문서를 작성하고 하루 뒤에 새 갑옷을 받을 수 있을 거야.",
+   "field_sha256": "57955916cbe6efba5b3c06dd94ad7dc555a21935a0c6e871fd24322eea290053",
+   "expected_field_sha256": "5d48a9d928795cb1b839f5b4b97eddd3599b386cc86913f5e373a81b8fd7b1fa"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "7922285691167828021",
+   "field": "NAME",
+   "replacement": "제발...제발 그냥 보내줘요. 난... 당신은...에리크가 아니잖아요.... 제발, 낯선 분, @도와주세요#! 전 붙잡혀 있어요! 풀어주세요! @여기서 꺼내줘#요!",
+   "field_sha256": "0c03f74a8b0eeeb28b757174f31b4d459ce8d6458483558e42d1839ab90f036d",
+   "expected_field_sha256": "281c029a99e3c5705c81cbdfb2a05ca2249349b466f29235f205a18708146896"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "83243057220035170",
+   "field": "NAME",
+   "replacement": "리치가 되고 싶다고? 아주 쉽다네, 친구. 리치의 심장을 찾아 용의 혀와 섞은 다음, 사람들이 많이 타고 다닌 @말#의 살과 함께 익히기만 하면 돼. 이 조합이라면 틀림없이 언데드가 될 걸세.",
+   "field_sha256": "eab91d774aefa7bf844345355d71bb808089cbfe912670f06776e8a95c524e7a",
+   "expected_field_sha256": "755b62e7da0f2cbf07c3e1dd3deb303eabf5b1126e4996226ae7988f9b43040d"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "3020161092515718270",
+   "field": "NAME",
+   "replacement": "나는 밤의 기사요. 기사 노릇 하기엔 썩 좋은 밤은 아니지만. @말#도, 작위도, 성채도 @없소.#",
+   "field_sha256": "26045b6999b08415a654090c826ddb27f486d60720f36eae3ab20a9e21ea6532",
+   "expected_field_sha256": "540ad3bd7a6653752c3ecc20c4c1987e9ce4fb325b2f6d65eb1805b0ee48aaf3"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "22218271942514215093",
+   "field": "NAME",
+   "replacement": "나는 기사다. 서부에서는 기사에게 @말#과 영지가 @필요#하지만, 이곳에는 말이 없으니 좋은 갑옷과 좋은 무기, 그리고 그것을 다룰 기술만 있으면 된다. 나는 도끼와 방패로 싸우는 걸 선호한다. 무기로 먹고사는 만큼 살인과 살해, 무엇이 옳고 그른지에 관한 이곳 사람들의 생각을 세심히 살펴야 하지.",
+   "field_sha256": "3ed4f43db65d60d041bb82802ea52a0b385286a678e12a73c12d174d79290966",
+   "expected_field_sha256": "4f55bc9ef3ae2d44e3b6ff5af7a419e10386a34458557e8baab43d35bb2f3030"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "13395134362814731564",
+   "field": "NAME",
+   "replacement": "@세이버는 제국# 경기병의 무기다. @말#은 바덴펠의 혹독한 기후에 적응하지 못하므로, 군단 퇴역병을 제외하면 세이버는 흔치 않다.",
+   "field_sha256": "b66ab554cc3dd5b9943b023e6c7b27c1cb0cdd62b3463c336e8963b4dd03e94c",
+   "expected_field_sha256": "050c90649e305d0e4ad139c6a633e374e34bb807ac2be92bc3ddc8aa2d415326"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "17770171059525240",
+   "field": "BNAM",
+   "replacement": ";Ienas Sarandas;  item = Potion_Cyro_Whiskey_01; \r\nChoice \"위스키 한 잔을 권하며 이야기를 들어 준다.\" 1 \"폭력을 써서 상인의 물건을 빼앗겠다고 위협한다.\" 6; \"당장은 아무 행동도 하지 않는다.\" 10",
+   "field_sha256": "23352d7c30e0bee14829a2b5523a1fcf5e6a1f36c995bb7a7cd1055469fe54bc",
+   "expected_field_sha256": "8b5ddb3378ef43e58b4787cd24a630e09e24f04b7df6b030929e8b50725bda45"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1286514468136024045",
+   "field": "NAME",
+   "replacement": "나는 @유리 원석# 광부야. 바덴펠의 유리 원석 매장량은 세계에서 가장 풍부하지. 모암은 아주 단단해서 거기서 유리 원석을 분리해 내는 건 고된 @일#이야. 힘들지만 정직하고 보수도 좋은 일이지.",
+   "field_sha256": "b9a7cbe70b256c99997fc93b02a154ab82ea54b7fcc1e0a787c6e8b2a95ca34b",
+   "expected_field_sha256": "9b88f3002cd5d211bf7693e6b792e7f359ac37dd262283ea97a3a5830234efab"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "2964826611797616811",
+   "field": "NAME",
+   "replacement": "나는 @유리 원석# 광부야. 바덴펠의 유리 원석 매장량은 세계에서 가장 풍부하지. 모암은 아주 단단해서 거기서 유리 원석을 분리해 내는 건 고된 @일#이야. 힘들지만 정직하고 보수도 좋은 일이지.",
+   "field_sha256": "b9a7cbe70b256c99997fc93b02a154ab82ea54b7fcc1e0a787c6e8b2a95ca34b",
+   "expected_field_sha256": "9b88f3002cd5d211bf7693e6b792e7f359ac37dd262283ea97a3a5830234efab"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1355828498253169950",
+   "field": "NAME",
+   "replacement": "나는 @유리 원석# 광부야. 바덴펠의 유리 원석 매장량은 세계에서 가장 풍부하지. 모암은 아주 단단해서 거기서 유리 원석을 분리해 내는 건 고된 @일#이야. 힘들지만 정직하고 보수도 좋은 일이지.",
+   "field_sha256": "b9a7cbe70b256c99997fc93b02a154ab82ea54b7fcc1e0a787c6e8b2a95ca34b",
+   "expected_field_sha256": "9b88f3002cd5d211bf7693e6b792e7f359ac37dd262283ea97a3a5830234efab"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "62574413954430380",
+   "field": "NAME",
+   "replacement": "나는 @유리 원석# 광부야. 바덴펠의 유리 원석 매장량은 세계에서 가장 풍부하지. 모암은 아주 단단해서 거기서 유리 원석을 분리해 내는 건 고된 @일#이야. 힘들지만 정직하고 보수도 좋은 일이지.",
+   "field_sha256": "b9a7cbe70b256c99997fc93b02a154ab82ea54b7fcc1e0a787c6e8b2a95ca34b",
+   "expected_field_sha256": "9b88f3002cd5d211bf7693e6b792e7f359ac37dd262283ea97a3a5830234efab"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "3007129147148118394",
+   "field": "NAME",
+   "replacement": "나는 에보니 광부야. 바덴펠의 @에보니 원석# 매장량은 세계에서 가장 풍부하지. 모암은 아주 단단해서 거기서 에보니를 분리해 내는 건 고된 @일#이야. 힘들지만 정직하고 보수도 좋은 일이지.",
+   "field_sha256": "d31ae08aa61a983dfb0e7b88d7cb3fac2e561965372e7115077df1ef41550c07",
+   "expected_field_sha256": "b236dd3279f3f76852c972533a32dd168a4445faf453a13c1f0f2527b3395262"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "7904141651723131517",
+   "field": "NAME",
+   "replacement": "나는 에보니 광부야. 바덴펠의 @에보니 원석# 매장량은 세계에서 가장 풍부하지. 모암은 아주 단단해서 거기서 에보니를 분리해 내는 건 고된 @일#이야. 힘들지만 정직하고 보수도 좋은 일이지.",
+   "field_sha256": "d31ae08aa61a983dfb0e7b88d7cb3fac2e561965372e7115077df1ef41550c07",
+   "expected_field_sha256": "b236dd3279f3f76852c972533a32dd168a4445faf453a13c1f0f2527b3395262"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "3733319221431918956",
+   "field": "NAME",
+   "replacement": "나는 에보니 광부야. 바덴펠의 @에보니 원석# 매장량은 세계에서 가장 풍부하지. 모암은 아주 단단해서 거기서 에보니를 분리해 내는 건 고된 @일#이야. 힘들지만 정직하고 보수도 좋은 일이지.",
+   "field_sha256": "d31ae08aa61a983dfb0e7b88d7cb3fac2e561965372e7115077df1ef41550c07",
+   "expected_field_sha256": "b236dd3279f3f76852c972533a32dd168a4445faf453a13c1f0f2527b3395262"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "26398194863049722468",
+   "field": "NAME",
+   "replacement": "흘라알루 가문의 @대종사#님, 무엇을 도와드릴까요?",
+   "field_sha256": "ba646ff01b80fedd24e72e724815952e6293b1c8d38eb4ce17d06b1bb9de2677",
+   "expected_field_sha256": "7fe0fedd5c8a7a80d4d97afb5d60b6b22ec19cd40d6e4ba9f29d0fdf73328797"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "14339132072887622988",
+   "field": "NAME",
+   "replacement": "흘라알루 가문의 @대종사#님, 무엇을 도와드릴까요?",
+   "field_sha256": "ba646ff01b80fedd24e72e724815952e6293b1c8d38eb4ce17d06b1bb9de2677",
+   "expected_field_sha256": "7fe0fedd5c8a7a80d4d97afb5d60b6b22ec19cd40d6e4ba9f29d0fdf73328797"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "29237631111241",
+   "field": "NAME",
+   "replacement": "흘라알루 가문의 @대종사#님, 무엇을 도와드릴까요?",
+   "field_sha256": "ba646ff01b80fedd24e72e724815952e6293b1c8d38eb4ce17d06b1bb9de2677",
+   "expected_field_sha256": "7fe0fedd5c8a7a80d4d97afb5d60b6b22ec19cd40d6e4ba9f29d0fdf73328797"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "27075186931349215439",
+   "field": "NAME",
+   "replacement": "흘라알루 가문의 @대종사#님, 무엇을 도와드릴까요?",
+   "field_sha256": "ba646ff01b80fedd24e72e724815952e6293b1c8d38eb4ce17d06b1bb9de2677",
+   "expected_field_sha256": "7fe0fedd5c8a7a80d4d97afb5d60b6b22ec19cd40d6e4ba9f29d0fdf73328797"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "123094218728210030",
+   "field": "NAME",
+   "replacement": "내 친구 피에르네트테 벨룰레가 @은#제 그릇을 도둑맞았어요. 이게 바로 그 그릇일 거예요. 피에르네트테를 찾아가 이야기해야 해요. 익숙한 지형지물에서 출발하는 게 좋겠군요. 비벡 @외지인 지구의# 북쪽 입구 말이에요. 외지인 지구로 이어지는 다리에서 정북쪽으로 가면 석호를 가로지르는 동서 방향의 밧줄다리가 있어요. 다리를 건너 동쪽으로 간 뒤, 북쪽으로 향하는 길을 따라가세요. 왼쪽에 닐레라의 농가가 보일 것이고, 그다음 북쪽 집이 피에르네트테의 농가예요.",
+   "field_sha256": "5081825b26ebc1535034e0cfaa89bbf7c730dbfeb9cc8b1d410e8f82932f6a4e",
+   "expected_field_sha256": "2f1a8199f028207ce133340a7596ce414ad8a3668cc0ea85ba69d41fa327c967"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "9112453313103287",
+   "field": "NAME",
+   "replacement": "남편이 선물 받은 @은#제 그릇이 최근 집에서 사라졌어요. 무슨 일이 있었는지 아시나요?",
+   "field_sha256": "f7dea29a9fd6df51e0a92071cc1ee008584ebb2dcd9db9647c45de8adea1794b",
+   "expected_field_sha256": "ef284237f887e0b0a2bb42841ff7eafa362b62a3e59c444d774b1e17aad5d911"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "3011421638310527707",
+   "field": "NAME",
+   "replacement": "서부에서는 군단에 공급하기 위해 값싼 철제-강철-@은#제 중갑을 대량 생산하며, 많은 이들이 그 사용법을 배웁니다. 동부에서는 뛰어난 에보니와 데이드릭 중갑이 너무 비싸 귀족 가문만 사용할 수 있습니다. 에보니와 데이드릭 갑옷 한 벌은 대대로 물려주며, 대가문 귀족 개인 재산의 상당 부분을 차지합니다.",
+   "field_sha256": "1913904a5577f2e5b0c50b45a52532e948b87ebe3bf7a84d98f0e6789c16f803",
+   "expected_field_sha256": "f5ca04d8d70c6d2ee6f4a4f803662ed5137043ba27b9a12df8f74b131eb244b4"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1796146812115820063",
+   "field": "NAME",
+   "replacement": "서부에서는 군단에 공급하기 위해 값싼 철제-강철-@은#제 중갑을 대량 생산하며, 많은 이들이 그 사용법을 배웁니다. 동부에서는 뛰어난 에보니와 데이드릭 중갑이 너무 비싸 귀족 가문만 사용할 수 있습니다. 에보니와 데이드릭 갑옷 한 벌은 대대로 물려주며, 대가문 귀족 개인 재산의 상당 부분을 차지합니다.",
+   "field_sha256": "1913904a5577f2e5b0c50b45a52532e948b87ebe3bf7a84d98f0e6789c16f803",
+   "expected_field_sha256": "f5ca04d8d70c6d2ee6f4a4f803662ed5137043ba27b9a12df8f74b131eb244b4"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "228559111152502468",
+   "field": "NAME",
+   "replacement": "서부에서는 군단에 공급하기 위해 값싼 철제-강철-@은#제 중갑을 대량 생산하며, 많은 이들이 그 사용법을 배웁니다. 동부에서는 뛰어난 에보니와 데이드릭 중갑이 너무 비싸 귀족 가문만 사용할 수 있습니다. 에보니와 데이드릭 갑옷 한 벌은 대대로 물려주며, 대가문 귀족 개인 재산의 상당 부분을 차지합니다.",
+   "field_sha256": "1913904a5577f2e5b0c50b45a52532e948b87ebe3bf7a84d98f0e6789c16f803",
+   "expected_field_sha256": "f5ca04d8d70c6d2ee6f4a4f803662ed5137043ba27b9a12df8f74b131eb244b4"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "10202180523024431080",
+   "field": "NAME",
+   "replacement": "서부에서는 군단에 공급하기 위해 값싼 철제-강철-@은#제 중갑을 대량 생산하며, 많은 이들이 그 사용법을 배웁니다. 동부에서는 뛰어난 에보니와 데이드릭 중갑이 너무 비싸 귀족 가문만 사용할 수 있습니다. 에보니와 데이드릭 갑옷 한 벌은 대대로 물려주며, 대가문 귀족 개인 재산의 상당 부분을 차지합니다.",
+   "field_sha256": "1913904a5577f2e5b0c50b45a52532e948b87ebe3bf7a84d98f0e6789c16f803",
+   "expected_field_sha256": "f5ca04d8d70c6d2ee6f4a4f803662ed5137043ba27b9a12df8f74b131eb244b4"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "39845081645223018",
+   "field": "NAME",
+   "replacement": "서부에서는 군단에 공급하기 위해 값싼 철제-강철-@은#제 중갑을 대량 생산하며, 많은 이들이 그 사용법을 배웁니다. 동부에서는 뛰어난 에보니와 데이드릭 중갑이 너무 비싸 귀족 가문만 사용할 수 있습니다. 에보니와 데이드릭 갑옷 한 벌은 대대로 물려주며, 대가문 귀족 개인 재산의 상당 부분을 차지합니다.",
+   "field_sha256": "1913904a5577f2e5b0c50b45a52532e948b87ebe3bf7a84d98f0e6789c16f803",
+   "expected_field_sha256": "f5ca04d8d70c6d2ee6f4a4f803662ed5137043ba27b9a12df8f74b131eb244b4"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "215132642762111537",
+   "field": "NAME",
+   "replacement": "서부에서는 군단에 공급하기 위해 값싼 철제-강철-@은#제 중갑을 대량 생산하며, 많은 이들이 그 사용법을 배웁니다. 동부에서는 뛰어난 에보니와 데이드릭 중갑이 너무 비싸 귀족 가문만 사용할 수 있습니다. 에보니와 데이드릭 갑옷 한 벌은 대대로 물려주며, 대가문 귀족 개인 재산의 상당 부분을 차지합니다.",
+   "field_sha256": "1913904a5577f2e5b0c50b45a52532e948b87ebe3bf7a84d98f0e6789c16f803",
+   "expected_field_sha256": "f5ca04d8d70c6d2ee6f4a4f803662ed5137043ba27b9a12df8f74b131eb244b4"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1647324345213796668",
+   "field": "NAME",
+   "replacement": "모로윈드에서 널리 쓰이는 무기는 재료와 제작법에 따라 분류할 수 있습니다. 가치와 효용이 대체로 낮은 것부터 높은 것까지 나열하면 키틴, 철, 강철, @은#, 드웨머, 노드식, 글래스, 에보니, 데이드릭입니다.",
+   "field_sha256": "91520aa778bb39022670afb0f2f54e55843653a8ffdfc166fc72ac303b447025",
+   "expected_field_sha256": "aed24698d4230011858570672992a06c42649fa81f1e71f4a738d66549b43d99"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "178572816586007806",
+   "field": "NAME",
+   "replacement": "...호르마도르 안에서 말이야. 큰 것들. 거미 때문에 큰 게 필요했지. 뭐? 거미? 듣고 있니? 거미라고. 내가 그렇게 말했잖아. 큰 것들. 그러니 큰 호타토르가 필요해. 우리 것은 강철로 만들고 @은#으로 도금했지. 키어-조가 닦곤 했어. 귀여운 작은 고양이였지. 아주 조그마할 때부터 길렀어. 물론 이제는 없어. 픽 죽었지. 늙으면 새것을 구해야 하잖니. 새것은 예전 것만 못하지만 어쩌겠어. 아! 거기 있었구나, %PCName! 네 이름이 뭐였더라? 내 말 듣고 있니?",
+   "field_sha256": "36f23861c8328cc284544ec832a32a965539461c54db7a5d44f7d051c2b12641",
+   "expected_field_sha256": "172c429d41a296556bdaf463cb8e282956423c0efb82bfd797f21a468770f6ec"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "28323314802647026673",
+   "field": "NAME",
+   "replacement": "발라다스가 평의회에 가입할 것이고, 약속대로 내가 자네의 후원자가 되겠네. @후원#자가 피후원자에게 주는 전통적인 선물인 이 평화의 @은#제 지팡이를 받게. 이제 자네는 텔바니 가문의 내 @대변인#이며, 그 @계급에 따르는 모든# 의무와 특권을 지니게 되었네.",
+   "field_sha256": "9470f5d962742255725a1094957e9f3684eb3f6b642c91df7d0bae958c2b0166",
+   "expected_field_sha256": "0c00d36f1189e8e4eb14a7aeee72a00b0e7ed36682867e71aaee85f3c288b4ed"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "3078911023292535132",
+   "field": "NAME",
+   "replacement": "항상 표적을 잘 관찰하고, 훔치기 전에 그자가 가진 것을 꼼꼼히 파악해. 번쩍이는 @은#제 클레이모어에서 눈을 떼지 못하고 있다면, 네가 빛바랜 수리검 몇 개를 주머니에 넣어도 알아채지 못할 거야.",
+   "field_sha256": "e9bbd724a571de776d35f3f47a0f14cb006b0d0afadafc82baa75d5ba40ed5f7",
+   "expected_field_sha256": "3d54dc1cc79b5b96b3cb2b4072d3ad40a37e6f33e92ac77823b714a6645b5ac5"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "331320671528726561",
+   "field": "NAME",
+   "replacement": "드웨머 유령은 버려진 고대 드웨머 유적에서 나타납니다. 공격적이고 위험하지만, 드웨머의 망령이 필멸의 세계에서 추방된 뒤 남는 얇은 잔여물인 엑토플라즘은 약간의 마법적 성질을 지닌 희귀하고 값비싼 물질입니다. 일반 무기는 이들에게 해를 입히지 못하며, @마법이 부여된# 무기나 @은#제 무기, 치명적인 주문만 효과가 있습니다.",
+   "field_sha256": "66866468457d7352f77d7b2cc4a2f6b9c60f4057c32a11d8d1b4371b1cc3ae2b",
+   "expected_field_sha256": "db1a7e19c99e6a987f5b73523cf3cfdfe3b27097ab367512cc0e3602c58f294f"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1909824031193486279",
+   "field": "NAME",
+   "replacement": "드웨머 유령은 버려진 고대 드웨머 유적에서 나타납니다. 공격적이고 위험하지만, 드웨머의 망령이 필멸의 세계에서 추방된 뒤 남는 얇은 잔여물인 엑토플라즘은 약간의 마법적 성질을 지닌 희귀하고 값비싼 물질입니다. 일반 무기는 이들에게 해를 입히지 못하며, @마법이 부여된# 무기나 @은#제 무기, 치명적인 주문만 효과가 있습니다.",
+   "field_sha256": "66866468457d7352f77d7b2cc4a2f6b9c60f4057c32a11d8d1b4371b1cc3ae2b",
+   "expected_field_sha256": "db1a7e19c99e6a987f5b73523cf3cfdfe3b27097ab367512cc0e3602c58f294f"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "5188133802423611525",
+   "field": "NAME",
+   "replacement": "중갑 분야는 철, 강철, @은#, 에보니, 데이드릭 @양식의 방어구를 연구하고# 숙달하는 학문이다. 어떤 양식의 방어구든 효과적으로 사용하려면 착용자가 훈련과 단련을 거쳐 사용에 숙련되어야 한다.",
+   "field_sha256": "99e8bd2dfd865250b32e0b9fb768032f14ef16a3367836eb668f0d27cc12c5dc",
+   "expected_field_sha256": "2fa2b4fc541118a86a8c3a0be20903b76fd30ce67336afc7d6d7a32c84a6ab0d"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "17585208732668524324",
+   "field": "NAME",
+   "replacement": "파베스 안데스가 무사하다니 다행이군. 이 일로 레도란 가문이 또다시 어리석은 결정을 내리지 않게 되길 바라네. 바덴펠에는 세 대가문 모두가 차지할 땅이 충분하니까. 자네를 위해 전쟁의 @은#제 지팡이를 준비했네. 텔바니 가문의 또 다른 전통적인 선물이지.",
+   "field_sha256": "319dcb5fc5cd08d8f750b8f7c1db1532f0b13359d35a3a505135f120ba31c0aa",
+   "expected_field_sha256": "47ea6a7d6edc3d3a7bd8690e0ecee13b0dce3f1fa400e59bde6b6a78a27e3e33"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "26941327052309030909",
+   "field": "NAME",
+   "replacement": "귀금속인 @은#이 마법적-초자연적 생물의 살에 신비한 영향을 미치기 때문에 고급 강철에 은을 입히거나 은세공을 한다. 부유한 귀족과 무뢰배들도 독특하고 우아한 멋을 내기 위해 이런 무기를 차고 다닌다.",
+   "field_sha256": "6d61b6c61f34012a9f755847e0a77d299a436fd6a46e5fe67b2c421b8bf9353c",
+   "expected_field_sha256": "08d34227c9d8484d6a7a3a75fd45965520c6d43b2c5eeb68ed56606ca7d0dcd0"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1588528929105317599",
+   "field": "NAME",
+   "replacement": "제가 당신의 대변인이 되면, 당신은 제 @후원#자가 됩니다. 제게 평화의 @은#제 지팡이를 주셔야 합니다.",
+   "field_sha256": "07c7c060e59b895083458ca7f761ed5ab4d06983de0e138bf2a9c735bcece520",
+   "expected_field_sha256": "4ad23b78b62fc2ebc02113d48875b35a97f70babbecb53a208498b7bf66ad0ed"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "116874561303526186",
+   "field": "NAME",
+   "replacement": "제가 당신의 대변인이 되면, 당신은 제 @후원#자가 됩니다. 제게 평화의 @은#제 지팡이를 주셔야 합니다.",
+   "field_sha256": "07c7c060e59b895083458ca7f761ed5ab4d06983de0e138bf2a9c735bcece520",
+   "expected_field_sha256": "4ad23b78b62fc2ebc02113d48875b35a97f70babbecb53a208498b7bf66ad0ed"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1125777901054427463",
+   "field": "NAME",
+   "replacement": "그럼 가능한 한 빨리 가져다주게. 이 일은 무엇보다 시급해. 천은 자줏빛이고 옆면에 다이아몬드 무늬가 있으며, 물주전자는 @은#제라는 걸 기억하게.",
+   "field_sha256": "aa429052bc682e45fcc1305a32513b2e3d37eb1b88a5ec0027fc993e14222d4a",
+   "expected_field_sha256": "5db027c2faa1bc387d7d92f34c77b72f3c2bb3288e13508c5e44dcd7cdda94a0"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "29562822124522031",
+   "field": "NAME",
+   "replacement": "멋지군! 지금 내 제국 수집품에는 두 가지 물건이 필요해. 첫째는 @제국#식 쥐털 천 한 필이야. 자줏빛이고 옆면에 다이아몬드 무늬가 있어서 쉽게 알아볼 수 있지. 둘째는 결을 낸 @은#제 물주전자야. 이 두 물건을 구한 뒤 돌아오게.",
+   "field_sha256": "4d2451fe29fafab23d51785253f4b7c683728ba997242661fa9586fb994c50b2",
+   "expected_field_sha256": "f5dfa246f92fc9881e5a1705926a4d8d108b4ff0d866b797eefcff7bca102a88"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "1750236642132030573",
+   "field": "NAME",
+   "replacement": "광전사를 죽여 그 무기를 빼앗는 것만으로도 가치가 있을 때가 있어. 어떤 @자들은 적에게# @추가 피해를# 주는 @마법이# 깃든 특별한 @은#제 칼날을 즐겨 쓰지.",
+   "field_sha256": "7cca41ca136ddb1ef8118f17d867137b35567a74baeaf033933e39f59b4e7397",
+   "expected_field_sha256": "4496f9bd9c8ab4b8fc01b49167161d876779f91b7cf2472d3c2ce7f1b5d9cba8"
+  },
+  {
+   "record_type": "INFO",
+   "record_id": "12662772236445636",
+   "field": "NAME",
+   "replacement": "광전사를 죽여 그 무기를 빼앗는 것만으로도 가치가 있을 때가 있어. 어떤 @자들은 적에게# @추가 피해를# 주는 @마법이# 깃든 특별한 @은#제 칼날을 즐겨 쓰지.",
+   "field_sha256": "7cca41ca136ddb1ef8118f17d867137b35567a74baeaf033933e39f59b4e7397",
+   "expected_field_sha256": "4496f9bd9c8ab4b8fc01b49167161d876779f91b7cf2472d3c2ce7f1b5d9cba8"
+  }
+ ],
+ "sidecars": {
+  "mrk": {
+   "source_sha256": "6a987060b90812631726d456c641d0067f67e8caee01fde41288c083aa143f93",
+   "append": [
+    [
+     "말",
+     "말"
+    ],
+    [
+     "은",
+     "은"
+    ]
+   ],
+   "expected_sha256": "73272baf6bbec305b832f571cd77884bb9ed35c5ec1c472404a73d15bf2e7108"
+  },
+  "top": {
+   "source_sha256": "a35c31c28009dc1f24566cf04c24f983e077e08fd0cea84c5dbf9e7d844542eb",
+   "append": [
+    [
+     "말*",
+     "말"
+    ],
+    [
+     "남은 대금",
+     "연체 대금"
+    ],
+    [
+     "도와주세요",
+     "도와줘"
+    ]
+   ],
+   "expected_sha256": "9d0b4f96dbc5654502720c364021c93348d08818328f77b6503e600b3e153f95"
+  },
+  "dsp": {
+   "lines": [
+    [
+     "말",
+     "말"
+    ],
+    [
+     "은",
+     "은"
+    ]
+   ],
+   "expected_sha256": "f6ff5ab98d7af0510daed7642509c7a3a791d3a6c8f01c04834d62ad52856b5a"
+  }
+ },
+ "expected_esp_sha256": "5fe5fe7abd131669bb3dd8b95513936cf4d9dcb2d92368a7abb134af3a277e4d"
+}

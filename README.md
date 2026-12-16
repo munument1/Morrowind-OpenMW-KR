@@ -122,9 +122,16 @@ OpenMW 0.51.0에서 Morrowind를 한국어로 실행하는 Windows x64 엔진·�
 
 [Project Cyrodiil·Skyrim Home of the Nords 호환 ESM kr0.1 번역 데이터 및 검증](translations/openmw-kr/rebirth-compat/7.2/README.md)를 제공합니다. 번역된 동일 이름의 ESM 덮어쓰기 ZIP은 **Nexus의 Morrowind Rebirth 한국어판 Optional Files에 수동 배포**하는 방식이며 GitHub에는 번역 데이터만 저장합니다. **Tamriel Rebuilt와 Morrowind Rebirth 사이의 호환성이 해결된 것은 아닙니다.** 해당 원본 Rebirth 7.2 패키지에는 TR 전용 호환 패치가 없습니다.
 
-## Android
+## Android 설치 (OpenMW Android 0.51.0-24 이상)
 
-**KR12.6 Windows 통합 ZIP은 Windows x64 전용**입니다. Android APK나 Android용 엔진 실행 파일은 ZIP에 포함되지 않습니다. 수정한 ESP/TOP 데이터는 Android에도 공통으로 적용할 수 있는 후보이지만, `keywordsearch.cpp`의 네이티브 변경은 Android 엔진을 별도로 재빌드·검증해야 합니다. [GitHub Releases](https://github.com/munument1/Morrowind-OpenMW-KR/releases)에서 Android용 자산이 명시된 릴리스만 선택하세요.
+**APK는 [공식 OpenMW Android 0.51.0-24](https://github.com/Andiweli/OpenMW-Android/releases/tag/0.51.0-24) 이상을 사용하세요.** 이 버전부터 APK가 한글 폰트와 OpenMW 자체 메뉴 번역을 제공합니다. 모로윈드의 대사·책·저널 번역과 정품 게임 데이터는 APK에 포함되지 않습니다.
+
+1. 정품 모로윈드 데이터가 있는 폴더를 Android 런처에서 지정합니다.
+2. 한국어 통합 ZIP(KR13.2.4 배포 시 해당 ZIP)에서 `payload/mods/Morrowind_Korean_ReTranslation` 폴더 **전체**를 복사하고, OpenMW 데이터 경로로 추가합니다. `.esp`뿐 아니라 같은 폴더의 보조 파일도 함께 둡니다. Windows 실행 파일·설치기·별도 폰트는 복사하지 않습니다.
+3. 기존 Android 한패와 중복으로 켜지 말고, `Morrowind_Korean_ReTranslation.esp`를 원본 플러그인 뒤에 활성화합니다.
+4. 런처의 **게임 설정 → 고급 → 언어**에서 **Korean game text**를 켜고, **UTF-8 plugins**에서 번역 ESP를 선택합니다. `Morrowind.esm` 등 원본 플러그인의 인코딩은 기존 설정을 유지합니다.
+
+공식 0.51.0-24에서 사용자 실기로 한글 표시를 확인했습니다. KR13.2.4 ZIP의 번역 폴더를 적용한 조합과 전체 대사·책·저널 동작은 별도 실기 검증이 필요합니다. 기존 Android 배포 파일은 구버전 사용자를 위해 그대로 둡니다.
 
 ## 개발자: 한국어 OpenMW 패치
 

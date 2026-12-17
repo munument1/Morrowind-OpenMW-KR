@@ -1,4 +1,4 @@
-"""Offline checks for the eight-package manual Nexus publication workflow."""
+"""Offline checks for the manual single-file Nexus publication workflow and its pinned targets."""
 from pathlib import Path
 import json
 import re
@@ -25,50 +25,65 @@ class NexusKR13WorkflowTests(unittest.TestCase):
         cls.source = (ROOT / '.github/workflows/publish-kr13-nexus.yml').read_text(encoding='utf-8')
         cls.yml = yaml.safe_load(cls.source)
         cls.events = cls.yml.get('on', cls.yml.get(True))
-        cls.preflight = cls.yml['jobs']['preflight']
-        cls.upload = cls.yml['jobs']['upload-owned']
+        cls.job = cls.yml['jobs']['publish']
+        cls.matrix = cls.job['strategy']['matrix']['include']
+        cls.steps = cls.job['steps']
         cls.pins = json.loads(nexus.PINS.read_text(encoding='utf-8'))['files']
+
+    def step(self, prefix):
+        return next(s for s in self.steps if s.get('name', '').startswith(prefix))
 
     def test_manual_only_and_read_only_permissions(self):
         self.assertEqual(set(self.events), {'workflow_dispatch'})
         self.assertIs(self.events['workflow_dispatch']['inputs']['dry_run']['default'], True)
-        self.assertEqual(self.yml['permissions'], {'contents': 'read', 'actions': 'read'})
+        self.assertEqual(self.yml['permissions'], {'contents': 'read'})
         self.assertEqual(self.yml['concurrency'], {'group': 'nexus-publish', 'cancel-in-progress': False})
-        self.assertEqual(self.upload['if'], '${{ inputs.dry_run == false }}')
-        self.assertEqual(self.upload['needs'], 'preflight')
+        self.assertEqual(list(self.yml['jobs']), ['publish'])
+        self.assertIs(self.steps[0]['with']['persist-credentials'], False)
 
-    def test_exact_eight_groups_exclude_android(self):
+    def test_pinned_targets_exclude_android(self):
         expected = {(60496, '8110335'), (60844, '8296179'), (60845, '8296167'),
                     (60846, '8296161'), (60847, '8296155'), (60805, '8296377'),
                     (60805, '8257641'), (60826, '8280147')}
         self.assertEqual(nexus.TARGETS, expected)
         self.assertEqual({(r['mod_id'], r['group']) for r in self.pins}, expected)
-        self.assertEqual(len(self.pins), 8)
         self.assertNotIn(nexus.ANDROID_GROUP, {r['group'] for r in self.pins})
         self.assertTrue(all(r['uid'] == str((100 << 32) + r['mod_id']) for r in self.pins))
 
-    def test_matrix_and_artifact_names_cover_exact_approved_assets(self):
-        matrix = self.upload['strategy']['matrix']['include']
-        self.assertEqual({(r['mod'], r['asset']) for r in matrix},
-                         {(r['mod_id'], r['asset']) for r in self.pins})
-        self.assertEqual(len(matrix), 8)
-        self.assertEqual(len({str(r['key']) for r in matrix}), 8)
-        artifacts = {r['with']['name']: r['with']['path'] for r in self.preflight['steps']
-                     if r.get('uses', '').startswith('actions/upload-artifact')}
-        for row in matrix:
-            self.assertEqual(artifacts['issue71-' + str(row['key'])], 'dist/' + row['asset'])
-        self.assertEqual(self.upload['strategy']['max-parallel'], 2)
+    def test_matrix_rows_are_pinned_owned_targets(self):
+        self.assertTrue(self.matrix)
+        for row in self.matrix:
+            self.assertIn((int(row['mod']), str(row['group'])), nexus.TARGETS)
+            self.assertNotEqual(str(row['group']), nexus.ANDROID_GROUP)
+            self.assertEqual(row['uid'], str((100 << 32) + int(row['mod'])))
+            self.assertRegex(row['sha256'], r'^[0-9a-f]{64}$')
+            self.assertGreater(int(row['bytes']), 0)
+            self.assertTrue(row['asset'].endswith('.zip'))
+            self.assertIn(row['version'], row['asset'])
 
-    def test_verified_gate_is_the_only_upload_target_source(self):
-        step = next(s for s in self.upload['steps'] if s.get('uses', '').startswith('Nexus-Mods/'))
+    def test_download_checks_hash_size_and_zip(self):
+        run = self.step('Download and verify')['run']
+        self.assertIn('gh release download', run)
+        self.assertIn('sha256sum --check', run)
+        self.assertIn('stat -c %s', run)
+        self.assertIn('python3 -m zipfile --test', run)
+
+    def test_upload_only_after_gate_and_not_on_dry_run(self):
+        uploads = [s for s in self.steps if s.get('uses', '').startswith('Nexus-Mods/')]
+        self.assertEqual(len(uploads), 1)
+        step = uploads[0]
         self.assertEqual(step['uses'], ACTION)
-        self.assertEqual(step['if'], "steps.gate.outputs.upload == 'true'")
-        for key, output in (('file_id', 'group'), ('version', 'version'), ('category', 'category'),
-                            ('primary_mod_manager_download', 'primary'), ('update_mod_version', 'primary')):
-            self.assertEqual(step['with'][key], '${{ steps.gate.outputs.' + output + ' }}')
-        gate = next(s for s in self.upload['steps'] if s.get('id') == 'gate')
-        self.assertIn('publish_issue71_nexus.py gate', gate['run'])
-        self.assertTrue(any('publish_issue71_nexus.py readback' in s.get('run', '') for s in self.upload['steps']))
+        self.assertEqual(step['if'], "${{ !inputs.dry_run && steps.gate.outputs.upload == 'true' }}")
+        self.assertEqual(step['with']['file_id'], '${{ matrix.group }}')
+        self.assertEqual(step['with']['version'], '${{ matrix.version }}')
+        self.assertEqual(step['with']['api_key'], '${{ secrets.NEXUSMODS_API_KEY }}')
+        gate = next(s for s in self.steps if s.get('id') == 'gate')
+        self.assertIn('existing = target(row)', gate['run'])
+        self.assertIn('readback(row)', gate['run'])
+        self.assertLess(self.steps.index(gate), self.steps.index(step))
+        confirm = self.step('Confirm uploaded')
+        self.assertEqual(confirm['if'], '${{ !inputs.dry_run }}')
+        self.assertIn('readback(row)', confirm['run'])
 
     def test_rebirth_main_and_optional_flags_are_independent(self):
         for group, category, primary in (('8257641', 'main', 'true'), ('8296377', 'optional', 'false')):
@@ -83,13 +98,6 @@ class NexusKR13WorkflowTests(unittest.TestCase):
                 self.assertEqual(values['group'], group)
                 self.assertEqual(values['category'], category)
                 self.assertEqual(values['primary'], primary)
-
-    def test_final_readback_requires_uploads_and_checks_android(self):
-        final = self.yml['jobs']['final-readback']
-        self.assertEqual(set(final['needs']), {'preflight', 'upload-owned'})
-        self.assertEqual(final['if'], '${{ inputs.dry_run == false }}')
-        self.assertTrue(any('publish_issue71_nexus.py final' in s.get('run', '') for s in final['steps']))
-        self.assertIn('publish_issue71_nexus.py preflight --armed', self.source)
 
     def test_all_embedded_python_compiles(self):
         programs = []

@@ -1,4 +1,4 @@
-"""Offline checks for the manual single-file Nexus publication workflow and its pinned targets."""
+"""Offline checks for the manual Windows and PFP Nexus workflow and its pinned targets."""
 from pathlib import Path
 import json
 import re
@@ -51,7 +51,9 @@ class NexusKR13WorkflowTests(unittest.TestCase):
         self.assertTrue(all(r['uid'] == str((100 << 32) + r['mod_id']) for r in self.pins))
 
     def test_matrix_rows_are_pinned_owned_targets(self):
-        self.assertTrue(self.matrix)
+        self.assertEqual(len(self.matrix), 2)
+        self.assertEqual({(int(row['mod']), str(row['group'])) for row in self.matrix},
+                         {(60496, '8110335'), (60826, '8280147')})
         for row in self.matrix:
             self.assertIn((int(row['mod']), str(row['group'])), nexus.TARGETS)
             self.assertNotEqual(str(row['group']), nexus.ANDROID_GROUP)
@@ -67,6 +69,8 @@ class NexusKR13WorkflowTests(unittest.TestCase):
         self.assertIn('sha256sum --check', run)
         self.assertIn('stat -c %s', run)
         self.assertIn('python3 -m zipfile --test', run)
+        self.assertIn('NEXUS-PUBLICATION-PLAN.json', run)
+        self.assertIn('row not in plan', self.step('Verify existing')['run'])
 
     def test_upload_only_after_gate_and_not_on_dry_run(self):
         uploads = [s for s in self.steps if s.get('uses', '').startswith('Nexus-Mods/')]

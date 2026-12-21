@@ -1,0 +1,1036 @@
+{
+  "core": {
+    "edits": [
+      {
+        "parent": "greeting 5",
+        "info": "3222913824823928800",
+        "actor": "pemenie",
+        "source": "cdd2e43579820952fc9f55c9c26ec29a3018c3fb0107ebde73067453b02386d5",
+        "text": "이봐! 그래, 너 말이야. @거래 하나 해 볼# 생각 없어?",
+        "result_sha256": "bd67263e7390afbe847c91175f58f20e11e8c8811fc6885054344cb2d94916e6"
+      },
+      {
+        "parent": "greeting 5",
+        "info": "193828369253821624",
+        "actor": "gadayn andarys",
+        "source": "00f6b1e44dec555ee3834e4598e624986ed9acf00b983144b46539c23ffb2415",
+        "text": "물약은 @에랄딜에게 전해 줬어#?",
+        "result_sha256": "491d0641489632f534e364c9ff5074f2db4ed06655eacf588bed486939110c5e"
+      },
+      {
+        "parent": "다섯 번째 시련",
+        "info": "6591144992537117246",
+        "actor": "sul-matuul",
+        "source": "9c22a5b63d6defbdd6680d541754db2851c68e1a9319e4d86db93182f42e99cb",
+        "text": "다섯 번째 시련은 애쉬랜더의 네 부족을 네레바린 아래 하나로 모으는 것이다. 그들은 자존심과 부족 간의 다툼을 내려놓고 함께 다고스 우르의 @황폐병\u007f# 군세에 맞서야 한다. 우르실라쿠는 너를 네레바린으로 지명하겠지만, 너는 다른 부족들도 살펴야 한다. 온순한 아헤무사, 교활한 자이나브, 전쟁을 좋아하는 에라베님순 말이다. 그들은 우르실라쿠만큼 선뜻 @네레바린을 지명하지# 않을 수도 있다.",
+        "result_sha256": "1a3c51d427ba6329e374d2fb0379df38cbccd0d689cb57581b2847939124267a"
+      },
+      {
+        "parent": "greeting 1",
+        "info": "45853406240032362",
+        "actor": "svenja_outside",
+        "source": "d9e048ba0d5c79bdb4f046f502acb961f972958ba976b6c18be5c9ba03dfe9ed",
+        "text": "미안하지만, %PCClass, @벌꿀주 회관은 아무도 들어갈# 수 없습니다. 지금은.... 잠깐... 당신이 @우디르프릭테#의 심장을 들고 있군요! 정말입니까? 그 흉악한 짐승을 죽였습니까? 신들이시여, 당신은 진정 노래로 기릴 만한 전사입니다! 그 심장을 제게 주십시오. @벌꿀주# 회관을 정비하고 전투의 잔해를 치운 뒤 우디르프릭테의 심장을 @시르스크#의 받침대에 올려놓겠습니다. 족장으로 인정받기 전에 완수해야 할 @일이 한 가지 더# 남았습니다.",
+        "result_sha256": "589530f2a08cbdda2d59b7ce1fc40b5b147b4aac14f0eb178b9f419941a89437"
+      },
+      {
+        "parent": "소븐가르드",
+        "info": "17412198991974029172",
+        "actor": "ulfgar the unending",
+        "source": "02ecc728d3557a2b8501bdd225bd68373112b2847b42e191da78b350ae2b1fc5",
+        "text": "@소븐가르드#는 쇼르 신이 용맹한 자들에게 선물로 세운 요새의 이름이네. @노드#가 소븐가르드로 통하는 숨겨진 입구를 찾으면 @벌꿀주#가 가득한 전당에서 영원히 살 수 있다고 하지! 우리가 하던 탐험이 바로 그것을 찾는 일이었네. 그림켈이 우리를 배신하고 모두 돌로 만들려 한 이유도 그것이었지. 그는 소븐가르드로 통하는 자기만의 마법 차원문을 만들려 했어. 이제 그림켈은 죽었고 내 친구들도 죽었네. 그리고 나는... 나는 @우리의 탐험에 실패했어#!",
+        "result_sha256": "1856044d3e3e89125ade7d39b6ed957d363bafaaad2c89219a2a8755c2ef97f4"
+      },
+      {
+        "parent": "중상모략",
+        "info": "31271189752450227846",
+        "actor": "frald the white",
+        "source": "c44e6a18be3c6e16239122d669932a8e349af05cc871f6f54326fc7badac62b2",
+        "text": "중상모략을 퍼뜨리는 자는 @비벡\u007f# @사법청#의 @오디네이터# 수린 아토네스일세. 그를 찾아 거짓말하는 입을 피로 막게.",
+        "result_sha256": "b15bcdaa2cfeef72161fd2eb8dc43fdaa5490d76df240af0bb7cb087cf796f82"
+      },
+      {
+        "parent": "greeting 1",
+        "info": "30470164849174353",
+        "actor": "marena gilnith",
+        "source": "73d0e021fe5c2e5bb7c7a2149961d3603f221789fb3a0f28cc97889bc67da4f8",
+        "text": "안녕하세요, %PCRace. 미안하지만 이야기할 시간이 없어요. @할 일이 많거든요#. 네, 정말 많아요... 술 마시고 춤추는 따위의 쓸데없는 공상에 빠질 시간은 없어요... 아, 하지만 @새로운 사람#을 만날 수만 있다면 뭐든 할 텐데.",
+        "result_sha256": "999f935c19f29c8cad04cdc88c8d9cdb12028e49ebfa85421f693eb2725f1dfe"
+      },
+      {
+        "parent": "greeting 1",
+        "info": "15571304281511624287",
+        "actor": "ignatius_flaccus",
+        "source": "9b5d0245637f7198707168051aa868460a42c6894c93d0ea1ec904a25b34735a",
+        "text": "안녕하신가, %PCRace. @로봇 경기장#의 경기를 보러 온 모양이군. 유감이지만 당분간 경기는 더 열리지 않을 걸세. 내 @로봇들을 수리하는# 걸 도와줄 수 있다면 이야기가 달라지겠지만.",
+        "result_sha256": "fe630040f1b28e4d248d3f37bab5f4fb0240283eca36aa01b772299d5b602af7"
+      },
+      {
+        "parent": "greeting 1",
+        "info": "243261230871532267",
+        "actor": "ignatius_flaccus",
+        "source": "fd6aa5f4f7d355af7dcd6f6add12ba03d605f12e5bbdc2ac9e5fb5295434f7ac",
+        "text": "아, 돌아왔군, %PCRace. 내 @로봇들을 수리하는# 걸 도울 준비가 됐나?",
+        "result_sha256": "638a5f4618fe4e97a922e99df0895150b43e20004aacc1a729b06dd440abf2c0"
+      },
+      {
+        "parent": "greeting 1",
+        "info": "32204122951855129920",
+        "actor": "ignatius_flaccus",
+        "source": "fd6aa5f4f7d355af7dcd6f6add12ba03d605f12e5bbdc2ac9e5fb5295434f7ac",
+        "text": "아, 돌아왔군, %PCRace. 내 @로봇들을 수리하는# 걸 도울 준비가 됐나?",
+        "result_sha256": "638a5f4618fe4e97a922e99df0895150b43e20004aacc1a729b06dd440abf2c0"
+      },
+      {
+        "parent": "갈림길",
+        "info": "8480219702220022712",
+        "actor": "falco galenus",
+        "source": "9010e9a64c277c55d0e099dea5d2cb649b585038c6222d23c49041b93f349866",
+        "text": "내 생각은 이미 알 걸세. @나를 도울지#, 아니면 카르니우스 편에 설지 자네의 @결정#을 기다리겠네.",
+        "result_sha256": "1654669f763609bda8dd8195357a47f1b9070dd12084b3c6119937ffa78bf829"
+      },
+      {
+        "parent": "고용 가능",
+        "info": "2873530613127328524",
+        "actor": "calvus horatius",
+        "source": "66187153b7d123efabf5c0dd098ea397e254dd478960475c79b030051480f703",
+        "text": "너랑 일해 봤는데 괜찮았어. 조건은 전과 같아. @날 건강하게 지켜# 주면 후회하지 않을 거야. 하지만 함부로 대하는 건 못 참아. 내 @수익#이 0 아래로 떨어지면 그 즉시 그만둘 거야.",
+        "result_sha256": "171cf87260203f36e5146cba6a8dff3c719aee20660905d1ec070c1d6ccba78b"
+      },
+      {
+        "parent": "고용 가능",
+        "info": "952027324223343",
+        "actor": "calvus horatius",
+        "source": "66187153b7d123efabf5c0dd098ea397e254dd478960475c79b030051480f703",
+        "text": "너랑 일해 봤는데 괜찮았어. 조건은 전과 같아. @날 건강하게 지켜# 주면 후회하지 않을 거야. 하지만 함부로 대하는 건 못 참아. 내 @수익#이 0 아래로 떨어지면 그 즉시 그만둘 거야.",
+        "result_sha256": "171cf87260203f36e5146cba6a8dff3c719aee20660905d1ec070c1d6ccba78b"
+      },
+      {
+        "parent": "일곱 시련",
+        "info": "1049218872541013736",
+        "actor": "nibani maesa",
+        "source": "fe2a06210944d2de7c2ca4002448e13232fc7cd63681bda762f07b23867eb7e0",
+        "text": "한때는 꿈처럼 보였지만 이제는 현실처럼 보입니다. 당신은 세 번째 시련을 통과했습니다. 이제 @네 번째#와 다섯 번째 시련을 통과해야 합니다. 둘은 아주 비슷합니다. 애쉬랜더 각 부족과 바덴펠의 각 대가문이 다고스 우르의 끔찍한 위협에 맞서 던머를 하나로 모을 전쟁 지도자로 당신을 선택해야 합니다. 각 부족은 당신을 '네레바린'으로 지명해야 하고, 각 대가문은 당신을 '호타토르'로 추대해야 합니다. 당신은 인도를 구하러 왔고, 나는 그 길을 알려 주겠습니다.",
+        "result_sha256": "4f853b332b1e45f1d385f898ab7fe18b837ceeab3f750c5ab414f11df9017957"
+      },
+      {
+        "parent": "임무",
+        "info": "21442174642482515647",
+        "actor": "falco galenus",
+        "source": "4e3fac3d4d33bdb5b2f35dc20f8066bdde3cc5dc131ee9b5a9377b30330e1096",
+        "text": "카르니우스가 추가 지시를 받으라고 자네를 내게 보냈지? 좋아. 자네가 오기 전에 내가 하던 일을 마무리하면 되네. 인부 몇이 도착했으니 나는 여기 남아 감독해야 하거든. 자, 이 @에보니# 광석을 받고 이런 걸 @네 조각 더# 찾아오게. 카르니우스는 이 사업이 해 볼 만하다는 @증거#를 투자자들에게 보여 줘야 하는데, 광석이면 충분할 걸세.",
+        "result_sha256": "34dd0b0a1cd771701eecc7e1198ce079d98ee65bb3fadc42a4f9b5bd0cadaef2"
+      },
+      {
+        "parent": "범죄를 조사하다",
+        "info": "903296881154523484",
+        "actor": "tharsten heart-fang",
+        "source": "da1e2d8eb31a6bd5734d4b33d97e46dccdd9a1d3f98fa1548e1913ecc17f3d82",
+        "text": "@얼음 갈기 엔가르#는 절도 혐의를 받고 있다. 고발자인 @반쪽손 리그모르#는 얼음 갈기 엔가르가 자신의 집에서 모피를 훔쳤다고 주장한다. 그 모피가 얼음 갈기의 거처에서 발견된 것은 사실이다. @스칼#은 이런 일을 가볍게 여기지 않는다. 우리는 가진 것이 적고, 각자의 필요에 따라 나누어 준다. 이 죄는 @추방#이나 @늑대\u007f#들에게 @제물로 바쳐지는# 형벌에 처한다. 얼음 갈기는 틀림없이 늑대들을 선택할 것이다. 이제 스칼 사람들과 이야기해라. 알아낼 수 있는 것을 모두 알아낸 뒤 내게 보고하라. 죄 있는 자에게 합당한 벌을 내리겠다.",
+        "result_sha256": "c2bf04cac6cadd9637e3946953e246e54a78c07b682ec803d504cad5d78aa985"
+      },
+      {
+        "parent": "greeting 1",
+        "info": "220201511328839224",
+        "actor": "sinnammu mirpal",
+        "source": "d83eb8d3cc7cb283fbe0bb576cb9055b581017e8c8a6c2d525c87f817eb8a00f",
+        "text": "그래, 우리는 함께 알드 데이드로스로 가서 자네가 아헤무사를 위해 그곳을 안전하게 만들었는지 확인할 걸세. 거대한 조각상 앞에 설 때까지 @동행하고#, 거기서 더 이야기하지.",
+        "result_sha256": "8385877fe928448d5c62cb2d019927c6912bcc61984fff132ba4871ec30769df"
+      },
+      {
+        "parent": "greeting 1",
+        "info": "332313450127732401",
+        "actor": "svenja snow-song",
+        "source": "7cdd4323391f68a8c64799e721def3994c37a75d7a337102c938d2f36c5a89db",
+        "text": "흐로스문드가 당신에게 축복을 내렸다는 걸 압니다. 공기 속에서 느낄 수 있었으니까요. @우디르프릭테#의 심장은 모두가 볼 수 있도록 받침대에 놓였습니다. %PCName, 당신이 @시르스크#의 새 족장입니다! @벌꿀주# 회관을 다스리는 것은 큰일이며, 다른 곳에 @볼일#이 있을 수도 있다는 점도 압니다. 제가 고문이자 부관으로 섬기며 당신이 없는 동안 벌꿀주 회관의 일을 감독하겠습니다. 이제 논의할 @벌꿀주 회관의 일이# 있습니까? 아니면 @숙소에서# 쉬고 싶습니까?",
+        "result_sha256": "b0afb8e8e791e8fb53e2abba7f292a288d06700bee3e9cabacd5049910a3a293"
+      },
+      {
+        "parent": "불안한 상태",
+        "info": "2110454261754829984",
+        "actor": "falx carius",
+        "source": "5c8565cb240b3cb780dcb8edf854fbcc5601387b3e71863fb8a6249a1c066bfc",
+        "text": "말했듯이, 이곳 근무는 고되네. 이 병사들은 가족과 떨어져 열악한 환경에서 살아가야 하지. 공정하게 말하자면, 이들 대부분은 과거에 저지른 죄에 대한 처벌로 이 섬에 보내졌네. 그들이 썩 훌륭한 병사들은 아니야. 아직은 말일세. 그래도 최근까지는 맡은 @임무#를 무난히 수행했네. 하지만 요즘 들어 몇 가지 @불길한 조짐#이 눈에 띄는군.",
+        "result_sha256": "6002e43a683db5271b5d204659f267a252d3d3a46e1b8b681ece4cf646d2ec3b"
+      },
+      {
+        "parent": "불안한 동향",
+        "info": "2112112881256672388",
+        "actor": "falx carius",
+        "source": "82a5f5dfe17d0498852dedf46c3f2de9a5880d2b32065d146ffd88f98127af8b",
+        "text": "그렇다네. 병사들이 안절부절못하고 평소보다 불평도 많아. @임무# 수행도 무성의해졌지. 그들 사이에 큰 불안감이 감돌고 있고 @사기도 떨어져# 있네.",
+        "result_sha256": "b547855f1b15231bd683d027aa250ac034ffd37237b052b88da27c331faf47cb"
+      },
+      {
+        "parent": "greeting 5",
+        "info": "30101315881454120295",
+        "actor": "nibani maesa",
+        "source": "3005e08d04c7e7a0bf96750213650c49bf99eddc92d2b25dd7430833af1a21b6",
+        "text": "말씀하십시오. 네레바린 예언에 관해 물을 것이 있습니까? @시험을 통과하는지# 확인하러 왔습니까? 당신이 네레바린이라고 생각합니까?",
+        "result_sha256": "a7af2314fcc5d64d0dc52d630a2d71bdf816d89fa653e9c4c4a662595f368867"
+      },
+      {
+        "parent": "greeting 5",
+        "info": "15933311302367110630",
+        "actor": "gadayn andarys",
+        "source": "c51ba8dfc9335a436019096768f590e146f972c67da9619087325ade5c528002",
+        "text": "@에랄딜과 얘기해# 봤어?",
+        "result_sha256": "cfcde32eb11fa4579bdf17dbaabc5a8084067ea0ecfa91d29777522fbd39cedc"
+      },
+      {
+        "parent": "오디네이터들의 실패",
+        "info": "15289859498358943",
+        "actor": "tholer saryoni",
+        "source": "999d5125afc430abaab4e39fe6bdda39e6a8ba50030841eb81a900a2545867d6",
+        "text": "당신은 오디네이터들이 실패한 일을 해냈습니다. 로브를 내게 주면 드렌 공작이 오디네이터들을 @통제하도록 돕겠습니다#.",
+        "result_sha256": "4051349e599b64a191283ffbe14ef0c93c1ffa360c531548921c7c5239b6cbe6"
+      },
+      {
+        "parent": "greeting 5",
+        "info": "26309109213216639",
+        "actor": "kaye",
+        "source": "83279c530219053163bd367cee315766d5f0e6c9339a612fd3c67708c692ec91",
+        "text": "@칼데라#의 @보스머# @네드헬라스#는 자기 @집에 유령이 들렸다고# 하네. 주문이나 @마법부여 무기#, 혹은 @은#제 단검 같은 정련된 무기만이 유령에게 해를 입힐 수 있으니 마법부여 무기나 알맞은 주문이 필요할 걸세. 자네가 무엇을 선호하는지 모르니 200드레이크를 받게. 마음에 드는 것을 사고 남은 돈은 경비로 쓰게. 먼저 네드헬라스와 이야기하고, 그의 집에서 유령을 몰아내면 내게 돌아와 보고하게.",
+        "result_sha256": "83adae45f13a8dddae78a12da9be77c5d26eb8b04c06a39e95ddb0d92f6ffaea"
+      },
+      {
+        "parent": "greeting 5",
+        "info": "287052387491320769",
+        "actor": "kaye",
+        "source": "83279c530219053163bd367cee315766d5f0e6c9339a612fd3c67708c692ec91",
+        "text": "@칼데라#의 @보스머# @네드헬라스#는 자기 @집에 유령이 들렸다고# 하네. 주문이나 @마법부여 무기#, 혹은 @은#제 단검 같은 정련된 무기만이 유령에게 해를 입힐 수 있으니 마법부여 무기나 알맞은 주문이 필요할 걸세. 자네가 무엇을 선호하는지 모르니 200드레이크를 받게. 마음에 드는 것을 사고 남은 돈은 경비로 쓰게. 먼저 네드헬라스와 이야기하고, 그의 집에서 유령을 몰아내면 내게 돌아와 보고하게.",
+        "result_sha256": "83adae45f13a8dddae78a12da9be77c5d26eb8b04c06a39e95ddb0d92f6ffaea"
+      },
+      {
+        "parent": "온드레스 네라노",
+        "info": "742616462561221756",
+        "actor": "athyn sarethi",
+        "source": "77d9bfc7c4f8dff46570941bda7e50b367041571867ce6424dc46d224d3fc7b8",
+        "text": "그가 다시는 @레도란 가문#을 @중상하지# 못할 걸세, %PCName.",
+        "result_sha256": "6828906f8dd53568c6cda05cf0709bf138dbb2995826638417d5bda9fa9b2822"
+      },
+      {
+        "parent": "칼데라 에보니 광산",
+        "info": "3119125152216225678",
+        "actor": "garisa llethri",
+        "source": "c448bff40538beea1daef98f7bd1a4f0a999f166f08c200fb652bbf852a24208",
+        "text": "말했듯이 @채굴을 중단시킬# 방법을 찾게. @제국#은 @붉은 산#의 피를 이미 충분히 가져갔네. @에보니#는 @던머#의 것일세.",
+        "result_sha256": "a9678d2a6c4ca040b830bff23b0407888baf67c5073d0376cfd1b113c966c8e3"
+      },
+      {
+        "parent": "내 판단",
+        "info": "2528812312292411884",
+        "actor": "nibani maesa",
+        "source": "8f2de54f5b43ee5154e1089eb62542ff65af93a112d21e7f328ab2a8a0be5b89",
+        "text": "당신은 정해진 날에 불확실한 부모에게서 태어났습니다. 그러니 @첫 번째 시련#을 통과했습니다. 내 꿈은 당신이 @두 번째 시련#도 이루었음을 보여 줍니다. '황폐병도 세월도 그를 해치지 못하고/육신의 저주는 그 앞에서 달아나리라.' 나는 징조를 읽었지만 이해할 수가 없습니다. 이것을 내게 설명해 줄 수 있습니까?",
+        "result_sha256": "8b71c12bc8aa44233439bd274439dcd4647ed8b539ce0ff88b563ca21900dea6"
+      },
+      {
+        "parent": "greeting 5",
+        "info": "208186041309131428",
+        "actor": "rabinna",
+        "source": "b76f72e4fd9936c28efd538f6cebf205c75c260904d851774deb931d4511c39f",
+        "text": "@보라르 헬라스#라는 남자가 죽어서 다행이에요. 그는 제 뱃속의 마약 때문에 @라빈나#를 죽이려 했을 거예요. 다시 한번 고마워요. 당신만이 라빈나가 @탈출할 유일한 희망#이에요.",
+        "result_sha256": "cb5f467f45586a3ab209f323351cc339d6e870aa2e93306c4cafc44252961f7b"
+      },
+      {
+        "parent": "1000드레이크 기부 약속",
+        "info": "2582528093292722917",
+        "actor": "canctunian ponius",
+        "source": "a14cb85bc923489128d2ef01745828a17b0c8483c709b5cd36c64e29fbdb76fb",
+        "text": "그렇다면 @제국 교단#에서 오셨군요? 솔직히 말씀드리겠지만, 반드시 비밀로 해 주십시오. 지금은 약속한 기부금을 낼 수 없습니다. 우리 서기가 @자금을 횡령했고#, 추문을 피하려고 제 개인 재산으로 @동제국 회사#의 손실을 메우고 있습니다.",
+        "result_sha256": "c685879553acefeec728c489b65a78b0be6a44e04e0c890053a39998571f499a"
+      },
+      {
+        "parent": "후한 기부 약속",
+        "info": "2582528093292722917",
+        "actor": "canctunian ponius",
+        "source": "a14cb85bc923489128d2ef01745828a17b0c8483c709b5cd36c64e29fbdb76fb",
+        "text": "그렇다면 @제국 교단#에서 오셨군요? 솔직히 말씀드리겠지만, 반드시 비밀로 해 주십시오. 지금은 약속한 기부금을 낼 수 없습니다. 우리 서기가 @자금을 횡령했고#, 추문을 피하려고 제 개인 재산으로 @동제국 회사#의 손실을 메우고 있습니다.",
+        "result_sha256": "c685879553acefeec728c489b65a78b0be6a44e04e0c890053a39998571f499a"
+      },
+      {
+        "parent": "이 땅을 더럽혔다",
+        "info": "9503713430925729",
+        "actor": "tharsten heart-fang",
+        "source": "ce40e5ad34b6641fa8f6abea1fe6e26e7c63350308865831f411b8834d4a17d5",
+        "text": "@제국인#들은 부주의로 자연의 질서, 이 땅의 @일체#를 어지럽혔다. 이것이 그들의 본성이다. 균형을 다시 세우고 만물의 창조주를 달래야 한다. 이 일을 바로잡아 주길 바란다, %PCName. 자네가 스칼의 힘을 되살릴 것이다.",
+        "result_sha256": "5c5aae795b1b994a54d1a472b4e2d6404b2cb52b16e821ae463528d6cbc290da"
+      },
+      {
+        "parent": "제국 교단에 가입",
+        "info": "3075047641370210028",
+        "actor": "ygfa",
+        "source": "73e934a2dac2b0401042342a9cae0673ad84092a3b3901f2b2f5c349274c61c9",
+        "text": "저희는 품행이 바르고 @신앙#이 진실한 모든 시민을 받아들입니다. 새 교단원에게 50드레이크를 받지만, 피에르네트에게 그토록 친절을 베푸셨으니 이번에는 면제해 드리겠습니다. 이후 교단원으로서 부담할 비용은 @건강#, 치유, @축복\u007f#의 @성소\u007f#를 이용할 때 내는 소액의 봉헌금뿐입니다. 이 돈은 저희보다 형편이 어려운 이들에게 아홉 신의 축복을 전하는 데 쓰입니다. @제국 교단에 가입#하시겠습니까? 아니면 가입 전에 @제국 교단#의 @교리#를 다시 설명해 드릴까요?",
+        "result_sha256": "c3fdf3a697d72f47be1e982286cd43fc0f8fbdbf84ea14d78db90ddd3212f452"
+      },
+      {
+        "parent": "greeting 5",
+        "info": "1096389554765712",
+        "actor": "aurane frernis",
+        "source": "3c5c3e6eabfb9db56df21f0ec8bc4fe93feef412877f045b6215ee0a91e78247",
+        "text": "안녕하세요, %PCName! 아직도 그 황금 카넷 꽃을 기다리고 있어요. 재촉하고 싶진 않지만, 기다리는 건 싫거든요.",
+        "result_sha256": "772f245ad8bb3a1eae9a94f96329ea62a325edb67d539467e6bd3065e6a009bf"
+      },
+      {
+        "parent": "greeting 5",
+        "info": "2266820278354226238",
+        "actor": "aurane frernis",
+        "source": "3c5c3e6eabfb9db56df21f0ec8bc4fe93feef412877f045b6215ee0a91e78247",
+        "text": "안녕하세요, %PCName! 아직도 그 황금 카넷 꽃을 기다리고 있어요. 재촉하고 싶진 않지만, 기다리는 건 싫거든요.",
+        "result_sha256": "772f245ad8bb3a1eae9a94f96329ea62a325edb67d539467e6bd3065e6a009bf"
+      },
+      {
+        "parent": "greeting 5",
+        "info": "27253033315828933",
+        "actor": "aurane frernis",
+        "source": "fa1b4c3c1ebebbfd84761fca5bd54a4b270608cb7325b052c891d6c761a9e8bd",
+        "text": "다시 만나서 반가워요, %PCName. 근처 폐허에서 자라는 황금 카넷 꽃을 가져다줄 사람이 필요해요.",
+        "result_sha256": "b07e0d94717c1867bc30b49cbeb69df802d03496de1f839b7668397662089038"
+      },
+      {
+        "parent": "오리티우스 마로",
+        "info": "23185319452888613370",
+        "actor": "",
+        "source": "64dfac7d84826056bf4d890d0ccd3c4760bba3f487509ed561f2535206eaf948",
+        "text": "@병영#을 확인해 보시오. 그곳 사람들에 관한 정보를 정말 원한다면 오프티오 볼로그라에게 물어보시오.",
+        "result_sha256": "46a41032405110cba2f0b0a114331c10ec842bb365cdb64e8e44eb57652075df"
+      },
+      {
+        "parent": "오프티오 볼로그라",
+        "info": "16341172421567514744",
+        "actor": "",
+        "source": "3773471d13a158fbf759eb4c1435a661b433c647bef1d8880bbba46becb9985b",
+        "text": "오프티오 볼로그라는 @다리우스 요새#의 데스헤드 군단 주둔지를 맡은 진영장이다. 거칠고 폭력적인 @오크#로, 영리하거나 세련되지는 않았지만 그래도 유능하고 존경받는 장교다.",
+        "result_sha256": "06b0dd92e8bab2752bda0fb682dba05f698a2176df9e96c6a37d115de373085c"
+      },
+      {
+        "parent": "특정 인물",
+        "info": "30255278921552014475",
+        "actor": "",
+        "source": "b9775a2b95f83102077c6b7165746f476912d5d18059315e3deb41711aeed3c0",
+        "text": "@메라 드로라#는 @그니시스 신전#의 여사제입니다. @헤트만 아벨마위아#는 마을의 헤트만이고요. @다리우스# 장군은 @다리우스 요새#의 데스헤드 군단 수비대를 지휘하며, @오크# 오프티오 볼로그라는 데스헤드 군단의 주둔지 담당관입니다. 페나스 마다치는 마다치 교역소를 운영합니다. 변절한 텔바니 마법사 @발라다스# 뎀네반니는 오래된 벨로스 탑 아르브스 드렐렌에 삽니다.",
+        "result_sha256": "520a395c3a6b82242753e00d9497fdf10903f5662b4902a4627b5f6a94491ed1"
+      },
+      {
+        "parent": "오레인 베어클로의 투구",
+        "info": "1176661262191220877",
+        "actor": "torasa aram",
+        "source": "18a5abfa5b458cefe67a26a848d9f5955cdbb9ae94bf31b3648624d707949af9",
+        "text": "오레인 베어클로의 투구를 가지고 오지 않았습니까? 그럼 투구를 가져오십시오. 그때 거래를 마무리하겠습니다.",
+        "result_sha256": "102de7fad886634646fea9c8fdb1a66ae2f34d9df80ef9f2723dba020884e01e"
+      },
+      {
+        "parent": "오레인 베어클로의 투구",
+        "info": "1321153121980426378",
+        "actor": "torasa aram",
+        "source": "18a5abfa5b458cefe67a26a848d9f5955cdbb9ae94bf31b3648624d707949af9",
+        "text": "오레인 베어클로의 투구를 가지고 오지 않았습니까? 그럼 투구를 가져오십시오. 그때 거래를 마무리하겠습니다.",
+        "result_sha256": "102de7fad886634646fea9c8fdb1a66ae2f34d9df80ef9f2723dba020884e01e"
+      },
+      {
+        "parent": "애쉬랜더의 관습",
+        "info": "119015479195691077",
+        "actor": "",
+        "source": "8c483dabfa8d8bfbb82b2bf5389949c5d6473c7515d5ed7f36122a630ee64ba5",
+        "text": "애쉬랜더 야영지를 방문할 때는 조심하십시오. 씨족과 친족 사이에서 애쉬랜더의 예절은 매우 반듯하고 공손하지만, 당신은 이방인이니 애쉬랜더가 외지인을 싫어한다는 사실을 기억해야 합니다. @애쉬랜더의 도전#은 매우 엄숙하고 중대한 일이니 가볍게 도전하지 마십시오. @애쉬랜더의 선물# 관습도 알아 두십시오. 그들은 돈을 선물로 받아도 불쾌해하지 않으며, 존중과 경의의 @표시#로 여깁니다. 추방된 애쉬랜더들 사이에서는 어둠의 마법을 쓰는 변절한 마녀 전사 @여성#인 @마브리가시#를 조심하십시오.",
+        "result_sha256": "1fdb4ee4ef8f12c52dee0212658a70721b32da1f1e91d182fc0e7faad95bbb6f"
+      },
+      {
+        "parent": "애쉬랜더의 관습",
+        "info": "1764488981313229729",
+        "actor": "artisa arelas",
+        "source": "f471f6a3d30efcb44f7eb4d429ce33c1daa4ba9fe1c6a83d33c94afc7953841f",
+        "text": "애쉬랜더 야영지를 방문할 때는 조심하십시오. 씨족과 친족 사이에서 애쉬랜더의 예절은 매우 반듯하고 공손하지만, 당신은 이방인이니 애쉬랜더가 외지인을 싫어한다는 사실을 기억해야 합니다. @애쉬랜더의 도전#은 매우 엄숙하고 중대한 일이니 가볍게 도전하지 마십시오. @애쉬랜더의 선물# 관습도 알아 두십시오. 그들은 돈을 선물로 받아도 불쾌해하지 않으며, 존중과 경의의 표시로 여깁니다. 추방된 애쉬랜더들 사이에서는 어둠의 마법을 쓰는 변절한 마녀 전사 여성인 @마브리가시#를 조심하십시오.",
+        "result_sha256": "93dbef2e0fc9537c8af03f295d96c79123480549a1f9621215edb67e43fe8bcb"
+      },
+      {
+        "parent": "내 직업",
+        "info": "1728370261377018807",
+        "actor": "",
+        "source": "cc38cb6c432e5376682d9c9219e79fa81b5ab395a2cc176e9d727b64d47a7d6f",
+        "text": "나는 정찰병이다. 장소와 사람, 식물과 길, 바람과 날씨를 안다. 여행자와 상인의 길잡이로 일하거나, 탐험대의 선봉과 길잡이를 맡지. 바덴펠의 지리와 @여러 지역#을 잘 안다. 가장 좋은 방어는 문제를 몰래 피해 가는 은신이지만, 일이 요구하면 여러 @갑옷 양식#을 입고 활이나 칼로 싸울 수도 있다.",
+        "result_sha256": "4ed77581980dfaebef79d2af2bd48a50df00ef6546cb7927e0d372e3e631b02c"
+      },
+      {
+        "parent": "세 가지 질문",
+        "info": "279935469262087704",
+        "actor": "mallam ryon",
+        "source": "bfbd0eaad1076c59018b7050db6cf77fb217fd7cb5f9d3690629ed224c269978",
+        "text": "@발라다스# 뎀네반니는 @그니시스\u007f#에 있는 아르브스 드렐렌에 삽니다. @마법사 길드#의 순간이동 서비스를 이용해 @알드'룬#으로 간 뒤, 그곳에서 @실트 스트라이더#를 타면 됩니다. 가서 드웨머의 실종, @드웨머 유물\u007f#, @드웨머어#에 관해 물어보십시오. 답을 얻을 필요는 없습니다. @세 가지 질문#을 하기만 하면 됩니다.",
+        "result_sha256": "62ede6c1b6f8a43307fbb78fa542476e8e4fe8cce8b847c4cf38371aef89b746"
+      },
+      {
+        "parent": "던머",
+        "info": "580687901619326537",
+        "actor": "iulus truptor",
+        "source": "d1a4bcccc37ac8c499704fe885d1fb552dbeccbc53f5b5107dcfcdd2424020d0",
+        "text": "@벅모스 요새#를 본거지로 둔 벅모스 기금은 인근 알드'룬 주민들을 돕는다. 하지만 @알드'룬# 주민 대부분은 @레도란 가문#에 속한 @던머#이자 트리뷰널 신전의 신도이므로, @제국 교단#의 이름으로 알드'룬의 빈민을 위한 자선을 모으기는 어려울 수 있다.",
+        "result_sha256": "fc449b88334c93ebeab5b7f91f6193e13b161084f24768e667c307a5752a9dc7"
+      }
+    ],
+    "sidecars": {
+      "mrk": [
+        {
+          "key": "바덴펠로 이동",
+          "was": "바르덴펠로 가는 교통편을 찾고",
+          "value": "바덴펠로 가는 교통편"
+        },
+        {
+          "key": "거대한 공포",
+          "was": "공포의 시대가 될 겁니다",
+          "value": "엄청난 공포"
+        },
+        {
+          "key": "곤경에 처한 형제",
+          "was": "처한 형제를 도와줄 수",
+          "value": "어려움에 처한 형제"
+        },
+        {
+          "key": "미망인 구호 기금",
+          "was": "기금을 모으고 있다",
+          "value": "과부를 위한 기금"
+        },
+        {
+          "key": "바깥의 모든 문제",
+          "was": "문제를 전부 처리했나",
+          "value": "밖의 문제"
+        },
+        {
+          "key": "이 사람들을 지키다",
+          "was": "이 사람들을 지켜줘서 다행이야",
+          "value": "이 사람들을 지켜줘서"
+        },
+        {
+          "key": "다시 말해 봐",
+          "was": "다시 말해 보세요",
+          "value": "다시 말해 보게"
+        },
+        {
+          "key": "상인으로서의 삶",
+          "was": "상인으로 살아온 내 삶에",
+          "value": "상인으로서 제 삶"
+        },
+        {
+          "key": "신전의 교리",
+          "was": "성전의 교리",
+          "value": "신전의 교리"
+        },
+        {
+          "key": "바덴펠의 지리",
+          "was": "바르덴펠의 지리와",
+          "value": "바덴펠의 지리"
+        },
+        {
+          "key": "골드 카네트 꽃",
+          "was": null,
+          "value": "황금 카넷 꽃"
+        },
+        {
+          "key": "운문으로 된 꿈",
+          "was": null,
+          "value": "운문으로 된 이 꿈"
+        },
+        {
+          "key": "남편이 살해당했다",
+          "was": null,
+          "value": "남편이 군단병에게 살해당했는데"
+        },
+        {
+          "key": "너희 종족에게 살해당하다",
+          "was": "종족에게 살해당한 내 선조",
+          "value": "네 종족에게 살해당한"
+        },
+        {
+          "key": "도난당한 보고서",
+          "was": null,
+          "value": "도둑맞은 보고서"
+        },
+        {
+          "key": "armor types",
+          "was": null,
+          "value": "방어구 종류"
+        },
+        {
+          "key": "varus vantinius",
+          "was": null,
+          "value": "바루스 바티니우스"
+        },
+        {
+          "key": "brood of lord irarak",
+          "was": null,
+          "value": "이라라크 경의 무리"
+        },
+        {
+          "key": "prove your strength",
+          "was": null,
+          "value": "자네의 힘을 증명해야"
+        },
+        {
+          "key": "see my husband",
+          "was": null,
+          "value": "내 남편은 봤어"
+        },
+        {
+          "key": "name you nerevarine",
+          "was": null,
+          "value": "자네를 네레바린으로 지명하겠"
+        },
+        {
+          "key": "his saber",
+          "was": null,
+          "value": "두개골에 세이버"
+        },
+        {
+          "key": "conspiracy against the emperor",
+          "was": null,
+          "value": "황제를 겨냥한 음모"
+        },
+        {
+          "key": "hire guards",
+          "was": null,
+          "value": "경비병을 고용해야겠네"
+        }
+      ],
+      "dsp": [
+        {
+          "key": "바덴펠로 이동",
+          "was": null,
+          "value": "바덴펠로 이동"
+        },
+        {
+          "key": "거대한 공포",
+          "was": null,
+          "value": "거대한 공포"
+        },
+        {
+          "key": "곤경에 처한 형제",
+          "was": null,
+          "value": "곤경에 처한 형제"
+        },
+        {
+          "key": "미망인 구호 기금",
+          "was": null,
+          "value": "미망인 구호 기금"
+        },
+        {
+          "key": "바깥의 모든 문제",
+          "was": null,
+          "value": "바깥의 모든 문제"
+        },
+        {
+          "key": "이 사람들을 지키다",
+          "was": null,
+          "value": "이 사람들을 지키다"
+        },
+        {
+          "key": "다시 말해 봐",
+          "was": null,
+          "value": "다시 말해 봐"
+        },
+        {
+          "key": "상인으로서의 삶",
+          "was": null,
+          "value": "상인으로서의 삶"
+        },
+        {
+          "key": "운문으로 된 꿈",
+          "was": null,
+          "value": "운문으로 된 꿈"
+        },
+        {
+          "key": "남편이 살해당했다",
+          "was": null,
+          "value": "남편이 살해당했다"
+        },
+        {
+          "key": "너희 종족에게 살해당하다",
+          "was": null,
+          "value": "너희 종족에게 살해당하다"
+        },
+        {
+          "key": "도난당한 보고서",
+          "was": null,
+          "value": "도난당한 보고서"
+        },
+        {
+          "key": "거래하기",
+          "was": null,
+          "value": "거래하기"
+        },
+        {
+          "key": "물약 전달",
+          "was": null,
+          "value": "물약 전달"
+        },
+        {
+          "key": "네레바린 지명",
+          "was": null,
+          "value": "네레바린 지명"
+        },
+        {
+          "key": "벌꿀주 회관에 들어가다",
+          "was": null,
+          "value": "벌꿀주 회관에 들어가다"
+        },
+        {
+          "key": "우리의 탐구에 실패했다",
+          "was": null,
+          "value": "우리의 탐구에 실패했다"
+        },
+        {
+          "key": "사법 사무소",
+          "was": null,
+          "value": "사법 사무소"
+        },
+        {
+          "key": "바쁨",
+          "was": null,
+          "value": "바쁨"
+        },
+        {
+          "key": "내 로봇들을 수리해 줘",
+          "was": null,
+          "value": "내 로봇들을 수리해 줘"
+        },
+        {
+          "key": "방어구 종류",
+          "was": null,
+          "value": "방어구 종류"
+        },
+        {
+          "key": "바루스 반티니우스",
+          "was": null,
+          "value": "바루스 바티니우스"
+        },
+        {
+          "key": "이라라크 군주의 권속",
+          "was": null,
+          "value": "이라라크 군주의 권속"
+        },
+        {
+          "key": "그대의 힘을 증명하다",
+          "was": null,
+          "value": "그대의 힘을 증명하다"
+        },
+        {
+          "key": "내 남편을 찾아봐 줘",
+          "was": null,
+          "value": "내 남편을 찾아봐 줘"
+        },
+        {
+          "key": "네레바린으로 지명하다",
+          "was": null,
+          "value": "네레바린으로 지명하다"
+        },
+        {
+          "key": "황제를 겨냥한 음모",
+          "was": null,
+          "value": "황제를 겨냥한 음모"
+        },
+        {
+          "key": "경비병을 고용하다",
+          "was": null,
+          "value": "경비병을 고용하다"
+        },
+        {
+          "key": "나를 돕는 것",
+          "was": null,
+          "value": "나를 돕는 것"
+        },
+        {
+          "key": "내 건강 관리",
+          "was": null,
+          "value": "내 건강 관리"
+        },
+        {
+          "key": "네 조각을 더",
+          "was": null,
+          "value": "네 조각을 더"
+        },
+        {
+          "key": "늑대에게 제물로 바치기",
+          "was": null,
+          "value": "늑대에게 제물로 바치기"
+        },
+        {
+          "key": "동행하다",
+          "was": null,
+          "value": "동행하다"
+        },
+        {
+          "key": "벌꿀주 회관 업무",
+          "was": null,
+          "value": "벌꿀주 회관 업무"
+        },
+        {
+          "key": "불안한 동향",
+          "was": null,
+          "value": "불안한 동향"
+        },
+        {
+          "key": "사기가 저하되었다",
+          "was": null,
+          "value": "사기가 저하되었다"
+        },
+        {
+          "key": "시험 통과",
+          "was": null,
+          "value": "시험 통과"
+        },
+        {
+          "key": "에랄딜과 대화하기",
+          "was": null,
+          "value": "에랄딜과 대화하기"
+        },
+        {
+          "key": "오디네이터 통제",
+          "was": null,
+          "value": "오디네이터 통제"
+        },
+        {
+          "key": "채굴 중단",
+          "was": null,
+          "value": "채굴 중단"
+        },
+        {
+          "key": "첫 번째 시련",
+          "was": null,
+          "value": "첫 번째 시련"
+        },
+        {
+          "key": "탈출의 희망",
+          "was": null,
+          "value": "탈출의 희망"
+        },
+        {
+          "key": "허세",
+          "was": null,
+          "value": "허세"
+        },
+        {
+          "key": "문제를 일으키다",
+          "was": null,
+          "value": "문제를 일으키다"
+        },
+        {
+          "key": "한 가지 더 할 일",
+          "was": null,
+          "value": "한 가지 더 할 일"
+        },
+        {
+          "key": "두려움",
+          "was": null,
+          "value": "두려움"
+        },
+        {
+          "key": "함께 여행하기",
+          "was": null,
+          "value": "함께 여행하기"
+        },
+        {
+          "key": "새로운 사람을 만나다",
+          "was": null,
+          "value": "새로운 사람을 만나다"
+        }
+      ],
+      "top": [
+        {
+          "key": "거래 하나 해 볼",
+          "was": null,
+          "value": "거래하기"
+        },
+        {
+          "key": "에랄딜에게 전해 줬어",
+          "was": null,
+          "value": "물약 전달"
+        },
+        {
+          "key": "네레바린을 지명하지",
+          "was": null,
+          "value": "네레바린 지명"
+        },
+        {
+          "key": "벌꿀주 회관은 아무도 들어갈",
+          "was": null,
+          "value": "벌꿀주 회관에 들어가다"
+        },
+        {
+          "key": "우리의 탐험에 실패했어",
+          "was": null,
+          "value": "우리의 탐구에 실패했다"
+        },
+        {
+          "key": "사법청",
+          "was": null,
+          "value": "사법 사무소"
+        },
+        {
+          "key": "할 일이 많거든요",
+          "was": null,
+          "value": "바쁨"
+        },
+        {
+          "key": "로봇들을 수리하는",
+          "was": null,
+          "value": "내 로봇들을 수리해 줘"
+        },
+        {
+          "key": "나를 도울지",
+          "was": null,
+          "value": "나를 돕는 것"
+        },
+        {
+          "key": "날 건강하게 지켜",
+          "was": null,
+          "value": "내 건강 관리"
+        },
+        {
+          "key": "네 번째",
+          "was": null,
+          "value": "네 번째 시련"
+        },
+        {
+          "key": "네 조각 더",
+          "was": null,
+          "value": "네 조각을 더"
+        },
+        {
+          "key": "제물로 바쳐지는",
+          "was": null,
+          "value": "늑대에게 제물로 바치기"
+        },
+        {
+          "key": "동행하고",
+          "was": null,
+          "value": "동행하다"
+        },
+        {
+          "key": "벌꿀주 회관의 일이",
+          "was": null,
+          "value": "벌꿀주 회관 업무"
+        },
+        {
+          "key": "불길한 조짐",
+          "was": null,
+          "value": "불안한 동향"
+        },
+        {
+          "key": "사기도 떨어져",
+          "was": null,
+          "value": "사기가 저하되었다"
+        },
+        {
+          "key": "시험을 통과하는지",
+          "was": null,
+          "value": "시험 통과"
+        },
+        {
+          "key": "에랄딜과 얘기해",
+          "was": null,
+          "value": "에랄딜과 대화하기"
+        },
+        {
+          "key": "통제하도록 돕겠습니다",
+          "was": null,
+          "value": "오디네이터 통제"
+        },
+        {
+          "key": "중상하지",
+          "was": null,
+          "value": "중상모략"
+        },
+        {
+          "key": "채굴을 중단시킬",
+          "was": null,
+          "value": "채굴 중단"
+        },
+        {
+          "key": "탈출할 유일한 희망",
+          "was": null,
+          "value": "탈출의 희망"
+        },
+        {
+          "key": "자금을 횡령했고",
+          "was": null,
+          "value": "횡령한 자금"
+        },
+        {
+          "key": "교리",
+          "was": null,
+          "value": "제국 교단의 교리"
+        },
+        {
+          "key": "여러 지역",
+          "was": null,
+          "value": "지리적 지역"
+        }
+      ]
+    },
+    "archive_sha256": "e37cd01d15527966d8474dc9ce4bd7e6372ab72b95868d819da0c76c11a37215"
+  },
+  "pfp": {
+    "edits": [
+      {
+        "parent": "greeting 1",
+        "info": "1031031522181778313",
+        "actor": "dagoth vemyn",
+        "source": "6d1454113e82341ef06237819f04607e781bf6443dd83d475cf61de4dca85437",
+        "text": "뭐지? 이야기하고 싶나? @항복#하려고? @자랑하려고#? 말로 날 죽이려고?",
+        "result_sha256": "ab9dc709d5b049876d93341d62d85841314e228dbede99a7ec250fb61257857e"
+      },
+      {
+        "parent": "greeting 1",
+        "info": "1397925723839622925",
+        "actor": "denegor",
+        "source": "c200306572e664977acbf8ee07db41f9ac0067d9dfd77b599cf2ddee46c7ea0c",
+        "text": "이봐, 이봐, 조심해. *딸꾹* 왜 날 괴롭... 괴롭... 괴롭히는 거야? 난 네게 아무 짓도 안 했어 *딸꾹*. 빌어먹을, 이 더러운 %PCRace. 늘 . . . *딸꾹* 늘 @문제만 일으키지#.",
+        "result_sha256": "a2ae34ca039bfa166dfc7933a1fa4a76c8c0d1a561805a59fa26efdc5d26c8cd"
+      },
+      {
+        "parent": "greeting 5",
+        "info": "27518247831477521212",
+        "actor": "geon auline",
+        "source": "172c63482724779fdcdc04634d45da4c952db24ce0ec8a009f1662c728fe7ec4",
+        "text": "안녕하시오. 나는 훌륭한 @유물을 수집하는# 겐 알우리네요.",
+        "result_sha256": "c6101c6b443434b25e1e46b5eb2726fb3c1c98cb1d2b65d8d862c6d2e17eab78"
+      },
+      {
+        "parent": "greeting 1",
+        "info": "45853406240032362",
+        "actor": "svenja_outside",
+        "source": "a89ab022a1c3255be1d21c04a7d336666ca49eb4d37141bb7d6751c23d4f4de2",
+        "text": "미안하지만, %PCClass, 벌꿀술 회관은 아무도 들어갈 수 없습니다. 지금은.... 잠깐... 당신이 우디르프릭테의 심장을 들고 있군요! 정말입니까? 그 흉악한 짐승을 죽였습니까? 신들이시여, 당신은 진정 노래로 기릴 만한 전사입니다! 그 심장을 제게 주십시오. 벌꿀술 회관을 정비하고 전투의 잔해를 치운 뒤 우디르프릭테의 심장을 서스크의 받침대에 올려놓겠습니다. 족장으로 인정받기 전에 완수해야 할 @일이 하나만# 남았습니다.",
+        "result_sha256": "d306be277f9b3fc3d80f40625c9576d4cfd94705eb058e2563fafb914aa302e3"
+      },
+      {
+        "parent": "greeting 1",
+        "info": "26962158881044511537",
+        "actor": "venasa sarano",
+        "source": "d15f553482752e995e6bbdc7288b8eb04da1ddf6598bda8bc44ef5b7d147a166",
+        "text": "반갑네, %PCRace. 혹시 @로봇 투기장#에 가 본 적 있나?",
+        "result_sha256": "1e0fd3392b3a33d1aaf0d5a1b55a3ea3203dded051082cc362badf7f2a30061c"
+      },
+      {
+        "parent": "greeting 1",
+        "info": "173841378573252363",
+        "actor": "felvan ienith",
+        "source": "5c19c72e4db927a6ce92f1420b81846248893e929b96d1be5ef391c21c307f8f",
+        "text": "우리 친구 맞지? 그럼 친구끼리만 하는 말인데, 나 조금 @무서워#.",
+        "result_sha256": "98530ded85985e5cf60662164e57b7e78d4e632b7cd606d6cd44835a0b3da63f"
+      },
+      {
+        "parent": "greeting 1",
+        "info": "21840139682906620446",
+        "actor": "olvyne dobar",
+        "source": "3d5ee531a874a8105230f0991f8798ece4f9ca13dffd82666d3200c128fb4c8e",
+        "text": "이봐, %PCName. 펠반과 이야기하는 걸 봤어. 둘이 꽤 다정해 보이던데. 무슨 일이야? 설마 @겁먹은# 건 아니지?",
+        "result_sha256": "ec3682598386b57154458bdbcb8955dbdaf1ff653cbc6ba7f8c6ccb3d832f734"
+      },
+      {
+        "parent": "greeting 5",
+        "info": "2219619382080311467",
+        "actor": "tul",
+        "source": "9db29218ff663443b315ef5e753d20da166903f8da415a30826d7b0bdadd8058",
+        "text": "계속 @함께 갈까#, 위대한 친구여?",
+        "result_sha256": "54f93c84f0a5324999a4cde0c9952f3bdaa503fa3507090a85cbd664d13be00b"
+      },
+      {
+        "parent": "greeting 5",
+        "info": "2902315991963727127",
+        "actor": "madura seran",
+        "source": "3c40e10dfeb535c499da6102736b25b157bf4f53b889d51a5ca5d4a2f5c7ad08",
+        "text": "여기서 나가게 도와주시겠습니까? @함께 갑시다#.",
+        "result_sha256": "ce92f1211546a4708b1cd4a4d799e8a50ef59cd77e403d2bb1dce16a155cbcbf"
+      },
+      {
+        "parent": "greeting 1",
+        "info": "30470164849174353",
+        "actor": "marena gilnith",
+        "source": "70374fde63779c8a7842cec15c3094d5a3a87a19975ff53cd5f1e7d21fc21d37",
+        "text": "안녕, %PCRace. 미안하지만 이야기할 시간이 없어. @할 일이 많거든#. 그래, 정말 많지.. 술 마시고 춤추는 따위의 어리석은 공상에 빠질 시간은 없어... 아, 하지만 @새로운 사람#을 만날 수만 있다면.",
+        "result_sha256": "ed75cebd9c488437b178dbf3f7e46abc3cafcb3f6703b8c1632f507e93aab909"
+      }
+    ],
+    "sidecars": {
+      "top": [
+        {
+          "key": "문제만 일으키지",
+          "was": null,
+          "value": "문제를 일으키다"
+        },
+        {
+          "key": "유물을 수집하는",
+          "was": null,
+          "value": "수집가"
+        },
+        {
+          "key": "일이 하나만",
+          "was": null,
+          "value": "한 가지 더 할 일"
+        },
+        {
+          "key": "로봇 투기장",
+          "was": null,
+          "value": "로봇 경기장"
+        },
+        {
+          "key": "함께 갈까",
+          "was": null,
+          "value": "함께 여행하기"
+        },
+        {
+          "key": "함께 갑시다",
+          "was": null,
+          "value": "함께 여행하기"
+        },
+        {
+          "key": "할 일이 많거든",
+          "was": null,
+          "value": "바쁨"
+        }
+      ],
+      "mrk": [
+        {
+          "key": "your plan",
+          "was": null,
+          "value": "네 계획"
+        }
+      ]
+    },
+    "script_targets": {
+      "archmagister gothren": "대마법사 고스렌",
+      "attacked while sleeping": "잠든 사이 습격당함",
+      "delivery for llaalam dredil": "랄람 드레딜의 배달품",
+      "future rewards": "앞으로의 보상",
+      "marsus tullius' hides": "마르수스 툴리우스의 가죽",
+      "master aryon": "마스터 아리온",
+      "master neloth": "넬로스 대가",
+      "maurrie's glove": "마우리에의 장갑",
+      "oreyn bearclaw": "오레인 베어클로",
+      "rasha's shirts": "라사의 셔츠",
+      "taunt the daedra": "데이드라 도발하기",
+      "teeth of the wind": "바람의 이빨",
+      "the dream is the door": "꿈은 문이다",
+      "the star is the key": "별이 열쇠다"
+    },
+    "archive_sha256": "4bb8855f857308cbc04255b1fe99ba9d4f332912dc9930a3f99bfa4b10b94d4d",
+    "expected_calls": {
+      "archmagister gothren": 1,
+      "attacked while sleeping": 3,
+      "delivery for llaalam dredil": 1,
+      "future rewards": 2,
+      "marsus tullius' hides": 1,
+      "master aryon": 1,
+      "master neloth": 1,
+      "maurrie's glove": 1,
+      "oreyn bearclaw": 2,
+      "rasha's shirts": 1,
+      "taunt the daedra": 1,
+      "teeth of the wind": 1,
+      "the dream is the door": 1,
+      "the star is the key": 1
+    }
+  }
+}

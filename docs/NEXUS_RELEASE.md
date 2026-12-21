@@ -2,6 +2,12 @@
 
 대상: https://www.nexusmods.com/morrowind/mods/60496
 
+## KR13.2.9와 PFP kr1.6 배포 (2026-12-21)
+
+[배포 파일](https://github.com/munument1/Morrowind-OpenMW-KR/releases/tag/openmw-0.51.0-kr13.2.9)의 `NEXUS-PUBLICATION-PLAN.json`으로 단일 파일용 자동 업로드와 구분한다. 이 태그의 `publish-kr13-nexus.yml`은 Windows 60496의 8110335 그룹과 PFP 60826의 8280147 그룹만 사용한다. 두 ZIP의 SHA-256, 크기, 버전 및 소유자를 확인하는 `dry_run=true`가 성공한 후 같은 커밋에서 `dry_run=false`로 실행한다. 업로드 후 API에서 파일 버전과 바이트 수를 재확인하고 영수증을 남긴다. Android 그룹은 변경 전후를 비교하기 위해 읽기만 한다.
+
+아래는 이전 배포 기록이다.
+
 ## 이슈 #71 후속 배포 — 2026-11-16
 
 `publish-kr13-nexus.yml`은 현재 Windows, 지역 모드 5개, Rebirth 본체와 PFP의 **8개 기존 파일 그룹**을 갱신한다. Android 그룹 `8257539`는 업로드 대상에서 제외하고 전후 스냅샷만 읽는다. 정확한 버전·UID·그룹·멤버 SHA256은 `packaging/korean/releases/ISSUE71-20261116-PAYLOAD-PINS.json`을 따른다.

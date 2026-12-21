@@ -1,4 +1,10 @@
-> **최신 Windows 통합판: [KR13.2 (Nexus)](https://www.nexusmods.com/morrowind/mods/60496?tab=files)** — OpenMW 0.51.0, 이슈 #71 토픽 목록·응답 제목·일지·음성 자막 및 번역 데이터 보완.
+## Windows KR13.2.9 · PFP 5.0.7-kr1.6 (2026-12-21)
+
+[GitHub 릴리즈와 설치 방법](https://github.com/munument1/Morrowind-OpenMW-KR/releases/tag/openmw-0.51.0-kr13.2.9) · [Windows Nexus](https://www.nexusmods.com/morrowind/mods/60496?tab=files) · [PFP Nexus](https://www.nexusmods.com/morrowind/mods/60826?tab=files)
+
+모운홀드 왕궁에서 **바덴펠로 이동** 토픽을 배우지 못하던 문제를 고쳤습니다. 업데이트 후 기존 저장을 불러와 에프페-테이에게 다시 말을 거세요. Patch for Purists 5.0.7을 쓰는 분은 한국어판 kr1.6도 함께 적용하세요.
+
+본편과 PFP의 다른 대화 연결도 보완했습니다. [토픽 검사 결과와 재현 방법](packaging/korean/reports/2026-12-21_kr1329_topics.md)
 
 ## 이슈 #71 후속 배포 (2026-11-16)
 

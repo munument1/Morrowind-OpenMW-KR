@@ -1,10 +1,10 @@
-name: Publish Windows KR13.2.3 item fix to Nexus
+name: Publish Windows KR13.2.9 and PFP kr1.6 to Nexus
 
 on:
   workflow_dispatch:
     inputs:
       dry_run:
-        description: Verify the release asset and Nexus file group without uploading
+        description: Verify the release archives and existing Nexus file groups without uploading
         type: boolean
         default: true
 
@@ -20,18 +20,29 @@ jobs:
     timeout-minutes: 12
     strategy:
       fail-fast: false
+      max-parallel: 1
       matrix:
         include:
-          - asset: Morrowind-Korean-OpenMW-0.51.0-KR13.2.3-Full.zip
-            sha256: a19d19fb7dd85ef490b33034441caeba6f0d9b1c79c204717354ba5b5f49e853
-            bytes: 14542847
-            version: 0.51.0-KR13.2.3
+          - asset: Morrowind-Korean-OpenMW-0.51.0-KR13.2.9-Full.zip
+            sha256: 4d265820b399a0dcbd2f1d890334b79a610287d039643159c2991990d9bed7a9
+            bytes: 14585488
+            version: 0.51.0-KR13.2.9
             mod: 60496
             uid: '429496790096'
             group: '8110335'
-            display: OpenMW Windows KR13.2.3
-            description: '키틴 소검과 평범한 신발의 한국어 이름을 복구했습니다. PFP 사용 시 한국어판 5.0.7-kr1.4를 함께 사용하세요.'
+            display: OpenMW Windows KR13.2.9
+            description: '모운홀드에서 바덴펠로 돌아가는 토픽과 여러 퀘스트 대화 연결을 복구했습니다. 기존 저장에서 에프페-테이에게 다시 말을 거세요. PFP 사용 시 5.0.7-kr1.6도 함께 적용하세요.'
+          - asset: PFP_5.0.7-kr1.6_OpenMW-KR13.2.9.zip
+            sha256: bf51ec958fc1647494725bf582977efaa3a8b2edfb07b6a39692999e375f7a09
+            bytes: 1779061
+            version: 5.0.7-kr1.6
+            mod: 60826
+            uid: '429496790426'
+            group: '8280147'
+            display: PFP Korean 5.0.7-kr1.6
+            description: '인사말의 토픽 연결과 AddTopic 18곳을 수정했습니다. 원본 PFP 5.0.7에 덮어쓰고 Windows KR13.2.9 한글 ESP 다음에 로드하세요.'
     env:
+      RELEASE_TAG: openmw-0.51.0-kr13.2.9
       RELEASE_ASSET: ${{ matrix.asset }}
       RELEASE_SHA: ${{ matrix.sha256 }}
       RELEASE_BYTES: ${{ matrix.bytes }}
@@ -47,8 +58,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release download openmw-0.51.0-kr13.2.3 --repo "$GITHUB_REPOSITORY" --pattern "$RELEASE_ASSET"
+          gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$RELEASE_ASSET" --pattern "$RELEASE_ASSET.sha256" --pattern NEXUS-PUBLICATION-PLAN.json
           echo "$RELEASE_SHA  $RELEASE_ASSET" | sha256sum --check
+          test "$(cat "$RELEASE_ASSET.sha256")" = "$RELEASE_SHA  $RELEASE_ASSET"
           test "$(stat -c %s "$RELEASE_ASSET")" = "$RELEASE_BYTES"
           python3 -m zipfile --test "$RELEASE_ASSET"
       - name: Verify existing Nexus target and skip already-uploaded versions
@@ -58,16 +70,22 @@ jobs:
           PYTHONPATH: packaging/korean/tooling
         run: |
           python3 - <<'PY'
-          import os
+          import json, os
           from pathlib import Path
-          from publish_issue71_nexus import target, readback, write
+          from publish_issue71_nexus import ANDROID_GROUP, get, target, readback, write
           env = os.environ
           row = dict(asset=env['RELEASE_ASSET'], sha256=env['RELEASE_SHA'], bytes=int(env['RELEASE_BYTES']),
                      mod_id=int(env['NEXUS_MOD']), uid=env['NEXUS_UID'], group=env['NEXUS_GROUP'],
                      version=env['NEXUS_VERSION'])
+          plan = json.loads(Path('NEXUS-PUBLICATION-PLAN.json').read_text())
+          if plan['tag'] != env['RELEASE_TAG'] or row not in plan['files'] or len(plan['files']) != 2:
+              raise ValueError('Published plan does not match the pinned asset')
           existing = target(row)
           if existing:
               readback(row)
+          print('Verified Nexus mod, group, version, existing:', row['mod_id'], row['group'], row['version'], bool(existing))
+          if row['mod_id'] == 60496:
+              write(Path('android-before.json'), get(f'/v3/mod-files/{ANDROID_GROUP}/versions')['data']['versions'])
           write(Path('nexus-target.json'), row)
           with open(env['GITHUB_OUTPUT'], 'a') as output:
               output.write(f"upload={str(not existing).lower()}\n")
@@ -96,11 +114,16 @@ jobs:
           python3 - <<'PY'
           import json, time
           from pathlib import Path
-          from publish_issue71_nexus import readback, write
+          from publish_issue71_nexus import ANDROID_GROUP, get, readback, write
           row = json.loads(Path('nexus-target.json').read_text())
           for attempt in range(12):
               try:
                   record = readback(row)
+                  if row['mod_id'] == 60496:
+                      before = json.loads(Path('android-before.json').read_text())
+                      if before != get(f'/v3/mod-files/{ANDROID_GROUP}/versions')['data']['versions']:
+                          raise RuntimeError('Android group changed during publication')
+                      record['android_group_unchanged'] = True
                   write(Path('nexus-receipt.json'), record)
                   print(json.dumps(record, ensure_ascii=False))
                   break
@@ -112,5 +135,5 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: ${{ !inputs.dry_run }}
         with:
-          name: Nexus-KR1323-${{ matrix.mod }}
+          name: Nexus-KR1329-${{ matrix.mod }}
           path: nexus-receipt.json

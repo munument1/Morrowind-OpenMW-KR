@@ -1,0 +1,109 @@
+name: Release PFP 5.0.7 kr1.7 and publish Nexus
+on:
+  push:
+    branches: [port/openmw-0.52.0-kr]
+    paths: ['.github/workflows/publish-pfp-kr17.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pfp-507-kr17
+  cancel-in-progress: false
+env:
+  TAG: pfp-5.0.7-kr1.7
+  ARCHIVE: PFP_5.0.7-kr1.7_OpenMW-KR14.zip
+  VERSION: 5.0.7-kr1.7
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: port
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: OpenMW/openmw
+          ref: 6624b6b9355a58d3f6f79a629c9694d904dc1b3c
+          path: source
+          persist-credentials: false
+      - name: Compile actual patched native topic runner
+        working-directory: source
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = 6624b6b9355a58d3f6f79a629c9694d904dc1b3c
+          for p in ../port/korean/ports/0.52.0/patches/*.patch; do git apply --check "$p"; git apply "$p"; done
+          git diff --check
+          g++ -std=c++20 -O2 -I. -Iapps/openmw/mwdialogue ../port/packaging/korean/tooling/verify-journal-links.cpp apps/openmw/mwdialogue/keywordsearch.cpp components/translation/translation.cpp components/files/collections.cpp components/files/multidircollection.cpp components/files/conversion.cpp components/toutf8/toutf8.cpp components/debug/debuglog.cpp -o ../native-topic-auditor-052
+      - name: Build exact PFP kr1.7 with one dialogue field change
+        run: |
+          set -euo pipefail
+          base=https://github.com/munument1/Morrowind-OpenMW-KR/releases/download/openmw-0.51.0-kr13.2.9
+          curl --fail -L --retry 3 "$base/Morrowind-Korean-OpenMW-0.51.0-KR13.2.9-Full.zip" -o core.zip
+          curl --fail -L --retry 3 "$base/PFP_5.0.7-kr1.6_OpenMW-KR13.2.9.zip" -o pfp.zip
+          python port/packaging/korean/tooling/build_pfp_kr17.py --core core.zip --pfp pfp.zip --runner native-topic-auditor-052 --out dist
+          python port/packaging/korean/tooling/verify_kr1329_topics.py --runner native-topic-auditor-052 --core core.zip --pfp "dist/$ARCHIVE"
+          (cd dist && sha256sum -c "$ARCHIVE.sha256")
+      - name: Publish PFP-only stable GitHub release, keep KR14 Latest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cat > notes.md <<'EOF'
+          Patch for Purists 5.0.7 한국어판 kr1.7 (OpenMW 전용).
+          
+          - 이슈 #79: PFP가 덮어쓰는 사빌레 이메인의 첫 인사말에서 '특별한 것' 명시 토픽 연결 표시를 복구했습니다.
+          - INFO 899813931117748491의 응답 NAME 필드 1건만 변경. 다른 레코드, 퀘스트 조건/스크립트 및 TOP/MRK/DSP 파일 유지.
+          - 실제 0.52 네이티브 파서로 해당 토픽 복구 및 전체 25,152 INFO의 검색 결과 대조, 기존 필수 경로 88개 통과. 실제 게임 플레이 미검증.
+          
+          PFP 5.0.7 원본 및 한국어판 OpenMW가 필요합니다. 기존 PFP 플러그인과 세이브를 백업하고 기존 PFP 폴더에 덮어쓰세요. 새 플러그인을 추가하지 않습니다. 기존 본편 KR14 및 KR13.2.9는 그대로 유지합니다.
+          
+          [OpenMW KR14 본편](https://github.com/munument1/Morrowind-OpenMW-KR/releases/tag/openmw-0.52.0-kr14)
+          EOF
+          if ! gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create "$TAG" "dist/$ARCHIVE" "dist/$ARCHIVE.sha256" dist/NEXUS-PUBLICATION-PLAN.json --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Patch for Purists 5.0.7 한국어판 kr1.7" --notes-file notes.md --latest=false
+          fi
+          digest=$(sha256sum "dist/$ARCHIVE" | cut -d' ' -f1)
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG" | jq -e --arg name "$ARCHIVE" --arg digest "sha256:$digest" '.draft==false and .prerelease==false and any(.assets[];.name==$name and .state=="uploaded" and .digest==$digest)'
+          gh api "repos/$GITHUB_REPOSITORY/releases/latest" | jq -e '.tag_name=="openmw-0.52.0-kr14"'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pfp-kr17-release
+          path: dist/
+          if-no-files-found: error
+  nexus:
+    needs: release
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      NEXUS_KEY: ${{ secrets.NEXUSMODS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: port
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: pfp-kr17-release
+          path: dist
+      - name: Verify existing PFP Nexus group and version
+        id: preflight
+        run: python port/packaging/korean/tooling/publish_pfp_kr17.py preflight "dist/$ARCHIVE"
+      - name: Update existing PFP main file only via Nexus API
+        if: steps.preflight.outputs.upload == 'true'
+        uses: Nexus-Mods/upload-action@c96019556046053aa26044b44396cd38929daf23
+        with:
+          api_key: ${{ secrets.NEXUSMODS_API_KEY }}
+          file_id: ${{ steps.preflight.outputs.group }}
+          filename: dist/${{ env.ARCHIVE }}
+          version: 5.0.7-kr1.7
+          display_name: PFP Korean
+          description: 'kr1.7: 사빌레 이메인 특별한 것 토픽 연결 복구 (#79). INFO 응답 1건 수정, 엔진 및 다른 게임 데이터 유지. 네이티브 회귀 검증 통과, 실게임 미검증.'
+          category: main
+          archive_existing_version: true
+          primary_mod_manager_download: true
+          update_mod_version: true
+          allow_mod_manager_download: true
+      - name: Verify new Nexus main, scan and changelog
+        run: python port/packaging/korean/tooling/publish_pfp_kr17.py verify "dist/$ARCHIVE" "${{ steps.preflight.outputs.group }}"

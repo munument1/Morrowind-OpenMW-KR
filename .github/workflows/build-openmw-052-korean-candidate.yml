@@ -1,0 +1,180 @@
+name: Build OpenMW 0.52.0 Korean Windows candidate
+on:
+  push:
+    branches: [port/openmw-0.52.0-kr]
+    paths:
+      - 'korean/ports/0.52.0/**'
+      - '.github/workflows/build-openmw-052-korean-candidate.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: openmw-052-korean-candidate
+  cancel-in-progress: false
+env:
+  OPENMW_SOURCE_SHA: 6624b6b9355a58d3f6f79a629c9694d904dc1b3c
+jobs:
+  native-regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: port
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: OpenMW/openmw
+          ref: 6624b6b9355a58d3f6f79a629c9694d904dc1b3c
+          path: source
+          persist-credentials: false
+      - name: Apply only the 0.52 port patches
+        working-directory: source
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$OPENMW_SOURCE_SHA"
+          grep -Fx 'set(OPENMW_VERSION_MINOR 52)' CMakeLists.txt
+          test "$(find ../port/korean/ports/0.52.0/patches -name '*.patch' | wc -l)" -eq 19
+          for p in ../port/korean/ports/0.52.0/patches/*.patch; do
+            git apply --check "$p"
+            git apply "$p"
+          done
+          git diff --check
+      - name: Build the native 0.52 dialogue regression runner
+        working-directory: source
+        run: |
+          g++ -std=c++20 -O2 -I. -Iapps/openmw/mwdialogue ../port/packaging/korean/tooling/verify-journal-links.cpp apps/openmw/mwdialogue/keywordsearch.cpp components/translation/translation.cpp components/files/collections.cpp components/files/multidircollection.cpp components/files/conversion.cpp components/toutf8/toutf8.cpp components/debug/debuglog.cpp -o ../native-topic-auditor-052
+      - name: Verify exact published KR13.2.9 and PFP kr1.6 data
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=https://github.com/munument1/Morrowind-OpenMW-KR/releases/download/openmw-0.51.0-kr13.2.9
+          curl --fail -L --retry 3 "$base/Morrowind-Korean-OpenMW-0.51.0-KR13.2.9-Full.zip" -o core.zip
+          curl --fail -L --retry 3 "$base/PFP_5.0.7-kr1.6_OpenMW-KR13.2.9.zip" -o pfp.zip
+          echo '4d265820b399a0dcbd2f1d890334b79a610287d039643159c2991990d9bed7a9  core.zip' | sha256sum -c -
+          echo 'bf51ec958fc1647494725bf582977efaa3a8b2edfb07b6a39692999e375f7a09  pfp.zip' | sha256sum -c -
+          python3 port/packaging/korean/tooling/verify_kr1329_topics.py --runner native-topic-auditor-052 --core core.zip --pfp pfp.zip | tee native-topic-052.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: openmw-052-native-regression
+          path: native-topic-052.log
+          if-no-files-found: error
+  windows-runtime:
+    needs: native-regression
+    runs-on: windows-2022
+    timeout-minutes: 100
+    defaults:
+      run:
+        working-directory: source
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: port
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: OpenMW/openmw
+          ref: 6624b6b9355a58d3f6f79a629c9694d904dc1b3c
+          path: source
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Pin official 0.52 source and apply the Korean runtime patches
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$OPENMW_SOURCE_SHA"
+          grep -Fx 'set(OPENMW_VERSION_MAJOR 0)' CMakeLists.txt
+          grep -Fx 'set(OPENMW_VERSION_MINOR 52)' CMakeLists.txt
+          grep -Fx 'set(OPENMW_VERSION_RELEASE 0)' CMakeLists.txt
+          for p in ../port/korean/ports/0.52.0/patches/*.patch; do
+            git apply --check "$p"
+            git apply "$p"
+          done
+          git diff --check
+          for font in DejaVuLGCSansMono.omwfont MysticCards.omwfont Galmuri11.omwfont Galmuri11.ttf Galmuri11-OFL-1.1.md; do
+            install -m 0644 "../port/files/data/fonts/$font" "files/data/fonts/$font"
+          done
+          grep -F 'button->setUserData(item.mName)' components/widgets/list.cpp
+          grep -F 'mPlayer->commitFrame();' apps/openmw/mwgui/videowidget.cpp
+          sed '/^\s*#/d; /^\s*$/d' CI/deps_versions.msvc.sh >> "$GITHUB_ENV"
+      - name: Download verified upstream Windows dependencies
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path deps, deps/Qt | Out-Null
+          Set-Location deps
+          $manifest = "vcpkg-x64-windows-2022-$env:VCPKG_TAG-manifest.txt"
+          curl.exe --fail --retry 3 -L -o $manifest "https://gitlab.com/OpenMW/openmw-deps/-/raw/main/windows/$manifest"
+          if ($LASTEXITCODE -ne 0) { throw 'Dependency manifest download failed' }
+          $lines = Get-Content $manifest
+          $url = $lines[0]
+          $hashParts = -split $lines[1]
+          $hash = $hashParts[0]
+          $archive = $hashParts[1]
+          curl.exe --fail --retry 3 -L -o $archive $url
+          if ($LASTEXITCODE -ne 0) { throw 'Dependency archive download failed' }
+          if ((Get-FileHash $archive -Algorithm SHA512).Hash -ne $hash) { throw 'Dependency archive checksum mismatch' }
+          7z x -y "-ovcpkg-x64-windows-2022-$env:VCPKG_TAG" $archive
+          if ($LASTEXITCODE -ne 0) { throw 'Dependency archive extraction failed' }
+      - uses: actions/cache@v4
+        id: qt-cache
+        with:
+          path: source/deps/Qt/${{ env.QT_VER }}/msvc2019_64
+          key: kr052-qt-${{ env.QT_VER }}-msvc2019_64-v1
+      - name: Install Qt if cache is absent
+        if: steps.qt-cache.outputs.cache-hit != 'true'
+        shell: pwsh
+        working-directory: source/deps/Qt
+        run: |
+          curl.exe --fail --retry 3 -L -o aqt_x64.exe https://github.com/miurahr/aqtinstall/releases/download/v3.1.15/aqt_x64.exe
+          if ($LASTEXITCODE -ne 0) { throw 'Cannot download Qt installer' }
+          .\aqt_x64.exe install-qt windows desktop $env:QT_VER win64_msvc2019_64
+          if ($LASTEXITCODE -ne 0) { throw 'Qt installation failed' }
+      - uses: ilammy/msvc-dev-cmd@v1
+      - uses: seanmiddleditch/gha-setup-ninja@master
+      - name: Configure OpenMW 0.52 Windows runtime
+        shell: pwsh
+        run: >
+          cmake -S . -B build -G Ninja
+          -D CMAKE_BUILD_TYPE=Release
+          -D CMAKE_TOOLCHAIN_FILE="$env:GITHUB_WORKSPACE/source/deps/vcpkg-x64-windows-2022-$env:VCPKG_TAG/scripts/buildsystems/vcpkg.cmake"
+          -D CMAKE_PREFIX_PATH="$env:GITHUB_WORKSPACE/source/deps/Qt/$env:QT_VER/msvc2019_64"
+          -D LuaJit_INCLUDE_DIR="$env:GITHUB_WORKSPACE/source/deps/vcpkg-x64-windows-2022-$env:VCPKG_TAG/installed/x64-windows/include/luajit"
+          -D LuaJit_LIBRARY="$env:GITHUB_WORKSPACE/source/deps/vcpkg-x64-windows-2022-$env:VCPKG_TAG/installed/x64-windows/lib/lua51.lib"
+          -D BUILD_BENCHMARKS=OFF
+          -D BUILD_COMPONENTS_TESTS=OFF
+          -D BUILD_OPENMW_TESTS=OFF
+          -D BUILD_OPENCS_TESTS=OFF
+          -D OPENMW_USE_SYSTEM_SQLITE3=OFF
+          -D OPENMW_USE_SYSTEM_YAML_CPP=OFF
+          -D OPENMW_LTO_BUILD=OFF
+      - name: Compile openmw.exe
+        shell: pwsh
+        run: |
+          cmake --build build --target openmw --parallel 4
+          if ($LASTEXITCODE -ne 0) { throw '0.52 Korean runtime build failed' }
+          if (!(Test-Path build/openmw.exe -PathType Leaf)) { throw 'Missing runtime binary' }
+          if (!(Test-Path build/resources/version -PathType Leaf)) { throw 'Missing version resource' }
+          if ((Get-Content build/resources/version -TotalCount 1).Trim() -ne '0.52.0') { throw 'Wrong OpenMW version resource' }
+          New-Item -ItemType Directory -Force ../runtime/resources | Out-Null
+          Copy-Item build/openmw.exe ../runtime/openmw.exe
+          Copy-Item build/resources/version ../runtime/resources/version
+          $hash = (Get-FileHash build/openmw.exe -Algorithm SHA256).Hash.ToLower()
+          $hash + '  openmw.exe' | Set-Content ../runtime/openmw.exe.sha256
+          Get-Content build/resources/version
+      - uses: actions/upload-artifact@v4
+        with:
+          name: korean-openmw-052-win64-runtime
+          path: runtime/
+          if-no-files-found: error
+          retention-days: 14
+      - name: Store configure and compile logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: korean-openmw-052-build-logs
+          path: |
+            source/build/CMakeCache.txt
+            source/build/CMakeFiles/CMakeConfigureLog.yaml
+            source/build/.ninja_log
+          if-no-files-found: ignore

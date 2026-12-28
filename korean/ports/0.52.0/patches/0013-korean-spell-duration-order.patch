@@ -1,0 +1,42 @@
+diff --git a/apps/openmw/mwgui/widgets.cpp b/apps/openmw/mwgui/widgets.cpp
+--- a/apps/openmw/mwgui/widgets.cpp
++++ b/apps/openmw/mwgui/widgets.cpp
+@@ -445,13 +445,30 @@
+             if (!(magicEffect->mData.mFlags & ESM::MagicEffect::AppliedOnce))
+                 mEffectParams.mDuration = std::max(1, mEffectParams.mDuration);
+ 
+-            if (mEffectParams.mDuration > 0 && !(magicEffect->mData.mFlags & ESM::MagicEffect::NoDuration))
+-            {
+-                spellLine += ' ';
+-                spellLine += windowManager->getGameSettingString("sfor", {});
+-                spellLine += ' ' + MyGUI::utility::toString(mEffectParams.mDuration)
+-                    + ((mEffectParams.mDuration == 1) ? sec : secs);
+-            }
+-
++            if (mEffectParams.mDuration > 0 && !(magicEffect->mData.mFlags & ESM::MagicEffect::NoDuration))
++            {
++                const std::string_view durationMarker = windowManager->getGameSettingString("sfor", {});
++                if (durationMarker == "동안" || durationMarker == "지속:")
++                {
++                    // Render Korean durations without a space before "초".
++                    spellLine += ' ';
++                    if (durationMarker == "지속:")
++                        spellLine += "지속: ";
++                    spellLine += MyGUI::utility::toString(mEffectParams.mDuration);
++                    spellLine += windowManager->getGameSettingString(
++                        (mEffectParams.mDuration == 1) ? "ssecond" : "sseconds", {});
++                    if (durationMarker == "동안")
++                        spellLine += " 동안";
++                }
++                else
++                {
++                    // Preserve the original English/game-setting word order for all other locales.
++                    spellLine += ' ';
++                    spellLine += durationMarker;
++                    spellLine += ' ' + MyGUI::utility::toString(mEffectParams.mDuration)
++                        + ((mEffectParams.mDuration == 1) ? sec : secs);
++                }
++            }
++
+             if (mEffectParams.mArea > 0)
+             {

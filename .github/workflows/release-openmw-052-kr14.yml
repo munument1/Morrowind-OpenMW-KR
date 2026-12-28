@@ -1,0 +1,188 @@
+name: Release OpenMW 0.52.0 KR14 Windows and publish Nexus
+on:
+  push:
+    branches: [port/openmw-0.52.0-kr]
+    paths:
+      - '.github/workflows/release-openmw-052-kr14.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: release-openmw-052-kr14
+  cancel-in-progress: false
+env:
+  TAG: openmw-0.52.0-kr14
+  ARCHIVE: Morrowind-Korean-OpenMW-0.52.0-KR14-Full.zip
+  BUILD_RUN: '52401791988'
+  BUILD_SHA: 507e5ffcb143383593281b39890a3d1baf903c6e
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: port
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: OpenMW/openmw
+          ref: 6624b6b9355a58d3f6f79a629c9694d904dc1b3c
+          path: source
+          persist-credentials: false
+      - name: Confirm exact successful Windows and regression build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh run view "$BUILD_RUN" --repo "$GITHUB_REPOSITORY" --json headSha,status,conclusion,jobs > build.json
+          jq -e --arg sha "$BUILD_SHA" '.headSha==$sha and .status=="completed" and .conclusion=="success" and ([.jobs[].conclusion]|all(.=="success"))' build.json
+          git -C port cat-file -e "$BUILD_SHA^{commit}" || git -C port fetch --depth 1 origin "$BUILD_SHA"
+          git -C port diff --quiet "$BUILD_SHA" -- korean/ports/0.52.0 .github/workflows/build-openmw-052-korean-candidate.yml
+      - uses: actions/download-artifact@v4
+        with:
+          name: korean-openmw-052-win64-runtime
+          path: runtime
+          github-token: ${{ github.token }}
+          run-id: 52401791988
+      - name: Build verified Korean KR14 release archive
+        run: |
+          set -euo pipefail
+          python3 -m pip install --disable-pip-version-check --quiet PyYAML
+          curl -fL --retry 3 https://github.com/munument1/Morrowind-OpenMW-KR/releases/download/openmw-0.51.0-kr13.2.9/Morrowind-Korean-OpenMW-0.51.0-KR13.2.9-Full.zip -o core.zip
+          python3 port/packaging/korean/tooling/package_052_release.py --base core.zip --runtime runtime --port port/korean/ports/0.52.0 --source source --commit "$BUILD_SHA" --run "https://github.com/$GITHUB_REPOSITORY/actions/runs/$BUILD_RUN" --out "dist/$ARCHIVE"
+          (cd dist && sha256sum -c "${ARCHIVE}.sha256")
+          unzip -tq "dist/$ARCHIVE"
+          jq -n --arg tag "$TAG" --arg archive "$ARCHIVE" --arg sha "$(sha256sum "dist/$ARCHIVE" | cut -d' ' -f1)" '{tag:$tag,files:[{game:"morrowind",mod_id:60496,filename:$archive,sha256:$sha,category:"main",version:"0.52.0-KR14"}],preserve_legacy:true}' > dist/NEXUS-PUBLICATION-PLAN.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: openmw-052-kr14-release-files
+          path: dist/
+          if-no-files-found: error
+          retention-days: 14
+  installer-smoke:
+    needs: package
+    runs-on: windows-2022
+    timeout-minutes: 20
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: openmw-052-kr14-release-files
+          path: release
+      - name: Download pinned official OpenMW 0.52 Windows installer
+        shell: pwsh
+        run: |
+          curl.exe -fL --retry 3 https://github.com/OpenMW/openmw/releases/download/openmw-0.52.0/OpenMW-0.52.0-Windows-x64.exe -o official.exe
+          if ($LASTEXITCODE -ne 0) { throw 'Official installer download failed' }
+          if ((Get-FileHash official.exe -Algorithm SHA256).Hash.ToLower() -ne '52f93c3dd66fb80c7a2d6989c65a896c18267336ad0bf91242e3d0d7c741d6c4') { throw 'Official installer checksum mismatch' }
+          7z x -y '-oofficial' official.exe
+          if ($LASTEXITCODE -ne 0) { throw 'Installer extract failed' }
+      - name: Test isolated install and older-version refusal, without game data
+        shell: pwsh
+        run: |
+          $ErrorActionPreference='Stop'
+          $PSNativeCommandUseErrorActionPreference=$false
+          $targets = @(Get-ChildItem official -Recurse -Filter openmw.exe | Where-Object { Test-Path (Join-Path $_.DirectoryName 'resources/version') })
+          if ($targets.Count -ne 1) { throw "Expected one official runtime, found $($targets.Count)" }
+          $target = $targets[0].DirectoryName
+          $officialHash=(Get-FileHash $targets[0].FullName -Algorithm SHA256).Hash
+          if ((Get-Content (Join-Path $target 'resources/version') -TotalCount 1).Trim() -ne '0.52.0') { throw 'Wrong official resource version' }
+          Expand-Archive -LiteralPath "release/$env:ARCHIVE" -DestinationPath patch
+          $patch=(Resolve-Path patch).Path
+          $profile=Join-Path $target 'KR14-Profile'
+          New-Item -ItemType Directory -Force $profile | Out-Null
+          $config=Join-Path $profile 'openmw.cfg'
+          @('data="C:/SyntheticGame/Data Files"','content=Morrowind.esm','content=Tribunal.esm','content=Bloodmoon.esm','content=UnrelatedMod.esp','fallback=UnrelatedTest,KeepMe','encoding=win1252') | Set-Content -LiteralPath $config -Encoding UTF8
+          $originalHash=(Get-FileHash $config -Algorithm SHA256).Hash
+          # A synthetic 0.51 directory is never actually installed or launched; this tests rejection only.
+          $legacy=Join-Path $env:RUNNER_TEMP 'kr14-legacy-reject'
+          New-Item -ItemType Directory -Force (Join-Path $legacy 'resources'),(Join-Path $legacy 'KR14-Profile') | Out-Null
+          Copy-Item $targets[0].FullName (Join-Path $legacy 'openmw.exe')
+          Set-Content (Join-Path $legacy 'resources/version') '0.51.0'
+          $legacyCfg=Join-Path $legacy 'KR14-Profile/openmw.cfg'
+          Copy-Item $config $legacyCfg
+          & powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$patch/install-korean.ps1" -OpenMWPath $legacy -ConfigPath $legacyCfg
+          if ($LASTEXITCODE -eq 0) { throw 'Installer accepted 0.51 version fixture' }
+          if ((Get-FileHash $legacyCfg -Algorithm SHA256).Hash -ne $originalHash) { throw 'Rejected fixture config changed' }
+          if ((Get-FileHash (Join-Path $legacy 'openmw.exe') -Algorithm SHA256).Hash -ne $officialHash) { throw 'Rejected fixture executable changed' }
+          # Now exercise actual extracted official 0.52 base in runner scratch space.
+          & powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$patch/install-korean.ps1" -OpenMWPath $target -ConfigPath $config
+          if ($LASTEXITCODE -ne 0) { throw 'KR14 install failed on isolated official 0.52 base' }
+          $newHash=(Get-FileHash (Join-Path $target 'openmw.exe') -Algorithm SHA256).Hash
+          $payloadHash=(Get-FileHash "$patch/payload/openmw.exe" -Algorithm SHA256).Hash
+          if ($newHash -ne $payloadHash) { throw 'Installed runtime hash mismatch' }
+          $cfg=Get-Content $config -Raw
+          if ($cfg -notmatch 'content=UnrelatedMod\.esp' -or $cfg -notmatch 'fallback=UnrelatedTest,KeepMe' -or $cfg -notmatch 'encoding=win1252' -or $cfg -notmatch 'content=Morrowind_Korean_ReTranslation\.esp') { throw 'Config preservation check failed' }
+          $backup=@(Get-ChildItem $target -Directory -Filter 'korean-kr14-backup-*')
+          if ($backup.Count -ne 1 -or (Get-FileHash (Join-Path $backup[0].FullName 'runtime/openmw.exe') -Algorithm SHA256).Hash -ne $officialHash) { throw 'Original runtime backup failed' }
+          if (!(Test-Path (Join-Path $profile 'UserData')) -or !(Test-Path (Join-Path $target 'Launch-Korean-KR14.bat'))) { throw 'Isolated profile was not created' }
+          $launcher=Get-Content (Join-Path $target 'Launch-Korean-KR14.bat') -Raw
+          if ($launcher -notmatch '--replace config' -or $launcher -notmatch '--user-data' -or $launcher -notmatch 'KR14-Profile') { throw 'Isolated launcher guard failed' }
+          # --version does not start game or load any save; blocks on nonzero exit.
+          $p = Start-Process -FilePath (Join-Path $target 'openmw.exe') -ArgumentList '--version' -WorkingDirectory $target -PassThru -NoNewWindow
+          if (!$p.WaitForExit(30000)) { $p.Kill(); throw 'Version smoke test timed out' }
+          if ($p.ExitCode -ne 0) { throw "Runtime version smoke failed: $($p.ExitCode)" }
+          Write-Host 'KR14 isolated official 0.52 install, config preservation, 0.51 rejection, runtime version smoke PASS. Gameplay NOT tested.'
+  github-release:
+    needs: [package, installer-smoke]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: openmw-052-kr14-release-files
+          path: dist
+      - name: Publish stable GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          (cd dist && sha256sum -c "${ARCHIVE}.sha256")
+          cat > notes.md <<'EOF'
+          공식 OpenMW 0.52.0 기반 **Windows x64 한국어판 KR14**입니다.
+
+          - 기존 한국어 엔진 패치 19개를 이식했습니다. 새 동영상 프레임 처리와 대화 토픽 선택 콜백을 0.52에 맞췄습니다.
+          - 새 카메라·조명·그림자 등 설정 문구 31개를 번역하고 2개를 수정했습니다.
+          - KR13.2.9 본편 ESP·토픽 보조 파일·영상 자막을 그대로 유지합니다. PFP 사용자는 기존 [5.0.7-kr1.6](https://github.com/munument1/Morrowind-OpenMW-KR/releases/tag/openmw-0.51.0-kr13.2.9)을 함께 사용할 수 있습니다.
+          - 19개 패치 재적용, 본편 43개 및 PFP 45개 필수 토픽 경로, Windows 컴파일, ZIP 검사, 공식 0.52 Windows 설치본을 사용한 격리 설치·버전 실행 검사 통과. 실제 게임 플레이 및 모든 모드 조합은 미검증입니다.
+
+          ## 설치와 기존 세이브
+          공식 [OpenMW 0.52.0 Windows x64](https://github.com/OpenMW/openmw/releases/tag/openmw-0.52.0)을 기존 0.51 설치와 별도 폴더에 설치하세요. KR14 ZIP의 README에 따라 새 설치 폴더의 KR14-Profile에 기존 설정 복사본을 준비하고 Install-Korean.bat으로 설치합니다. 생성되는 Launch-Korean-KR14.bat을 사용하면 별도 사용자 데이터 경로를 사용합니다.
+          
+          **0.52 저장 형식은 0.51에서 읽을 수 없습니다.** 기존 설치/설정/세이브를 백업하고, 기존 저장을 사용할 때는 복사본만 옮기세요. Android와 지역 모드 배포 파일은 변경하지 않았습니다.
+
+          [이전 0.51.0 KR13.2.9](https://github.com/munument1/Morrowind-OpenMW-KR/releases/tag/openmw-0.51.0-kr13.2.9) · [공식 엔진 소스](https://github.com/OpenMW/openmw/tree/6624b6b9355a58d3f6f79a629c9694d904dc1b3c). 정확한 소스, 패치, 빌드 정보와 SHA-256은 ZIP에 포함됩니다.
+          EOF
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo 'Release already exists; verifying instead of overwriting.'
+          else
+            gh release create "$TAG" "dist/$ARCHIVE" "dist/${ARCHIVE}.sha256" dist/NEXUS-PUBLICATION-PLAN.json --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "OpenMW 0.52.0 Windows KR14" --notes-file notes.md --latest
+          fi
+          sha="$(sha256sum "dist/$ARCHIVE" | cut -d' ' -f1)"
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG" > published.json
+          checksum_digest="$(sha256sum "dist/${ARCHIVE}.sha256" | cut -d' ' -f1)"
+          plan_digest="$(sha256sum dist/NEXUS-PUBLICATION-PLAN.json | cut -d' ' -f1)"
+          jq -e --arg name "$ARCHIVE" --arg digest "sha256:$sha" --arg checksum "sha256:$checksum_digest" --arg plan "sha256:$plan_digest" '.draft==false and .prerelease==false and any(.assets[];.name==$name and .state=="uploaded" and .digest==$digest) and any(.assets[];.name==($name+".sha256") and .digest==$checksum) and any(.assets[];.name=="NEXUS-PUBLICATION-PLAN.json" and .digest==$plan)' published.json
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json url,isDraft,isPrerelease,tagName --jq .
+  nexus-release:
+    needs: github-release
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: openmw-052-kr14-release-files
+          path: dist
+      - name: Upload KR14 only via official Nexus API
+        env:
+          NEXUSMODS_API_KEY: ${{ secrets.NEXUSMODS_API_KEY }}
+        run: python3 packaging/korean/tooling/publish_openmw052_nexus.py "dist/$ARCHIVE"
